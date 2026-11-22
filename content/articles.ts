@@ -58,6 +58,107 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'iso-14064-1-vs-ghg-protocol',
+    title: 'ISO 14064-1 vs GHG Protocol: Which Standard Should Singapore Companies Use?',
+    excerpt: 'ISO 14064-1 and the GHG Protocol Corporate Standard both quantify emissions, but they differ in structure, verification posture and how they sit alongside SGX and ISSB reporting. Here is how to choose and reconcile them.',
+    type: 'Article',
+    categorySlug: 'standards',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-11-22',
+    intro: [
+      'Use ISO 14064-1 when you need a certifiable, verifier-facing quantification standard with prescribed removal and indirect emission categories, and use the GHG Protocol Corporate Standard when you need alignment with investor and disclosure frameworks such as ISSB and CDP. Most Singapore companies should run one inventory that satisfies both: the two standards are compatible at the data level, and the practical differences sit in categorisation, boundary documentation and the evidence a verifier will ask for.',
+      'The confusion is understandable. ISO 14064-1:2018 is the international standard for quantification and reporting of greenhouse gas emissions and removals at the organisation level, published by ISO and structured for third party verification under ISO 14064-3. The GHG Protocol Corporate Standard, published by WRI and WBCSD, is the reference framework behind most national and voluntary disclosure regimes, including the Scope 3 Standard that ISSB and SGX reporting requirements lean on for value chain emissions.',
+      'For SGX listed companies moving toward ISSB aligned climate reporting, and for ASEAN groups with EU customers asking for CBAM grade data, the choice is rarely one or the other. The real question is which standard governs your control documentation, your category boundaries and your assurance evidence, and how you map between them without rebuilding the inventory each year.',
+      'This article sets out the substantive differences, the points where they diverge in practice, and a reconciliation approach that holds up under limited assurance.',
+    ],
+    sections: [
+      {
+        heading: 'What ISO 14064-1 requires that the GHG Protocol does not prescribe',
+        id: 'iso-14064-1-requirements',
+        body: [
+          'ISO 14064-1:2018 requires an organisation to define its boundary and then report emissions across six categories. Category 1 covers direct GHG emissions, Category 2 covers indirect emissions from imported energy, and Categories 3 to 6 cover indirect emissions from transportation, products used by the organisation, products from the organisation, and other sources. This is a different architecture from the GHG Protocol Scope 1, 2 and 3 structure, and it is the single most common source of confusion when a company tries to claim it has one inventory that satisfies both.',
+          'The standard also prescribes specific content for the GHG report, including a description of the boundary, the quantification methodology, the base year and its recalculation policy, and a statement on uncertainty. ISO 14064-1 expects the organisation to assess uncertainty and to document data quality, which is more explicit than the GHG Protocol Corporate Standard\'s treatment of uncertainty as guidance rather than a prescribed disclosure.',
+          'ISO 14064-1 also distinguishes between emissions and removals, and requires separate reporting of removals where they occur. For companies with forestry, land use or engineered removal activity, this is a meaningful structural difference: the standard gives removals a formal place in the inventory rather than treating them as an offset outside it.',
+        ],
+      },
+      {
+        heading: 'Where the GHG Protocol leads: Scope 3 and disclosure alignment',
+        id: 'ghg-protocol-scope-3',
+        body: [
+          'The GHG Protocol\'s decisive advantage is Scope 3. The Corporate Value Chain (Scope 3) Standard defines the fifteen categories, the screening process and the allocation methods that ISSB, CDP, the SGX climate reporting rules and most lender frameworks reference. ISO 14064-1 does not prescribe a fifteen category structure and does not provide the same level of methodological detail for value chain emissions. A company that reports only under ISO 14064-1 categories will find its Scope 3 disclosures hard to map to what an investor or a bank is asking for.',
+          'This matters in Singapore because SGX climate reporting requirements and the ACRA sustainability reporting timeline are built around ISSB, and IFRS S2 explicitly incorporates the GHG Protocol Corporate Standard for emissions measurement. A Singapore listed issuer preparing for ISSB aligned reporting is, in practice, preparing a GHG Protocol inventory.',
+          'The two standards are not in conflict on Scope 1 and Scope 2 measurement. Emission factors, activity data and calculation methods are the same. The divergence is in presentation, category structure and the level of methodological prescription for value chain emissions.',
+        ],
+      },
+      {
+        heading: 'The reconciliation approach: one inventory, two presentations',
+        id: 'reconciliation-approach',
+        body: [
+          'The workable approach for a Singapore company is to build the inventory on GHG Protocol methods, because that is what disclosure and finance audiences expect, and then maintain an ISO 14064-1 mapping layer for verification and for customers or regulators who ask for it. The mapping is mechanical if it is designed in from the start: Scope 1 maps to Category 1, Scope 2 maps to Category 2, and Scope 3 categories map into Categories 3 to 6 with some judgement required on purchased goods and upstream transport.',
+          'The mapping table should be documented as a controlled artefact, not reconstructed at each assurance cycle. It should state which Scope 3 categories are included, which ISO 14064-1 category each maps to, and where a category has no clean equivalent. Verifiers under ISO 14064-3 will test the mapping, and a mapping that changes year to year is a red flag.',
+          'The base year and recalculation policy should be written once and applied consistently under both presentations. ISO 14064-1 requires a documented recalculation policy, and the GHG Protocol requires a significance threshold for base year recalculation. Setting a single threshold, and documenting it, avoids the situation where the two presentations diverge after an acquisition or a divestment.',
+        ],
+        list: [
+          'Scope 1 direct emissions map to ISO 14064-1 Category 1.',
+          'Scope 2 purchased electricity, heat and steam map to Category 2.',
+          'Scope 3 upstream and downstream transport map to Categories 3 and 4.',
+          'Scope 3 purchased goods and services map to Category 5, with judgement on capital goods.',
+          'Scope 3 use of sold products and end of life map to Category 6.',
+        ],
+      },
+      {
+        heading: 'Verification and assurance: what changes under ISO 14064-3',
+        id: 'verification-assurance',
+        body: [
+          'ISO 14064-3 is the standard for validation and verification of GHG statements, and it is the reference most verification bodies in Singapore and the region work to, even when the underlying inventory is GHG Protocol based. A verifier working under ISO 14064-3 will assess the GHG statement against the criteria the organisation has declared, which can be the GHG Protocol, ISO 14064-1, or both. The critical step is declaring the criteria explicitly in the verification engagement.',
+          'For limited assurance under ISSB aligned reporting, the assurance provider will typically work to ISSA 5000 or the applicable local standard, and will test the inventory against the GHG Protocol. The evidence requirements are similar: activity data with source documents, emission factor provenance, calculation workings, and a clear audit trail from source system to reported figure. Companies that have built their inventory to ISO 14064-1 documentation standards tend to pass this test more easily, because the standard\'s reporting requirements force the documentation that assurance providers ask for.',
+          'The practical recommendation is to declare both criteria in the inventory management plan. State that the inventory is prepared in accordance with the GHG Protocol Corporate Standard and the Scope 3 Standard, and that it is also structured to satisfy ISO 14064-1:2018 reporting requirements, with the mapping documented. This gives the verifier a clear basis and avoids a scope dispute late in the assurance cycle.',
+        ],
+      },
+      {
+        heading: 'What this means for Singapore companies in practice',
+        id: 'singapore-practice',
+        body: [
+          'For an SGX listed issuer preparing ISSB aligned climate reporting, the GHG Protocol is the operating standard and ISO 14064-1 is the verification and customer facing layer. Build the inventory once, document the mapping, and declare both criteria to your verifier.',
+          'For a company whose EU customers are asking for CBAM grade embedded emissions data, the same inventory supports the response, provided the installation level data is traceable to source. CBAM requires actual emissions where available, and the GHG Protocol calculation methods are accepted for the underlying quantification.',
+          'For an ASEAN group with multiple entities, the ISO 14064-1 boundary and consolidation requirements provide a useful discipline alongside the GHG Protocol consolidation approach, particularly where entities are at different stages of maturity. The key is to choose one consolidation approach, document it, and apply it consistently across both presentations.',
+          'CER advises Singapore and ASEAN clients on inventory design that satisfies both standards, on the mapping documentation that verifiers expect, and on the training needed to keep the inventory defensible as reporting obligations tighten.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'ghg-inventory',
+      'iso-14064',
+      'assurance-readiness',
+      'carbon-accounting',
+    ],
+    relatedArticles: [
+      'singapore-mandatory-climate-reporting-issb-ifrs-s1-s2-readiness',
+      'what-assurance-providers-actually-test',
+      'scope-3-where-to-start',
+      'carbon-accounting-team-training-singapore',
+    ],
+    tags: [
+      'ISO 14064-1',
+      'GHG Protocol',
+      'GHG inventory',
+      'Assurance readiness',
+      'Singapore',
+    ],
+    seo: {
+      title: 'ISO 14064-1 vs GHG Protocol for Singapore Companies',
+      description: 'ISO 14064-1 vs GHG Protocol: how Singapore companies should choose, reconcile both standards, and document the mapping for verification and ISSB reporting.',
+      primaryKeyword: 'iso 14064-1 vs ghg protocol',
+      secondaryKeywords: [
+        'iso 14064-1',
+        'what is iso 14064-1',
+        'iso 14064-3',
+        'ghg protocol corporate standard',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'financed-emissions-pcaf-measurement-singapore',
     title: 'Financed Emissions: What PCAF Requires and How to Measure Them',
     excerpt: 'A practical guide to financed emissions under the PCAF methodology: what to include, how to calculate them, and what Singapore banks and asset managers must prepare.',
