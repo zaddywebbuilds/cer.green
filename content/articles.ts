@@ -58,6 +58,102 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'esg-data-governance-framework-singapore',
+    title: 'ESG Data Governance Framework: What Singapore Companies Need',
+    excerpt: 'An ESG data governance framework turns scattered sustainability data into auditable records. Here is how SGX-listed companies should structure ownership, controls and traceability before assurance arrives.',
+    type: 'Article',
+    categorySlug: 'esg',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-11-23',
+    intro: [
+      'An ESG data governance framework is the system of ownership, controls, definitions and audit trails that makes sustainability data reliable enough to report and assure. For Singapore companies it is no longer optional: SGX Rule 711B requires climate reporting consistent with ISSB standards from FY2025 for issuers in the materials and buildings, and transportation sectors, with other issuers following, and ACRA\'s sustainability reporting regime now requires large non-listed companies to file from FY2025 as well. Every one of those disclosures rests on data that must be traceable to a source.',
+      'Most Singapore groups already have the raw data. The problem is that it sits in utility invoices, fuel cards, supplier spreadsheets, HR systems and property manager reports, each owned by a different function with no common definition. When an assurance provider asks how a Scope 3 category total was derived, or why a Scope 1 figure differs from the prior year, the answer has to be a documented process, not an email chain.',
+      'This article sets out what an ESG data governance framework contains, how it maps onto the controls environment Singapore companies already run for financial reporting, and the practical steps to put one in place before the first assurance engagement.',
+    ],
+    sections: [
+      {
+        heading: 'What ESG data governance actually means',
+        id: 'what-esg-data-governance-means',
+        body: [
+          'ESG data governance applies the same discipline as financial data governance to environmental, social and governance metrics. It defines who owns each metric, how it is calculated, where the source record lives, what review happens before it is reported, and how changes are approved. The output is a set of documented controls that an internal auditor or external assurance provider can test.',
+          'It is distinct from ESG data management, which is the software and collection process. A platform can collect numbers, but governance determines whether those numbers are defined consistently, reviewed by someone accountable, and reconciled against a source. Many Singapore companies buy a platform first and discover the governance gap during their first assurance dry run.',
+          'The concept is not new. It borrows directly from enterprise data governance, which already governs finance, customer and operational data in most large Singapore organisations. The difference is that ESG data crosses functions, sites and often legal entities, so ownership has to be assigned explicitly rather than assumed.',
+        ],
+      },
+      {
+        heading: 'Why SGX and ACRA reporting makes it urgent',
+        id: 'why-sgx-acra-reporting-makes-it-urgent',
+        body: [
+          'SGX\'s climate reporting requirements are being phased in under Rule 711B, with ISSB-aligned disclosures required for the materials and buildings, and transportation sectors from FY2025. Those disclosures include Scope 1, Scope 2 and material Scope 3 emissions, climate risk and opportunity analysis, and the metrics and targets used to manage them. Each of those line items needs a defined calculation basis and a source record.',
+          'ACRA\'s sustainability reporting regime for large non-listed companies adds a parallel obligation, and the Sustainability Reporting Advisory Committee has recommended alignment with ISSB standards. For groups with both listed and unlisted entities, that means one governance framework has to serve multiple reporting entities, not just the listed parent.',
+          'Assurance is the forcing function. SGX requires limited assurance on Scope 1 and Scope 2 emissions from FY2027 for issuers that are already reporting climate disclosures, and reasonable assurance is expected to follow. An assurance provider working to ISAE 3000 or ISAE 3410 will test the design and operating effectiveness of the controls behind those figures. Without a governance framework, there is nothing to test.',
+        ],
+      },
+      {
+        heading: 'The core components of the framework',
+        id: 'core-components-of-the-framework',
+        body: [
+          'A workable framework for a Singapore group has six components. They can be documented in a single governance manual and then evidenced through working papers, which is the format assurance providers expect.',
+          'The components are: a metric dictionary that fixes the definition, unit, boundary and calculation method for every reported metric; a data ownership matrix naming an accountable owner and a preparer for each metric; a source register recording where each data point originates and how it is extracted; a controls matrix setting out the review and approval steps; a change log for methodology or boundary changes; and an evidence retention policy aligned with the group\'s financial record retention period.',
+        ],
+        list: [
+          'Metric dictionary: definition, unit, organisational boundary and calculation method for each reported figure',
+          'Data ownership matrix: accountable owner, preparer and reviewer for every metric and site',
+          'Source register: the system or document each data point comes from, and the extraction method',
+          'Controls matrix: review, reconciliation and sign-off steps before a figure enters the report',
+          'Change log: documented approval for any methodology, boundary or restatement change',
+          'Evidence retention: working papers kept for the same period as financial records',
+        ],
+      },
+      {
+        heading: 'Mapping ESG controls onto the financial controls environment',
+        id: 'mapping-esg-controls-financial-controls',
+        body: [
+          'Singapore companies subject to the Code of Corporate Governance and SGX Listing Rules already run a risk management and internal controls system, and the board is required to comment on its adequacy. ESG data controls should sit inside that system rather than beside it. The audit committee that reviews financial controls is the natural owner of ESG data controls too.',
+          'In practice this means extending the existing risk and control register to cover sustainability metrics, using the same testing cycle and the same internal audit function. Where a group already applies a three lines of defence model, ESG data fits it: operations prepare, sustainability and finance review, internal audit provides independent assurance.',
+          'This alignment matters for cost. A parallel ESG controls regime duplicates effort and usually fails at the first assurance engagement because it is not integrated with how the business actually operates. Extending the existing one is faster and produces evidence assurance providers already know how to read.',
+        ],
+      },
+      {
+        heading: 'Practical steps to implement in the next reporting cycle',
+        id: 'implementation-steps',
+        body: [
+          'Start with the metrics that will be assured first: Scope 1 and Scope 2 emissions, and the energy data behind them. Document the definition and source for each, then walk one site through the full flow from invoice to reported figure. The gaps that surface in that walkthrough are the framework.',
+          'Assign owners by name, not by department. A metric owned by a function has no owner. Then build the controls matrix around the review steps that already happen informally, and formalise them with sign-off and a retained working paper.',
+          'Finally, run a dry run. Take one reporting period, apply the framework, and ask an independent reviewer to test it as an assurance provider would. The findings from that exercise are the most useful input to the next cycle, and they are far cheaper to fix before the assurance engagement than during it.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'esg-data-kpis',
+      'governance-controls',
+      'assurance-readiness',
+      'sustainability-reporting',
+    ],
+    relatedArticles: [
+      'sgx-climate-reporting-assurance-readiness',
+      'double-materiality-assessment-singapore-practice',
+      'what-assurance-providers-actually-test',
+    ],
+    tags: [
+      'ESG data governance',
+      'SGX climate reporting',
+      'Assurance readiness',
+      'Sustainability reporting',
+    ],
+    seo: {
+      title: 'ESG Data Governance Framework for Singapore Companies',
+      description: 'An ESG data governance framework makes sustainability data auditable. Here is how Singapore companies should structure ownership, controls and traceability.',
+      primaryKeyword: 'esg data governance framework',
+      secondaryKeywords: [
+        'esg data governance',
+        'esg data management',
+        'sustainability data controls Singapore',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'iso-14064-1-vs-ghg-protocol',
     title: 'ISO 14064-1 vs GHG Protocol: Which Standard Should Singapore Companies Use?',
     excerpt: 'ISO 14064-1 and the GHG Protocol Corporate Standard both quantify emissions, but they differ in structure, verification posture and how they sit alongside SGX and ISSB reporting. Here is how to choose and reconcile them.',
