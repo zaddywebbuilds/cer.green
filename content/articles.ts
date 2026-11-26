@@ -58,6 +58,114 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'ghg-protocol-training-certification-what-it-covers',
+    title: 'GHG Protocol Training Certification: What It Covers and Who Needs It',
+    excerpt: 'A GHG Protocol training certification teaches the standard, not your inventory. Here is what the courses cover, what they do not, and how Singapore companies should pair them with ISO 14064-1 and SGX reporting obligations.',
+    type: 'Article',
+    categorySlug: 'training',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-11-26',
+    intro: [
+      'GHG Protocol training certification is a structured course, usually delivered online, that teaches the Corporate Accounting and Reporting Standard and its Scope 3 supplement. It certifies that an individual has completed instruction in the standard. It does not certify a company\'s inventory, and it does not replace the entity-specific work of building one.',
+      'The distinction matters in Singapore because two different obligations now run in parallel. SGX-listed issuers must report Scope 1 and Scope 2 emissions under the climate reporting rules introduced on a comply or explain basis from financial year 2022, with Scope 3 phased in for later years under the Singapore Green Plan timeline. Separately, companies seeking assurance, or exporting into the EU under CBAM, need an inventory built to a defensible standard.',
+      'Training sits underneath both. A certified analyst can read the standard correctly, apply the right boundary and consolidation approach, and document choices in a way an assurance provider will accept. The course is the starting point, not the deliverable.',
+    ],
+    sections: [
+      {
+        heading: 'What a GHG Protocol training certification actually covers',
+        id: 'what-ghg-protocol-training-covers',
+        body: [
+          'The core course is built around the GHG Protocol Corporate Accounting and Reporting Standard, published by the World Resources Institute and the World Business Council for Sustainable Development. It walks through setting organisational boundaries using the equity share or control approach, setting operational boundaries across Scope 1, Scope 2 and Scope 3, and selecting a base year.',
+          'The Scope 3 supplement is usually offered as a separate module. It covers the fifteen categories, the screening process used to decide which are relevant, and the calculation methods the standard permits for each category, from spend-based estimation to supplier-specific data.',
+          'Most certification courses close with the reporting principles: relevance, completeness, consistency, transparency and accuracy. These are the tests an assurance provider applies when reviewing a published inventory, so familiarity with them is not academic.',
+        ],
+      },
+      {
+        heading: 'What the certification does not give you',
+        id: 'what-certification-does-not-give-you',
+        body: [
+          'A certificate confirms attendance and assessment. It does not produce an emissions figure for your company. The standard deliberately leaves many decisions to the reporting entity: which consolidation approach to use, where the base year sits, which emission factors apply to Singapore\'s grid, and how to treat an outsourced process.',
+          'Those decisions are where inventories fail assurance. An analyst who has completed a course but has never reconciled a refrigerant top-up against a purchase ledger, or mapped a landlord\'s electricity recharge to the right scope, will still struggle on the first reporting cycle.',
+          'The course also does not cover Singapore-specific requirements. SGX climate reporting, the ACRA sustainability reporting regime, and the ISSB-aligned IFRS S1 and S2 standards are separate bodies of knowledge. A GHG Protocol certificate is necessary grounding, not a complete qualification for SGX disclosure.',
+        ],
+      },
+      {
+        heading: 'How it fits with ISO 14064-1 and SGX reporting',
+        id: 'ghg-protocol-iso-14064-sgx',
+        body: [
+          'The GHG Protocol and ISO 14064-1 are compatible but not identical. ISO 14064-1 is the standard against which verification bodies assess an inventory, and it has its own requirements on quantification, documentation and the verification process. Many Singapore companies build to the GHG Protocol and verify to ISO 14064-1.',
+          'That means training should cover both. An analyst who knows only the GHG Protocol may not anticipate what an ISO 14064-1 verifier will ask for, particularly around uncertainty assessment and the inventory quality management system.',
+          'For SGX-listed issuers, the practical sequence is: train the team on the GHG Protocol, map the requirements of IFRS S1 and S2 as adopted in Singapore, then run a dry-run inventory before the reporting deadline. Training without a dry run produces knowledge that is not yet tested against your own data.',
+        ],
+      },
+      {
+        heading: 'Who should take the course, and who should not stop there',
+        id: 'who-should-take-ghg-protocol-training',
+        body: [
+          'The certification is most useful for the people who will actually compile the inventory: sustainability analysts, finance staff who own the data, and operations or facilities managers who supply activity data. It is also useful for internal audit, which needs enough technical grounding to challenge the numbers.',
+          'It is less useful as a standalone credential for board members or senior executives. Their training need is different: climate risk under TCFD, the assurance process, and the governance expectations that sit around the inventory rather than inside it.',
+          'A useful rule for Singapore companies is to certify at least two people per reporting entity, so that the knowledge does not sit with one individual. The person who builds the inventory should not be the only person who understands it.',
+        ],
+        list: [
+          'Sustainability and ESG analysts who compile the inventory',
+          'Finance staff who own activity data such as fuel, electricity and spend',
+          'Facilities and operations managers who supply meter readings and purchase records',
+          'Internal audit staff who review the inventory before publication',
+          'At least one second person per entity to reduce key-person risk',
+        ],
+      },
+      {
+        heading: 'Free courses, paid certification and what to choose',
+        id: 'free-vs-paid-ghg-protocol-training',
+        body: [
+          'Free introductory material exists, including webinars and short modules from the GHG Protocol itself and from several universities. These are useful for orientation and for executives who need a working vocabulary, but they rarely include assessment or a certificate.',
+          'Paid certification courses add structured assessment, a credential, and usually case work on boundary setting and Scope 3 screening. For a company that will publish an assured inventory, the assessed route is the more defensible choice, because it gives you evidence of competence if an assurance provider asks how the inventory was prepared.',
+          'The decision should follow the reporting obligation, not the price. A company that only needs awareness training for its board should not pay for analyst certification. A company preparing for its first SGX climate report should not rely on free modules alone.',
+        ],
+      },
+      {
+        heading: 'What to do after the certificate',
+        id: 'after-ghg-protocol-certification',
+        body: [
+          'The certificate should be followed immediately by a pilot inventory using your own data. Pick one legal entity, set the boundary, collect twelve months of activity data, and calculate Scope 1 and Scope 2. The gaps that emerge are the real training needs.',
+          'Then extend to Scope 3 screening, starting with the categories most likely to be material for your sector: purchased goods and services, upstream transport, and business travel are common starting points. The screening should be documented, because assurance providers will ask why categories were excluded.',
+          'Finally, align the inventory documentation with the evidence an assurance provider will request. That means a data register, a calculation workbook with version control, and a written record of the methods and emission factors used. Training gives the team the standard; the documentation gives the assurance provider something to test.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'carbon-accounting',
+      'ghg-inventory',
+      'assurance-readiness',
+      'iso-14064',
+    ],
+    relatedArticles: [
+      'carbon-accounting-team-training-singapore',
+      'iso-14064-1-vs-ghg-protocol',
+      'what-assurance-providers-actually-test',
+      'singapore-climate-reporting-what-applies-and-when',
+    ],
+    tags: [
+      'GHG Protocol',
+      'Carbon Accounting Training',
+      'Sustainability Certification',
+      'SGX Reporting',
+      'ISO 14064',
+    ],
+    seo: {
+      title: 'GHG Protocol Training Certification: What It Covers',
+      description: 'GHG Protocol training certification teaches the standard, not your inventory. What the courses cover, what they miss, and how Singapore teams should use them.',
+      primaryKeyword: 'ghg protocol training certification',
+      secondaryKeywords: [
+        'ghg protocol training',
+        'carbon accounting course with certificate',
+        'sustainability certification singapore',
+        'ghg protocol training scope 3',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'esg-data-governance-framework-singapore',
     title: 'ESG Data Governance Framework: What Singapore Companies Need',
     excerpt: 'An ESG data governance framework turns scattered sustainability data into auditable records. Here is how SGX-listed companies should structure ownership, controls and traceability before assurance arrives.',
