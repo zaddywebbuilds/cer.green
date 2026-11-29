@@ -164,7 +164,10 @@ const TOPIC_POOL = {
 
 /** Rotates by date, so the lane advances once per day regardless of run time. */
 function assignedCategory() {
-  const epochDay = Math.floor(Date.now() / 86_400_000);
+  const ts = process.env.DATE_OVERRIDE
+    ? new Date(process.env.DATE_OVERRIDE).getTime()
+    : Date.now();
+  const epochDay = Math.floor(ts / 86_400_000);
   return CATEGORY_ROTATION[epochDay % CATEGORY_ROTATION.length];
 }
 
@@ -212,7 +215,7 @@ async function harvestQueries(category) {
 
 const articlesSource = readFileSync(ARTICLES_PATH, 'utf-8');
 const existingSlugs = [...articlesSource.matchAll(/slug:\s*'([^']+)'/g)].map(m => m[1]);
-const today = new Date().toISOString().split('T')[0];
+const today = (process.env.DATE_OVERRIDE ?? new Date().toISOString()).split('T')[0];
 
 const unescape = (s) => s.replace(/\\'/g, "'");
 

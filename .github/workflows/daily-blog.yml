@@ -5,6 +5,11 @@ on:
     # 1 AM UTC = 9 AM Singapore time
     - cron: '0 1 * * *'
   workflow_dispatch:
+    inputs:
+      date_override:
+        description: 'Generate as if running on this date (YYYY-MM-DD). Leave blank for today.'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -34,6 +39,7 @@ jobs:
           node scripts/generate-article.mjs 2>&1 | tee /tmp/blog-run.log
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DATE_OVERRIDE: ${{ inputs.date_override }}
 
       - name: Type-check
         run: npm run typecheck
