@@ -58,6 +58,102 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'green-bond-framework-singapore-issuers',
+    title: 'Green Bond Framework: What Singapore Issuers Must Set Out',
+    excerpt: 'A green bond framework is the document that governs how proceeds are raised, allocated and reported. For Singapore issuers it must align with ICMA principles and the MAS Green Bond Grant Scheme, and stand up to pre-issuance review.',
+    type: 'Guide',
+    categorySlug: 'sustainable-finance',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-11-29',
+    intro: [
+      'A green bond framework is the issuer\'s governing document for a green bond: it defines which projects are eligible, how proceeds are tracked and allocated, how the issuer reports on impact, and how the framework is reviewed. It is not a marketing deck. It is the document an external reviewer assesses before issuance and investors scrutinise after it.',
+      'For Singapore issuers the reference point is the ICMA Green Bond Principles, which set out four core components: use of proceeds, process for project evaluation and selection, management of proceeds, and reporting. The Monetary Authority of Singapore Green Bond Grant Scheme, administered under the Sustainable Bond Grant Scheme, requires an external review and caps grant support at specified costs. A framework that does not map cleanly to those four components will slow the review and weaken the second party opinion.',
+      'This guide sets out what a Singapore issuer must put in the framework, where the common gaps sit, and how the framework interacts with the MAS grant conditions and post-issuance reporting.',
+    ],
+    sections: [
+      {
+        heading: 'What a green bond framework must contain',
+        id: 'framework-components',
+        body: [
+          'The framework must address the four ICMA components explicitly. Use of proceeds should name the eligible project categories, and for each category give the eligibility criteria and, where relevant, the environmental objective it serves. A generic statement that proceeds will fund renewable energy is not sufficient; the framework should specify technologies, thresholds and exclusions.',
+          'The evaluation and selection process should identify who within the issuer selects projects, what due diligence is applied, and how alignment with the issuer\'s sustainability strategy is verified. The management of proceeds section should describe whether funds are ring-fenced, how unallocated proceeds are held, and how the issuer tracks allocation over the life of the bond.',
+          'The reporting section should commit to allocation reporting and, where feasible, impact reporting. It should state frequency, metrics and the methodology used. A framework that leaves reporting as a vague commitment will attract reviewer qualifications and investor questions at roadshow.',
+        ],
+      },
+      {
+        heading: 'Aligning with ICMA and the MAS Green Bond Grant Scheme',
+        id: 'icma-mas-alignment',
+        body: [
+          'The ICMA Green Bond Principles are voluntary process guidelines. They are not a regulation, but they are the market benchmark and the basis for most external reviews. Frameworks that claim alignment should state which version of the principles they follow and whether they claim alignment, and should be explicit about any deviation.',
+          'The MAS Sustainable Bond Grant Scheme covers both green and sustainability-linked bonds and requires an external review, such as a second party opinion, to be obtained. The grant supports a defined share of eligible costs up to a cap, and the issuer must apply within the scheme\'s stated windows. The framework is the document the external reviewer assesses, so completeness at framework stage directly affects whether the grant conditions can be met without rework.',
+          'Issuers with regional operations should also check whether the framework is intended to be used by subsidiaries outside Singapore. If so, the framework should state the perimeter and how projects in other jurisdictions are assessed against local taxonomies, including the ASEAN Taxonomy.',
+        ],
+      },
+      {
+        heading: 'Common gaps that delay issuance',
+        id: 'common-gaps',
+        body: [
+          'The most frequent gaps are not conceptual. They are operational. Issuers describe eligible categories but do not define how a project is screened out, so the reviewer cannot test the selection process. Issuers commit to impact reporting but have no baseline data for the projects, so the first report is delayed or qualified.',
+          'A second gap is the absence of a defined look-back period for refinancing. If the framework permits refinancing of existing projects, it should state the look-back window and why it is appropriate. Reviewers will ask.',
+          'A third gap is governance. The framework should name the committee or function that approves allocation and the function that prepares reporting, and should state how often the framework itself is reviewed. Frameworks that are not reviewed become stale as the issuer\'s strategy and the market\'s expectations move.',
+        ],
+        list: [
+          'Eligible categories defined without exclusion criteria or thresholds',
+          'No baseline data for the impact metrics the framework commits to report',
+          'Refinancing look-back period left unstated',
+          'Allocation approval and reporting responsibilities not assigned',
+          'No stated review cycle for the framework itself',
+        ],
+      },
+      {
+        heading: 'From framework to post-issuance reporting',
+        id: 'post-issuance-reporting',
+        body: [
+          'The framework sets expectations that bind the issuer after pricing. Allocation reporting should show the projects funded, the amounts allocated, and the balance of unallocated proceeds. Impact reporting should use metrics appropriate to the project type, with methodology stated so that year on year comparisons are possible.',
+          'Issuers preparing for assurance readiness should treat the framework as the control document. The evidence that supports allocation reporting, such as project registers and drawdown records, should be maintained from the point of issuance rather than reconstructed at reporting date.',
+          'Where the issuer also reports under SGX climate reporting requirements, the green bond reporting should be consistent with the climate disclosures. Divergence between the two sets of figures is a common finding in assurance and undermines credibility with investors.',
+        ],
+      },
+      {
+        heading: 'How CER supports green bond framework work',
+        id: 'cer-support',
+        body: [
+          'CER supports Singapore issuers through framework drafting against the ICMA principles, preparation for external review, and the data and controls needed for post-issuance allocation and impact reporting. We also advise on alignment with the MAS grant conditions and on consistency with the issuer\'s climate disclosures.',
+          'For issuers weighing green bonds against sustainability-linked structures, the decision turns on whether the issuer has a credible pipeline of eligible projects or a credible set of sustainability performance targets. CER advises on both structures.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'green-finance',
+      'sustainability-reporting',
+      'assurance-readiness',
+    ],
+    relatedArticles: [
+      'sustainability-linked-loans-vs-green-loans',
+      'financed-emissions-pcaf-measurement-singapore',
+      'asean-taxonomy-cross-border-reporting-singapore',
+    ],
+    tags: [
+      'Green bonds',
+      'Sustainable finance',
+      'ICMA',
+      'MAS grant scheme',
+      'Singapore',
+    ],
+    seo: {
+      title: 'Green Bond Framework: What Singapore Issuers Must Set Out',
+      description: 'A green bond framework must cover ICMA\'s four components and meet MAS grant conditions. What Singapore issuers need in the document before external review.',
+      primaryKeyword: 'green bond framework',
+      secondaryKeywords: [
+        'green bond framework icma',
+        'what is green bond framework',
+        'MAS Green Bond Grant Scheme',
+        'green bond Singapore',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'product-carbon-footprint-methodology-iso-14067',
     title: 'Product Carbon Footprint: ISO 14067 Methodology for Singapore Manufacturers',
     excerpt: 'A product carbon footprint quantifies the GHG emissions of one product across its life cycle, following ISO 14067. Here is how Singapore manufacturers build one that survives buyer scrutiny and CBAM verification.',
