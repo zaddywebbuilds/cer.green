@@ -58,6 +58,99 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'singapore-carbon-tax-rate-2026',
+    title: 'Singapore Carbon Tax Rate 2026: What Companies Pay and How to Plan',
+    excerpt: 'Singapore\'s carbon tax rises to S$45 per tonne of CO2e in 2026, with a trajectory to S$50 to S$80 by 2030. Here is what the rate applies to, how the transition allowance works, and what Singapore companies should do now.',
+    type: 'Article',
+    categorySlug: 'singapore',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-11-27',
+    intro: [
+      'The Singapore carbon tax rate for 2026 is S$45 per tonne of carbon dioxide equivalent (CO2e). This applies to the first 5,000 tonnes of taxable emissions from a liable facility at the full rate, with the remainder of a facility\'s emissions subject to the rate after any transition allowance is applied. The rate is fixed and published, not traded, and it applies to facilities that emit at least 25,000 tonnes of CO2e in a reporting year.',
+      'The carbon tax is not a new instrument. Singapore introduced it in 2019 at S$5 per tonne, held that rate through 2023, and then moved to S$25 per tonne in 2024 and 2025 as the first step of a planned trajectory. The 2026 rate of S$45 is the second step. The government has signalled that the rate will continue rising, with the stated intention of reaching S$50 to S$80 per tonne by 2030.',
+      'For Singapore companies, the practical question is not whether the rate is rising, but which facilities are liable, how the transition allowance reduces the effective burden, and what evidence the National Environment Agency (NEA) requires. This article sets out the rate schedule, the liability threshold, the allowance mechanism, and the planning steps that follow.',
+    ],
+    sections: [
+      {
+        heading: 'Singapore carbon tax rates from 2019 to 2030',
+        id: 'carbon-tax-rate-schedule',
+        body: [
+          'The rate schedule is published and has been stable in its broad shape since the Carbon Pricing Act 2018 was passed. The tax began at S$5 per tonne for 2019 to 2023. It moved to S$25 per tonne for 2024 and 2025, and to S$45 per tonne for 2026 and 2027. The government has stated that the rate will be reviewed and is expected to reach S$50 to S$80 per tonne by 2030.',
+          'The rate applies per tonne of CO2e, so non-CO2 greenhouse gases are converted using the global warming potentials set out in the Act\'s regulations. The conversion matters for facilities with process emissions, such as those in chemicals and semiconductor manufacturing, where nitrous oxide and fluorinated gases can dominate the emissions profile and carry high global warming potentials.',
+          'The carbon tax is a direct cost, not a disclosure requirement. It should not be confused with the SGX climate reporting regime, which is a separate obligation under the Singapore Exchange\'s sustainability reporting rules. A company can be liable for the carbon tax without being SGX-listed, and an SGX-listed company can be outside the carbon tax threshold if its own operations are small.',
+        ],
+      },
+      {
+        heading: 'Who is liable: the 25,000 tonne threshold',
+        id: 'carbon-tax-liability-threshold',
+        body: [
+          'A facility is liable for the carbon tax if it emits 25,000 tonnes of CO2e or more in a reporting year. The threshold is applied at facility level, not at company or group level. This is a common point of confusion: a group with several facilities, each below 25,000 tonnes, may have no carbon tax liability even where aggregate emissions are substantial.',
+          'Facilities that cross the threshold must register with NEA, submit an emissions report verified by an accredited third party, and pay tax on taxable emissions. The reporting and verification cycle is annual, and the verified emissions report is the basis for the tax assessment. NEA publishes guidance on the measurement and reporting methodology, which draws on the Greenhouse Gas Protocol and on ISO 14064 for verification.',
+          'The carbon tax applies to direct emissions from fuel combustion and from process and fugitive sources. It does not apply to Scope 2 electricity emissions at the facility, because electricity is taxed upstream through the generation sector. Scope 3 emissions are outside the tax base. This makes the carbon tax a narrower obligation than a full GHG inventory, but the boundary must be applied precisely.',
+        ],
+      },
+      {
+        heading: 'How the transition allowance reduces the effective rate',
+        id: 'carbon-tax-transition-allowance',
+        body: [
+          'The transition allowance is a mechanism that softens the step up in rate for existing liable facilities. It operates by allowing a facility to pay the tax at a blended rate, with a portion of its emissions taxed at the previous rate and the remainder at the new rate. The allowance is time limited and is intended to give facilities a window to invest in abatement.',
+          'The allowance is not a blanket exemption and does not apply to new facilities. It is calculated by NEA and is tied to the facility\'s emissions profile and to the rate transition. The practical effect is that the effective tax rate in 2026 for a facility with the allowance is lower than S$45 per tonne, but the direction of travel is unchanged: the allowance narrows over time and the full rate applies once it is exhausted.',
+          'Companies should model both the headline rate and the effective rate after the allowance. A budget built on S$45 per tonne without the allowance overstates near term cost, while a budget built on the allowance without a path to the full rate understates the cost by 2028 and 2029. The correct approach is a year by year projection across the rate schedule.',
+        ],
+      },
+      {
+        heading: 'What the carbon tax means for SGX-listed companies',
+        id: 'carbon-tax-sgx-reporting',
+        body: [
+          'The carbon tax and the SGX climate reporting regime are separate, but they intersect. SGX-listed companies must report Scope 1 and Scope 2 emissions under the sustainability reporting rules, and from FY2025 the largest listed issuers must report in line with the ISSB standards, IFRS S1 and S2. The emissions data that supports the carbon tax return can and should feed the SGX disclosure, provided the boundaries are reconciled.',
+          'The reconciliation is not automatic. The carbon tax boundary is facility level and direct emissions only. The SGX disclosure boundary is the group, and it includes Scope 2 and, where material, Scope 3. A company that reports carbon tax figures directly into its sustainability report without reconciliation will produce a Scope 1 number that excludes facilities below the threshold and may exclude emissions from leased assets or joint ventures.',
+          'The carbon tax also creates a disclosed cost that feeds the financial statements. Companies should consider whether the carbon tax liability is material enough to disclose as a cost, and whether the expected increase in the rate to 2030 constitutes a climate related risk that requires disclosure under IFRS S2. For facilities with long asset lives, the forward rate schedule is a quantifiable transition risk.',
+        ],
+      },
+      {
+        heading: 'Planning steps for 2026 and beyond',
+        id: 'carbon-tax-planning-steps',
+        body: [
+          'The first step is to confirm facility level liability. Companies should map each facility against the 25,000 tonne threshold using the most recent verified emissions data, and identify any facility close to the threshold that could cross it as production grows. A facility at 22,000 tonnes today is a 2027 liability if output rises.',
+          'The second step is to build a year by year cost projection across the rate schedule, incorporating the transition allowance where applicable. The projection should run to 2030 and should be sensitised for production volume and for the abatement projects in the decarbonisation plan. This projection is the basis for both budgeting and for the transition risk disclosure under IFRS S2.',
+          'The third step is to align the carbon tax data with the GHG inventory. A single data model, with facility level activity data feeding both the NEA return and the group inventory, reduces the risk of restatement and supports assurance. Companies preparing for ISSB reporting should treat the carbon tax return as one output of the inventory, not as a parallel exercise.',
+          'The fourth step is to evaluate abatement against the forward rate. At S$45 per tonne and rising, projects that were marginal at S$5 per tonne may now clear the hurdle rate. Internal carbon pricing, set at or above the forward tax rate, is a practical way to embed this in capital allocation decisions.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'carbon-accounting',
+      'ghg-inventory',
+      'decarbonisation',
+      'climate-risk',
+    ],
+    relatedArticles: [
+      'singapore-climate-reporting-what-applies-and-when',
+      'internal-carbon-pricing-singapore',
+      'singapore-mandatory-climate-reporting-issb-ifrs-s1-s2-readiness',
+      'carbon-accounting-team-training-singapore',
+    ],
+    tags: [
+      'Singapore carbon tax',
+      'carbon pricing',
+      'NEA',
+      'SGX climate reporting',
+      'decarbonisation',
+    ],
+    seo: {
+      title: 'Singapore Carbon Tax Rate 2026: S$45 per Tonne Explained',
+      description: 'Singapore\'s carbon tax rate is S$45 per tonne of CO2e in 2026. What the rate applies to, the 25,000 tonne threshold, the transition allowance, and how to plan.',
+      primaryKeyword: 'singapore carbon tax 2026',
+      secondaryKeywords: [
+        'singapore carbon tax rate',
+        'singapore carbon tax trajectory',
+        'singapore carbon tax allowance',
+        'singapore carbon tax increase',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'malaysia-sustainability-reporting-requirements-bursa-malaysia',
     title: 'Malaysia Sustainability Reporting Requirements: Bursa Malaysia Guide',
     excerpt: 'Bursa Malaysia\'s Sustainability Reporting Guide requires listed issuers to report against prescribed indicators and, from 2025, to apply ISSB-aligned disclosure. Here is what the requirements actually demand and how to prepare.',
