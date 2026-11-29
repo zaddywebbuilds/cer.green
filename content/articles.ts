@@ -58,6 +58,105 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'product-carbon-footprint-methodology-iso-14067',
+    title: 'Product Carbon Footprint: ISO 14067 Methodology for Singapore Manufacturers',
+    excerpt: 'A product carbon footprint quantifies the GHG emissions of one product across its life cycle, following ISO 14067. Here is how Singapore manufacturers build one that survives buyer scrutiny and CBAM verification.',
+    type: 'Guide',
+    categorySlug: 'carbon-climate',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-11-28',
+    intro: [
+      'A product carbon footprint (PCF) is the total greenhouse gas emissions attributable to one product, expressed in kilograms of carbon dioxide equivalent (kg CO2e), calculated across a defined life cycle boundary and reported according to ISO 14067. It is not the same as a corporate GHG inventory: a PCF is built per product, per functional unit, and per boundary, and it draws on the same activity data as your Scope 1, 2 and 3 accounts but reorganises it around what the product actually carries.',
+      'For Singapore manufacturers and exporters, PCFs have moved from a marketing exercise to a procurement condition. EU buyers subject to CSRD disclosure and CBAM reporting ask suppliers for product-level figures with a stated methodology. ISO 14067:2018, Greenhouse gases, Carbon footprint of products, Requirements and guidelines for quantification, is the reference standard those requests usually point to, and it builds directly on ISO 14040 and ISO 14044 life cycle assessment principles.',
+      'This guide sets out what ISO 14067 requires, how a PCF differs from an LCA and from a Scope 3 category 1 calculation, and the practical steps a Singapore company should take to produce a figure that a buyer, an assurance provider or a customs authority will accept.',
+    ],
+    sections: [
+      {
+        heading: 'What ISO 14067 requires and how it differs from an LCA',
+        id: 'iso-14067-requirements',
+        body: [
+          'ISO 14067:2018 specifies principles, requirements and guidelines for quantifying and reporting the carbon footprint of a product, based on the life cycle assessment standards ISO 14040 and ISO 14044. It covers both a cradle-to-grave PCF, which runs from raw material extraction through to end-of-life, and a cradle-to-gate PCF, which stops at the point the product leaves your facility. The standard requires a stated functional unit or declared unit, a system boundary diagram, allocation rules where processes produce multiple outputs, and a data quality assessment.',
+          'The difference from a full LCA is one of scope, not rigour. An LCA under ISO 14044 can assess many environmental impact categories: acidification, eutrophication, water use, land use, resource depletion. A PCF under ISO 14067 assesses one impact category, climate change, using characterisation factors from the IPCC assessment reports. If your buyer asks for a PCF, they want the climate change indicator only, reported to ISO 14067. If they ask for an environmental footprint or an EPD, the scope is wider and ISO 14067 alone will not satisfy it.',
+          'ISO 14067 also requires that the PCF report disclose the boundary, the reference period, the geographic scope, the database versions used and any exclusions. A figure submitted without those disclosures is not a compliant PCF, even if the arithmetic is correct.',
+        ],
+      },
+      {
+        heading: 'PCF versus Scope 3 category 1: why the numbers differ',
+        id: 'pcf-vs-scope-3',
+        body: [
+          'Scope 3 category 1, purchased goods and services, is calculated at company level using the GHG Protocol Corporate Value Chain (Scope 3) Standard. It typically uses spend-based or average-data emission factors applied to procurement totals, and it allocates emissions to the company, not to individual products. A PCF is calculated at product level using process-specific activity data and a defined functional unit. The two figures will not reconcile exactly, and they are not meant to.',
+          'The practical consequence is that a company cannot lift a Scope 3 category 1 number and present it as a product carbon footprint. Buyers and CBAM verifiers will ask for the product-level boundary, the emission factors used per process step, and the allocation method. A spend-based estimate does not meet those tests. Where supplier-specific data is unavailable, ISO 14067 permits secondary data from recognised life cycle inventory databases, but the report must state which database and which version, and the data quality assessment must flag the reliance on secondary data.',
+          'For Singapore companies already running a GHG inventory under ISO 14064-1, the PCF work reuses the same emission factor library and metering data. The additional effort sits in mapping process inputs and outputs to the product\'s functional unit, and in obtaining upstream supplier-specific factors for the materials that dominate the footprint.',
+        ],
+      },
+      {
+        heading: 'How to build a PCF that survives buyer and verifier scrutiny',
+        id: 'building-a-pcf',
+        body: [
+          'Start with the functional unit and the boundary, because everything downstream depends on them. A functional unit stated as one kilogram of product is not equivalent to one unit sold, and the choice changes the reported figure. Document the decision and keep it stable across reporting years so year-on-year comparisons remain valid.',
+          'Then map the process steps and assign activity data to each. For a Singapore manufacturer, this usually means electricity metered at the facility (using the Singapore grid emission factor published by the National Environment Agency), fuel combusted on site, refrigerant losses, process inputs by mass, and transport of inbound materials. Each step needs an emission factor with a cited source and version.',
+          'Finally, run the data quality assessment and the uncertainty analysis that ISO 14067 requires, and have the report reviewed before it goes to a buyer. A PCF that reaches a customer without a stated methodology, boundary and data quality statement invites a request for rework, and repeated rework erodes the credibility of the whole programme.',
+        ],
+        list: [
+          'Define the functional unit or declared unit and the system boundary (cradle-to-gate or cradle-to-grave)',
+          'Map process steps and allocate activity data to each, with metered or invoiced quantities',
+          'Select emission factors with cited sources and versions, including the Singapore grid factor for electricity',
+          'Apply allocation rules for co-products and state them explicitly',
+          'Complete the data quality assessment and uncertainty analysis required by ISO 14067',
+          'Disclose boundary, reference period, database versions and exclusions in the PCF report',
+        ],
+      },
+      {
+        heading: 'Where PCFs connect to CBAM and EU buyer requirements',
+        id: 'pcf-cbam-link',
+        body: [
+          'CBAM covers cement, iron and steel, aluminium, fertilisers, electricity and hydrogen. For those goods, the embedded emissions declaration required under the CBAM regulation is calculated at installation and product level, and it shares the logic of a PCF even though the CBAM methodology is prescribed separately in the implementing regulations. A manufacturer that has built a PCF under ISO 14067 for a CBAM-covered product already holds most of the activity data and process mapping the CBAM declaration needs.',
+          'For non-CBAM goods, the driver is the buyer\'s own CSRD disclosure and their Scope 3 category 1 accounting. Large EU buyers are increasingly asking suppliers for product-level figures with a stated methodology, and ISO 14067 is the reference they cite. A Singapore supplier that can produce a compliant PCF on request has a commercial advantage over one that can only offer a spend-based estimate.',
+          'The two workstreams should be run together. Building a PCF for a CBAM-covered product and a separate CBAM data collection exercise duplicates effort and produces inconsistent figures. CER\'s CBAM readiness and life cycle assessment work is structured to produce one dataset that serves both.',
+        ],
+      },
+      {
+        heading: 'Common failure points in Singapore PCF projects',
+        id: 'pcf-failure-points',
+        body: [
+          'The most frequent failure is an undefined or shifting boundary. A company produces a cradle-to-gate figure for one buyer and a cradle-to-grave figure for another, then cannot explain why the numbers differ. Fix the boundary in a written methodology document and apply it consistently.',
+          'The second is over-reliance on secondary data for the dominant material. If 70 per cent of the footprint sits in one purchased input, a database average for that input will not survive scrutiny. Supplier-specific data collection for that one input is usually the highest-value action in the whole project.',
+          'The third is treating the PCF as a one-off. ISO 14067 figures are only useful if they are refreshed on a stated cycle, with the same boundary and factor sources, so that reductions are visible and defensible. Build the PCF into the annual reporting calendar alongside the corporate GHG inventory.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'life-cycle-assessment',
+      'carbon-accounting',
+      'cbam-readiness',
+      'ghg-inventory',
+    ],
+    relatedArticles: [
+      'scope-3-where-to-start',
+      'cbam-what-asian-exporters-need',
+      'iso-14064-1-vs-ghg-protocol',
+    ],
+    tags: [
+      'Product carbon footprint',
+      'ISO 14067',
+      'Life cycle assessment',
+      'CBAM',
+      'Scope 3',
+    ],
+    seo: {
+      title: 'Product Carbon Footprint: ISO 14067 Methodology Guide',
+      description: 'Product carbon footprint explained: how ISO 14067 quantification works for Singapore manufacturers, how a PCF differs from Scope 3 and LCA, and CBAM links.',
+      primaryKeyword: 'product carbon footprint',
+      secondaryKeywords: [
+        'product carbon footprint methodology',
+        'product carbon footprint vs lca',
+        'ISO 14067',
+        'product carbon footprint standards',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'singapore-carbon-tax-rate-2026',
     title: 'Singapore Carbon Tax Rate 2026: What Companies Pay and How to Plan',
     excerpt: 'Singapore\'s carbon tax rises to S$45 per tonne of CO2e in 2026, with a trajectory to S$50 to S$80 by 2030. Here is what the rate applies to, how the transition allowance works, and what Singapore companies should do now.',
