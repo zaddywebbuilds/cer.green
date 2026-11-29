@@ -55,7 +55,12 @@ jobs:
           fi
           SLUG=$(git diff --cached content/articles.ts | grep "^+  slug:" | head -1 | sed "s/.*slug: '//;s/'.*//")
           git commit -m "insights: add daily article ${SLUG}"
-          git push
+          # Retry up to 3 times in case a concurrent catch-up run pushed first.
+          for attempt in 1 2 3; do
+            git push && break
+            echo "Push rejected (attempt $attempt), rebasing..."
+            git pull --rebase
+          done
 
       - name: Trigger deploy
         run: |
