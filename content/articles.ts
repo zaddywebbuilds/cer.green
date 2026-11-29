@@ -58,6 +58,113 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'sustainable-procurement-supplier-standards-singapore',
+    title: 'Sustainable procurement: supplier standards for Singapore companies',
+    excerpt: 'Sustainable procurement turns supplier codes into measurable standards. This article sets out how Singapore buyers can structure supplier ESG requirements that survive audit and align with CSRD and CSDDD exposure.',
+    type: 'Article',
+    categorySlug: 'esg',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-11-23',
+    intro: [
+      'Sustainable procurement is the integration of environmental, social and governance criteria into purchasing decisions and supplier relationships, so that what a company buys is consistent with what it reports. For a Singapore buyer, that means moving beyond a signed supplier code of conduct to defined standards, evidence requirements and consequences that can be tested.',
+      'The pressure is now external. SGX-listed companies reporting under IFRS S2 must disclose Scope 3 emissions where material, and purchased goods and services sit in Category 1 of the GHG Protocol Corporate Value Chain Standard. European customers subject to the Corporate Sustainability Reporting Directive are pushing supplier data requests down the chain, and the Corporate Sustainability Due Diligence Directive adds a due diligence obligation on large EU buyers that reaches Asian suppliers directly.',
+      'Most Singapore companies already have a procurement policy. Few have one that specifies which supplier data is collected, in what format, at what frequency, and what happens when a supplier fails to provide it. This article sets out how to close that gap.',
+    ],
+    sections: [
+      {
+        heading: 'What sustainable procurement requires in practice',
+        id: 'what-sustainable-procurement-requires',
+        body: [
+          'A sustainable procurement programme has four working parts: a policy that states the criteria, a supplier segmentation that decides who is asked what, a data collection mechanism, and a governance process for acting on the results. Companies that skip the segmentation step ask every supplier the same questions and end up with a low response rate and unusable data.',
+          'The criteria should map to the reporting standards the company is already subject to. If you report under IFRS S2, the procurement standard needs to produce Scope 3 Category 1 data at the level of granularity your inventory requires. If you are responding to CSRD-linked customer requests, the criteria need to cover the datapoints those customers are obliged to report, including supplier energy use, emissions factors and, where relevant, social indicators.',
+          'This is why procurement cannot sit with the purchasing team alone. It needs input from sustainability, finance and legal, and it needs a named owner at management level.',
+        ],
+      },
+      {
+        heading: 'Segmenting suppliers before you ask for data',
+        id: 'segmenting-suppliers',
+        body: [
+          'Not every supplier should receive the same request. A practical segmentation uses two dimensions: spend and emissions or risk contribution. High spend and high emissions suppliers warrant primary data collection. Low spend and low emissions suppliers can be covered by spend-based estimates using published emissions factors.',
+          'For a Singapore company with regional operations, the segmentation should also flag suppliers in jurisdictions where the buyer has CSDDD exposure, and suppliers whose goods fall within CBAM scope. Those suppliers need a different conversation, and often a shorter deadline.',
+          'Document the segmentation rules. An assurance provider will ask why a particular supplier was excluded from primary data collection, and the answer needs to be a stated threshold rather than a judgement made after the fact.',
+        ],
+      },
+      {
+        heading: 'Setting supplier standards that can be evidenced',
+        id: 'supplier-standards-evidenced',
+        body: [
+          'A supplier standard is only useful if the evidence required is specified. Rather than asking suppliers to confirm they measure emissions, ask for the figure, the methodology used, the boundary covered and the reporting period. Where a supplier cannot provide primary data, the standard should define the fallback: a spend-based estimate using a named factor source, disclosed as an estimate.',
+          'The same discipline applies to social and governance criteria. A statement that a supplier complies with local labour law is not evidence. A requirement to disclose the site locations covered, the last audit date and the auditor is.',
+        ],
+        list: [
+          'Environmental: Scope 1 and 2 emissions for the reporting period, methodology and boundary stated',
+          'Environmental: energy consumption by fuel type, supporting ISO 50001 claims where made',
+          'Social: labour audit reports, site coverage and remediation status for any findings',
+          'Governance: anti-bribery policy, grievance mechanism and named responsible contact',
+          'Data quality: reporting period, calculation approach and whether figures are assured',
+        ],
+      },
+      {
+        heading: 'Contract terms and consequences',
+        id: 'contract-terms-consequences',
+        body: [
+          'Supplier standards carry weight only when they appear in contracts. The procurement policy should specify which clauses are mandatory in master services agreements and purchase orders, including an obligation to provide ESG data within a defined period, a right to request supporting evidence, and a defined escalation path for non-response.',
+          'Escalation should be proportionate. For most Singapore buyers, the first step is a reminder and a revised deadline, followed by a corrective action plan, and only then a commercial consequence. What matters is that the path is written down and applied consistently, because inconsistent application is what assurance providers and EU customers identify as a control weakness.',
+          'Where a supplier is critical and non-responsive, the buyer needs a documented decision on whether to continue the relationship with an estimate in place, or to change supplier. Both are defensible. An undocumented continuation is not.',
+        ],
+      },
+      {
+        heading: 'Data governance for procurement data',
+        id: 'procurement-data-governance',
+        body: [
+          'Supplier data collected through procurement becomes part of the company\'s ESG reporting dataset, and it inherits the same governance requirements. Each figure needs a source document, a date received, a named reviewer and a record of any adjustment made before it enters the inventory.',
+          'For Singapore companies preparing for assurance readiness, the practical test is whether a reviewer can trace a reported Scope 3 Category 1 figure back to a specific supplier submission and the calculation applied to it. If the trail runs through a shared inbox and a spreadsheet with no version control, the control will be tested and will fail.',
+          'A procurement platform is useful but not sufficient. The platform stores the data. The governance process decides what is accepted, what is estimated and what is excluded, and that process needs to be documented independently of the software.',
+        ],
+      },
+      {
+        heading: 'Where to start',
+        id: 'where-to-start',
+        body: [
+          'Begin with the suppliers that matter most for your reported emissions and your regulatory exposure, not with a full supplier census. A first cycle covering the top twenty suppliers by spend and estimated emissions will produce more usable data than a questionnaire sent to five hundred.',
+          'Run the first cycle as a pilot, review what came back, and adjust the questions before extending the programme. The suppliers who responded well will tell you which questions were answerable; the ones who did not will tell you where the fallback estimates are needed.',
+          'CER supports Singapore companies in designing sustainable procurement policies and supplier standards, and in linking the resulting data to Scope 3 inventories and assurance readiness. The work is usually a four to eight week engagement for a first cycle, depending on supplier count and existing data.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'sustainable-procurement',
+      'esg-data-kpis',
+      'scope-1-2-3',
+      'assurance-readiness',
+    ],
+    relatedArticles: [
+      'esg-data-governance-framework-singapore',
+      'scope-3-where-to-start',
+      'eu-csddd-supply-chain-due-diligence-asian-suppliers',
+      'what-assurance-providers-actually-test',
+    ],
+    tags: [
+      'Sustainable procurement',
+      'Supplier standards',
+      'Scope 3',
+      'ESG data governance',
+      'Singapore',
+    ],
+    seo: {
+      title: 'Sustainable procurement: supplier standards for Singapore',
+      description: 'Sustainable procurement means supplier ESG standards that can be evidenced and audited. How Singapore buyers should structure them for Scope 3 and CSRD.',
+      primaryKeyword: 'sustainable procurement',
+      secondaryKeywords: [
+        'sustainable procurement policy',
+        'sustainable procurement practices',
+        'supplier standards',
+        'Scope 3 Category 1',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'ghg-protocol-training-certification-what-it-covers',
     title: 'GHG Protocol Training Certification: What It Covers and Who Needs It',
     excerpt: 'A GHG Protocol training certification teaches the standard, not your inventory. Here is what the courses cover, what they do not, and how Singapore companies should pair them with ISO 14064-1 and SGX reporting obligations.',
