@@ -58,6 +58,119 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'malaysia-sustainability-reporting-requirements-bursa-malaysia',
+    title: 'Malaysia Sustainability Reporting Requirements: Bursa Malaysia Guide',
+    excerpt: 'Bursa Malaysia\'s Sustainability Reporting Guide requires listed issuers to report against prescribed indicators and, from 2025, to apply ISSB-aligned disclosure. Here is what the requirements actually demand and how to prepare.',
+    type: 'Guide',
+    categorySlug: 'asean',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-11-24',
+    intro: [
+      'Malaysia sustainability reporting requirements are set by Bursa Malaysia\'s Sustainability Reporting Guide, which requires every listed issuer to publish a sustainability statement in its annual report covering material economic, environmental and social risks and opportunities. The Guide is now in its third edition, effective for annual reports for financial years ending on or after 31 December 2025, and it aligns the sustainability statement with the IFRS S1 and S2 disclosure baseline.',
+      'For Singapore groups with Malaysian subsidiaries or listings, the practical question is not whether to report but how far the Bursa requirements diverge from SGX climate reporting and what evidence an assurance provider will expect. The Guide prescribes four content elements, a set of common indicators, and an internal review process that mirrors financial reporting controls.',
+      'This article sets out what the Bursa Malaysia Sustainability Reporting Guide requires, how the third edition changes the baseline, and what a defensible statement looks like for a Malaysian issuer or a regional group reporting into Malaysia.',
+    ],
+    sections: [
+      {
+        heading: 'What Bursa Malaysia requires listed issuers to disclose',
+        id: 'bursa-malaysia-disclosure-requirements',
+        body: [
+          'The Sustainability Reporting Guide sits under Paragraph 9.45 of the Bursa Malaysia Main Market Listing Requirements, which obliges a listed issuer to include a sustainability statement in its annual report. The statement must address material sustainability matters, describe the issuer\'s sustainability governance, and report performance against indicators the issuer has identified as material.',
+          'The Guide sets out four content elements: governance, strategy, risk management, and metrics and targets. These map directly onto the IFRS S1 and S2 architecture, which is why the third edition is often described as an ISSB alignment rather than a new framework. Issuers already reporting under the second edition will recognise the structure but will need to tighten the linkage between material matters, risks and financial effects.',
+          'The Guide also requires the statement to be reviewed internally before publication, with the board or a board committee taking responsibility for its accuracy. This is the point at which many issuers discover that their sustainability data has no equivalent of a financial close process.',
+        ],
+      },
+      {
+        heading: 'The common indicators and what they cover',
+        id: 'common-indicators',
+        body: [
+          'The Guide specifies a set of common indicators that every listed issuer must report, regardless of sector, unless the indicator is not material and the omission is explained. These cover anti-corruption, community investment, employee health and safety, diversity, energy consumption, emissions, water, and waste.',
+          'The emissions indicators require Scope 1 and Scope 2 figures, with Scope 3 required where the issuer has identified it as material. For a manufacturing or logistics issuer, Scope 3 is almost always material, and the Guide expects the issuer to state which categories it has assessed and which it has excluded.',
+          'Energy, water and waste indicators must be reported in absolute terms and, where practicable, with intensity ratios. The Guide does not prescribe a single intensity denominator, so issuers should choose one that reflects operational output and apply it consistently across years.',
+        ],
+      },
+      {
+        heading: 'What changed in the third edition',
+        id: 'third-edition-changes',
+        body: [
+          'The third edition of the Bursa Malaysia Sustainability Reporting Guide, issued in September 2022, moved the baseline from a principles-based statement to one anchored in the IFRS S1 and S2 architecture. It introduced the requirement to describe climate-related risks and opportunities in line with the TCFD recommendations, which are now consolidated into IFRS S2.',
+          'It also strengthened the expectation that issuers disclose how sustainability matters affect their financial position and cash flows, not only their operational footprint. This is the same shift SGX has made for climate reporting, and it is the area where most issuers still fall short.',
+          'The Guide is supported by a set of illustrative disclosures and a sector guide series. Issuers in the construction, plantation, energy and financial services sectors have sector-specific guidance that sets out the indicators most likely to be material.',
+        ],
+        list: [
+          'Governance: board oversight and management responsibility for sustainability matters.',
+          'Strategy: material matters, their financial effects, and the time horizon over which they are expected to crystallise.',
+          'Risk management: how sustainability risks are identified, assessed and managed within the enterprise risk framework.',
+          'Metrics and targets: performance against common indicators and any targets the issuer has set.',
+        ],
+      },
+      {
+        heading: 'How Bursa Malaysia compares with SGX and ISSB',
+        id: 'bursa-sgx-issb-comparison',
+        body: [
+          'SGX requires climate reporting on an IFRS S2 basis for issuers in prescribed sectors from FY2025, with a phased extension to other issuers. Bursa Malaysia\'s third edition aligns the sustainability statement with IFRS S1 and S2 but does not yet mandate full ISSB adoption for all issuers; the National Sustainability Reporting Framework announced by the Securities Commission Malaysia sets out a phased move to ISSB-aligned reporting for Main Market issuers from FY2025 onwards.',
+          'For a Singapore group with a Malaysian subsidiary, the practical consequence is that the parent\'s SGX climate report and the subsidiary\'s Bursa statement should draw on the same underlying data. If they do not, the group has a consistency problem that an assurance provider will flag.',
+          'The cleanest approach is to run one group-level inventory under ISO 14064-1 or the GHG Protocol, then map the outputs to each jurisdiction\'s required indicators. That avoids the common failure mode of two parallel data collections that produce different numbers for the same facility.',
+        ],
+      },
+      {
+        heading: 'Assurance and internal review expectations',
+        id: 'assurance-internal-review',
+        body: [
+          'Bursa Malaysia does not currently mandate external assurance of the sustainability statement, but the Guide expects an internal review process with defined roles, a documented data trail and board sign-off. In practice, issuers that intend to seek external assurance later should build the internal review to the same standard now.',
+          'The evidence an assurance provider will ask for is predictable: source documents for each indicator, the calculation methodology, the boundary and consolidation approach, and the reviewer\'s sign-off. Issuers that cannot produce these for a given indicator should treat that as a control gap rather than a disclosure problem.',
+          'For groups with operations in both Malaysia and Singapore, the internal review should be designed once and applied in both jurisdictions. The underlying controls are the same; only the reporting template differs.',
+        ],
+      },
+      {
+        heading: 'Practical steps for a Malaysian issuer or regional group',
+        id: 'practical-steps',
+        body: [
+          'Start with the materiality assessment. The Guide requires the issuer to explain how material matters were identified, who was involved and how the results were applied. A materiality assessment that cannot be reconstructed from documentation will not survive review.',
+          'Then close the data gap on the common indicators. For most issuers the binding constraint is not the emissions calculation but the energy, water and waste data, which often sits with facilities teams outside the sustainability function.',
+          'Finally, map the statement to the group\'s other reporting obligations. A Malaysian issuer that is also part of a Singapore-listed group, or that exports to the EU and faces CBAM, should ensure the same activity data feeds the Bursa statement, the SGX climate report and any CBAM declaration. One dataset, multiple outputs, is the only defensible model.',
+        ],
+        list: [
+          'Document the materiality process, including stakeholders consulted and criteria applied.',
+          'Confirm the reporting boundary and consolidation approach before collecting data.',
+          'Assign owners for each common indicator and set a data cut-off date.',
+          'Run an internal review with a documented sign-off before board approval.',
+          'Reconcile the Bursa statement against any group-level or SGX disclosure.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'sustainability-reporting',
+      'materiality-assessment',
+      'ghg-inventory',
+      'assurance-readiness',
+    ],
+    relatedArticles: [
+      'asean',
+      'ifrs-s1-s2-adoption-asia-jurisdictions',
+      'acra-sustainability-reporting-timeline',
+      'sgx-climate-reporting-assurance-readiness',
+    ],
+    tags: [
+      'Malaysia',
+      'Bursa Malaysia',
+      'Sustainability Reporting',
+      'ASEAN',
+      'ISSB',
+    ],
+    seo: {
+      title: 'Malaysia Sustainability Reporting Requirements: Bursa Guide',
+      description: 'Bursa Malaysia sustainability reporting requirements explained: the third edition Guide, common indicators, ISSB alignment and assurance readiness.',
+      primaryKeyword: 'malaysia sustainability reporting requirements',
+      secondaryKeywords: [
+        'bursa malaysia sustainability reporting guide',
+        'malaysia sustainability reporting framework',
+        'bursa malaysia sustainability reporting',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'sustainable-procurement-supplier-standards-singapore',
     title: 'Sustainable procurement: supplier standards for Singapore companies',
     excerpt: 'Sustainable procurement turns supplier codes into measurable standards. This article sets out how Singapore buyers can structure supplier ESG requirements that survive audit and align with CSRD and CSDDD exposure.',
