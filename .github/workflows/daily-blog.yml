@@ -55,11 +55,12 @@ jobs:
           fi
           SLUG=$(git diff --cached content/articles.ts | grep "^+  slug:" | head -1 | sed "s/.*slug: '//;s/'.*//")
           git commit -m "insights: add daily article ${SLUG}"
-          # Retry up to 3 times in case a concurrent catch-up run pushed first.
+          # Retry up to 3 times in case a concurrent run pushed first.
           for attempt in 1 2 3; do
             git push && break
-            echo "Push rejected (attempt $attempt), rebasing..."
-            git pull --rebase
+            echo "Push rejected (attempt $attempt), merging remote..."
+            git rebase --abort 2>/dev/null || true
+            git pull --no-rebase -X theirs
           done
 
       - name: Trigger deploy

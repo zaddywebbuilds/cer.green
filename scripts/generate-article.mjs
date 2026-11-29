@@ -149,10 +149,14 @@ const TOPIC_POOL = {
     'Regional supply chain due diligence exposure',
   ],
   regulation: [
-    'CBAM obligations for Asian exporters',
     'EU CSDDD supply chain due diligence reach into Asia',
     'IFRS S1 and S2 adoption across Asian jurisdictions',
     'Voluntary carbon market integrity rules',
+    'Singapore mandatory climate reporting under SGX and MAS',
+    'Nature-related financial disclosure obligations',
+    'Carbon border adjustment mechanism impact on Asian manufacturers',
+    'EU taxonomy alignment requirements for Asian corporates',
+    'TCFD successor frameworks and what changes for reporters',
   ],
   training: [
     'Building an internal sustainability capability',
