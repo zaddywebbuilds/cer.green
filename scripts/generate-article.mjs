@@ -76,10 +76,10 @@ const QUERY_SEEDS = {
     'thailand sustainability disclosure',
   ],
   regulation: [
-    'cbam requirements',
-    'eu csddd',
-    'ifrs s2',
-    'carbon credit rules',
+    'eu csddd supply chain',
+    'ifrs s2 climate disclosure',
+    'singapore mandatory climate reporting',
+    'nature disclosure regulations',
   ],
   training: [
     'carbon accounting course',
