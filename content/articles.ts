@@ -58,6 +58,101 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'what-is-iso-14064-3',
+    title: 'What is ISO 14064-3? Verification and Validation Explained',
+    excerpt: 'ISO 14064-3 is the standard that governs how greenhouse gas statements are verified and validated. This article explains what it requires, how verifiers apply it, and what Singapore companies must prepare before an assurance engagement begins.',
+    type: 'Article',
+    categorySlug: 'standards',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '',
+    intro: [
+      'ISO 14064-3 is the international standard that specifies requirements for verifying greenhouse gas (GHG) statements and validating GHG projects. It is the rulebook the assurance provider follows: it sets out how the verifier plans the engagement, assesses materiality, evaluates the GHG data and controls, and concludes whether the statement is materially correct. If your company is preparing for third party assurance of a GHG inventory or a sustainability report that includes emissions data, ISO 14064-3 is the standard against which your evidence will be tested.',
+      'The standard sits alongside ISO 14064-1, which covers quantification and reporting of GHG emissions at the organisation level, and ISO 14064-2, which covers GHG projects. ISO 14064-3 does not tell you how to measure emissions; it tells the verifier how to examine what you have measured. That distinction matters for companies in Singapore preparing for SGX climate reporting and for the assurance that large listed issuers must obtain under the SGX sustainability reporting rules.',
+      'This article explains what ISO 14064-3 requires in practice, how a verification engagement under it unfolds, and what evidence Singapore companies should retain before the verifier arrives. It is written for sustainability, finance and operations teams that will be on the receiving end of a verification, not for verifiers themselves.',
+    ],
+    sections: [
+      {
+        heading: 'What ISO 14064-3 actually requires',
+        id: 'what-iso-14064-3-requires',
+        body: [
+          'ISO 14064-3 sets out requirements for the verification body and the verification team, not for the reporting company directly. It covers the agreement between the verifier and the client, the competence of the verification team, the planning of the verification, the assessment of the GHG statement against the agreed criteria, the evaluation of evidence, and the content of the verification statement. The standard also addresses validation, which applies to GHG project plans rather than to historical inventories.',
+          'The core concept is materiality. The verifier must agree a materiality threshold with the client before the engagement begins, and then design a sampling and evidence collection approach that gives reasonable or limited assurance against that threshold. The standard recognises two levels of assurance: reasonable assurance, where the verifier concludes the statement is materially correct with a high level of confidence, and limited assurance, where the conclusion is expressed negatively, meaning nothing has come to the verifier\'s attention that suggests the statement is materially misstated.',
+          'ISO 14064-3 also requires the verifier to assess inherent risk, including the risk of misstatement arising from the nature of the emissions source, the data systems, and the controls in place. A company with manual spreadsheets, undocumented estimation methods, and no internal review will be assessed as higher risk, which means more sampling, more questions, and more time. A company with documented methodologies, system controls, and a clear audit trail will move through verification faster.',
+        ],
+      },
+      {
+        heading: 'How a verification under ISO 14064-3 unfolds',
+        id: 'verification-process',
+        body: [
+          'The engagement begins with a contract and a pre-engagement meeting where the scope, the GHG statement, the criteria (for example, ISO 14064-1, the GHG Protocol Corporate Standard, or SGX listing rules), the level of assurance, and the materiality threshold are agreed. The verifier then conducts a strategic review of the organisation and its emissions profile, and develops a verification plan that sets out what will be tested, where, and how.',
+          'The evidence collection phase involves document review, data testing, and interviews. The verifier will trace emissions figures back to source documents such as utility bills, fuel purchase records, refrigerant logs, and transport invoices. For Scope 2, the verifier will check the emission factors used and the calculation method. For Scope 3, the verifier will examine the basis of estimation, the source of activity data, and the assumptions behind any modelled figures. Site visits may be required where the verifier needs to observe processes or systems directly.',
+          'At the end of the process the verifier issues a verification statement and a verification report. If the verifier finds misstatements, the company is given the opportunity to correct them before the statement is finalised. If the misstatements are material and uncorrected, the verifier will issue a modified conclusion. The verification statement is a public-facing document in most assurance engagements, and companies should expect its content to be scrutinised by investors and regulators.',
+        ],
+      },
+      {
+        heading: 'What Singapore companies must prepare before the verifier arrives',
+        id: 'what-to-prepare',
+        body: [
+          'Preparation for ISO 14064-3 verification is largely an exercise in evidence retention and documentation discipline. The verifier is not there to help you build your inventory; the verifier is there to test whether your inventory is supported by evidence. Companies that treat verification as a final checkpoint rather than an ongoing discipline tend to face longer engagements, more findings, and higher costs.',
+          'The following evidence should be in place before the engagement begins:',
+        ],
+        list: [
+          'A documented inventory management plan that sets out the organisational boundary, the consolidation approach (operational control, financial control, or equity share), the emission sources included and excluded, and the calculation methodologies for each source.',
+          'Source documents for all activity data, retained in a form that allows a verifier to trace a reported figure back to a utility bill, invoice, meter reading, or log.',
+          'A record of the emission factors used, including the version and source (for example, the Singapore grid emission factor published by the National Environment Agency, or the UK DEFRA factors), and the date on which they were applied.',
+          'Evidence of internal review and sign-off, showing that the inventory has been checked by someone other than the person who compiled it.',
+          'For Scope 3, documentation of the estimation method, the data source, and the assumptions, including any supplier-specific data and the basis on which it was accepted.',
+          'A log of any restatements from prior years, with the reason for the restatement and the effect on the reported figures.',
+        ],
+      },
+      {
+        heading: 'Reasonable assurance versus limited assurance',
+        id: 'reasonable-versus-limited',
+        body: [
+          'The distinction between reasonable and limited assurance is one of depth, not of principle. In a reasonable assurance engagement, the verifier gathers sufficient evidence to conclude positively that the GHG statement is materially correct. In a limited assurance engagement, the verifier gathers less evidence and concludes negatively, meaning nothing has come to the verifier\'s attention to suggest material misstatement. Limited assurance is the more common level for sustainability reporting, including the assurance that SGX requires for large listed issuers under its climate reporting rules.',
+          'The practical consequence for the reporting company is that limited assurance still requires a defensible inventory, but the sampling intensity is lower. Companies should not treat limited assurance as a lighter exercise in documentation: the verifier will still test the underlying records, and a finding at limited assurance can be just as damaging to credibility as a finding at reasonable assurance. The difference is in the extent of testing, not in the standard of evidence required to support a reported figure.',
+          'Companies planning to move from limited to reasonable assurance over time should build their evidence trail now. The controls, documentation, and internal review processes that support reasonable assurance take more than one reporting cycle to embed, and verifiers will expect to see a track record of consistent application before they accept a reasonable assurance engagement.',
+        ],
+      },
+      {
+        heading: 'Common findings under ISO 14064-3 and how to avoid them',
+        id: 'common-findings',
+        body: [
+          'The most frequent findings in verification engagements relate to boundary definition, emission factor selection, and the treatment of estimates. Companies often fail to document why a particular facility or entity was included or excluded, or apply emission factors inconsistently across sites or years. Estimates are sometimes presented without the basis of estimation, which makes them difficult for a verifier to test.',
+          'Another common issue is the treatment of renewable energy and certificates. If a company claims a market-based Scope 2 figure using renewable energy certificates, the verifier will need to see the retirement evidence and confirm that the certificates meet the quality criteria in the GHG Protocol Scope 2 Guidance. Claims that cannot be supported by retirement evidence will be adjusted or removed.',
+          'The most effective way to avoid findings is to run an internal pre-verification review against the ISO 14064-3 requirements before the external verifier is engaged. This is the same logic as a pre-audit readiness review under ISO 14001 or ISO 50001: it identifies gaps while there is still time to close them, and it gives the verifier a cleaner starting position.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'iso-14064',
+      'assurance-readiness',
+      'ghg-inventory',
+    ],
+    relatedArticles: [
+      'iso-14064-1-vs-ghg-protocol',
+      'what-assurance-providers-actually-test',
+      'sgx-climate-reporting-assurance-readiness',
+    ],
+    tags: [
+      'ISO 14064-3',
+      'GHG verification',
+      'Assurance readiness',
+      'Singapore',
+    ],
+    seo: {
+      title: 'What is ISO 14064-3? GHG Verification Explained',
+      description: 'ISO 14064-3 sets the requirements for GHG verification and validation. What it requires, how verifiers apply it, and what Singapore companies must prepare.',
+      primaryKeyword: 'what is iso 14064-3',
+      secondaryKeywords: [
+        'iso 14064-3',
+        'iso 14064-3 requirements',
+        'ghg verification',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'green-bond-framework-singapore-issuers',
     title: 'Green Bond Framework: What Singapore Issuers Must Set Out',
     excerpt: 'A green bond framework is the document that governs how proceeds are raised, allocated and reported. For Singapore issuers it must align with ICMA principles and the MAS Green Bond Grant Scheme, and stand up to pre-issuance review.',
