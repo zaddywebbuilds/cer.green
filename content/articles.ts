@@ -58,6 +58,103 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'ifrs-s2-effective-date-asia-application',
+    title: 'IFRS S2 effective date: when it applies to Asian companies',
+    excerpt: 'The IFRS S2 effective date is 1 January 2024 for entities adopting ISSB Standards, but for most Singapore and ASEAN companies the binding date is set by SGX, ACRA or their home regulator. Here is what actually applies, and when.',
+    type: 'Article',
+    categorySlug: 'regulation',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-11-25',
+    intro: [
+      'IFRS S2 Climate-related Disclosures has an effective date of 1 January 2024, applying to annual reporting periods beginning on or after that date. That is the date the standard itself takes effect for any entity that adopts ISSB Standards. It is not the date your company must start reporting: that depends on which regulator in your jurisdiction has incorporated IFRS S2 into local listing rules or company law, and on the thresholds it has set.',
+      'This distinction matters because the search query "IFRS S2 effective date" returns two different answers depending on who is asking. For a preparer in a voluntary adoption jurisdiction, 1 January 2024 is the answer. For an SGX-listed issuer in Singapore, the operative dates run through SGX\'s climate reporting rules, ACRA\'s sustainability reporting framework for large non-listed companies, and MAS requirements for financial institutions. None of these simply imports the ISSB effective date without modification.',
+      'Early adoption is permitted under IFRS S2, provided the entity applies IFRS S1 at the same time. IFRS S2 cannot be applied on its own: the two standards are a package, and an entity that discloses climate-related information under IFRS S2 without applying IFRS S1 has not complied with either. This is the first thing to check in any adoption plan.',
+      'The paragraphs below set out what the effective date means in practice, how the Singapore and wider ASEAN timelines interact with it, and what a company should have in place before its first IFRS S2 reporting period begins.',
+    ],
+    sections: [
+      {
+        heading: 'What the IFRS S2 effective date actually says',
+        id: 'what-ifrs-s2-effective-date-says',
+        body: [
+          'IFRS S2 was issued by the International Sustainability Standards Board in June 2023. Its effective date is for annual reporting periods beginning on or after 1 January 2024. An entity with a 31 December year end therefore applies IFRS S2 for the first time in its financial year ending 31 December 2025, unless it elects early adoption.',
+          'The standard includes transitional reliefs that soften the first years. Relief is available for Scope 3 greenhouse gas emissions for the first annual reporting period, for the use of the GHG Protocol methodology, and for comparative information in the first year. These reliefs do not change the effective date; they change what must be disclosed once reporting begins.',
+          'IFRS S2 must be applied together with IFRS S1 General Requirements for Disclosure of Sustainability-related Financial Information. IFRS S1 has the same effective date and the same requirement to be applied as a package. A company cannot report climate disclosures under IFRS S2 while omitting the governance, strategy, risk management and metrics architecture that IFRS S1 imposes.',
+        ],
+      },
+      {
+        heading: 'Why the ISSB date is not the date that binds most Asian companies',
+        id: 'issb-date-versus-local-date',
+        body: [
+          'The ISSB issues standards; it does not enforce them. IFRS S2 becomes mandatory only when a jurisdiction incorporates it into law or listing rules. Until then, the effective date is a statement about the standard\'s own terms, not an obligation on any particular company.',
+          'Across Asia, adoption is proceeding at different speeds and through different instruments. Some jurisdictions have issued roadmaps with staged commencement by market capitalisation. Others have consulted but not finalised. A small number permit voluntary adoption with a statement of compliance. The practical question for a preparer is therefore not "what is the IFRS S2 effective date" but "has my regulator adopted IFRS S2, and from which reporting period does it apply to an entity of my size and listing status".',
+          'This is why two companies in the same sector, one listed in Singapore and one listed in another ASEAN market, can face first IFRS S2 reporting years several years apart, even though both cite the same standard.',
+        ],
+      },
+      {
+        heading: 'The Singapore position: SGX, ACRA and MAS',
+        id: 'singapore-position-sgx-acra-mas',
+        body: [
+          'In Singapore, climate reporting obligations for SGX-listed issuers are set by SGX RegCo through the Sustainability Reporting Rules in the Listing Rules, aligned with the ISSB Standards. SGX has phased implementation by listing tier and, for some categories, by market capitalisation, so the first reporting year differs across issuers. Issuers should confirm their own commencement year against the current SGX rules rather than assume a single date applies to all listed companies.',
+          'For large non-listed companies, ACRA\'s sustainability reporting framework sets out a separate timeline and set of thresholds. Directors and finance teams in large private groups should check whether they fall within ACRA\'s scope, because the obligations are not confined to listed entities.',
+          'For financial institutions, MAS has issued its own requirements on climate-related disclosures, drawing on the ISSB Standards and on the supervisory expectations in MAS Notice 610 and related guidance for banks, insurers and asset managers. A bank preparing IFRS S2 disclosures for SGX purposes should expect to satisfy both the listing rule and MAS supervisory expectations, which are not identical in every respect.',
+        ],
+      },
+      {
+        heading: 'What to have ready before your first IFRS S2 reporting period begins',
+        id: 'preparation-before-first-period',
+        body: [
+          'The effective date starts the clock on the reporting period, not on the work. A company whose first IFRS S2 year begins on 1 January of a given year needs its data, controls and governance in place before that date, because the disclosures cover the period from day one.',
+          'The practical preparation list is short but demanding.',
+        ],
+        list: [
+          'Confirm your commencement year against your regulator\'s rules, by listing tier, market capitalisation and entity type. Do not rely on the ISSB effective date alone.',
+          'Establish a Scope 1 and Scope 2 GHG inventory to the GHG Protocol Corporate Standard, and a Scope 3 inventory covering the categories that are relevant and material. IFRS S2 requires Scope 3 disclosure, subject to the transitional relief in the first year.',
+          'Build a climate risk register that separates physical risk from transition risk, and that links to the scenarios you will use for resilience assessment. IFRS S2 requires a climate resilience assessment, and in practice this means scenario analysis.',
+          'Put in place the governance and controls that will let an assurance provider test the numbers. IFRS S2 disclosures are increasingly subject to limited assurance, and the evidence trail needs to exist before the first reporting cycle, not after it.',
+          'Reconcile the IFRS S2 disclosures with the financial statements. IFRS S2 requires cross-referencing to the financial statements where climate matters affect the numbers, and this is where most first-year reports fail review.',
+        ],
+      },
+      {
+        heading: 'How CER can help',
+        id: 'how-cer-can-help',
+        body: [
+          'CER works with SGX-listed issuers, large non-listed groups and financial institutions across Singapore and ASEAN on IFRS S1 and S2 readiness. That includes determining the applicable commencement year and thresholds for your entity, building or reviewing the GHG inventory that underpins the metrics disclosures, running the scenario analysis for the resilience assessment, and preparing the evidence trail that assurance providers will test.',
+          'If your first IFRS S2 reporting period is approaching and the data infrastructure is not yet in place, the work to close that gap should start in the current financial year. CER\'s advisory and training teams can scope the gap and set out a sequenced plan against your regulator\'s timeline.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'sustainability-reporting',
+      'climate-risk',
+      'ghg-inventory',
+      'assurance-readiness',
+    ],
+    relatedArticles: [
+      'singapore-mandatory-climate-reporting-issb-ifrs-s1-s2-readiness',
+      'ifrs-s1-s2-adoption-asia-jurisdictions',
+      'acra-sustainability-reporting-timeline',
+      'singapore-climate-reporting-what-applies-and-when',
+    ],
+    tags: [
+      'IFRS S2',
+      'ISSB',
+      'Climate reporting',
+      'SGX',
+      'Singapore',
+    ],
+    seo: {
+      title: 'IFRS S2 effective date: when it applies in Asia',
+      description: 'IFRS S2 takes effect for periods beginning on or after 1 January 2024, but Singapore and ASEAN companies should check SGX, ACRA and MAS dates instead.',
+      primaryKeyword: 'ifrs s2 effective date',
+      secondaryKeywords: [
+        'ifrs s1 and s2 effective date',
+        'is ifrs s2 mandatory',
+        'singapore mandatory climate reporting',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'what-is-iso-14064-3',
     title: 'What is ISO 14064-3? Verification and Validation Explained',
     excerpt: 'ISO 14064-3 is the standard that governs how greenhouse gas statements are verified and validated. This article explains what it requires, how verifiers apply it, and what Singapore companies must prepare before an assurance engagement begins.',
