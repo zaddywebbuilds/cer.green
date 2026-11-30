@@ -548,9 +548,13 @@ function parseArticle(raw, category) {
     throw new Error(`seo.title is ${seoTitleLength} characters, must be 45 to 65.`);
   }
 
+  // Trim at the last word boundary within 160 chars rather than hard-rejecting.
+  if ((seo.description ?? '').length > 160) {
+    seo.description = seo.description.slice(0, 160).replace(/\s+\S*$/, '');
+  }
   const descriptionLength = (seo.description ?? '').length;
-  if (descriptionLength < 120 || descriptionLength > 160) {
-    throw new Error(`seo.description is ${descriptionLength} characters, must be 120 to 160.`);
+  if (descriptionLength < 120) {
+    throw new Error(`seo.description is ${descriptionLength} characters, must be at least 120.`);
   }
 
   const clash = findOverlap(obj.title, obj.seo?.primaryKeyword);
