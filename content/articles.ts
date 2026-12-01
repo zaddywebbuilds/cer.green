@@ -58,6 +58,118 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'board-esg-oversight-singapore',
+    title: 'Board ESG Oversight: What Singapore Directors Must Actually Do',
+    excerpt: 'Board ESG oversight is not a committee name. It is a documented allocation of responsibility, a reporting line into the board, and evidence that directors challenged the numbers. Here is what SGX and IFRS S1 and S2 expect of Singapore boards.',
+    type: 'Guide',
+    categorySlug: 'esg',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '',
+    intro: [
+      'Board ESG oversight means the board has formally assigned responsibility for sustainability matters, receives sustainability information on a defined cadence, and can show that it interrogated that information before approving the sustainability report. It is a governance arrangement with evidence behind it, not a statement in an annual report that the board \'takes sustainability seriously\'.',
+      'The requirement is now explicit. SGX Listing Rule 711A requires issuers to prepare a sustainability report, and Practice Note 7.6 sets out the primary components, including the board statement and the governance structure that sits beneath it. IFRS S1, which SGX has aligned its climate reporting requirements with on a phased basis, requires disclosure of the governance body or bodies responsible for climate-related risks and opportunities, how responsibilities are reflected in mandates, role descriptions and policies, and how the board is informed.',
+      'For most Singapore issuers the gap is not intent. It is documentation. Directors are asked to sign a board statement on a topic where the underlying data has been assembled by a small team, reviewed by no one independent, and presented once a year in a pack nobody has time to challenge. This article sets out what oversight has to look like to survive scrutiny from regulators, assurance providers and investors.',
+    ],
+    sections: [
+      {
+        heading: 'What SGX requires of the board on sustainability',
+        id: 'what-sgx-requires-board-sustainability',
+        body: [
+          'Practice Note 7.6 of the SGX Listing Rules requires a board statement confirming that the board has considered sustainability issues in the issuer\'s strategy and determined its material ESG factors, and that the board oversees the management and monitoring of those factors. The statement is not a formality. It is an assertion by directors that a process took place.',
+          'The same Practice Note requires disclosure of the governance structure for sustainability, including the board committee or individual with responsibility, the management-level function that supports it, and how the board is kept informed. SGX has also confirmed that issuers must apply the recommendations of the Task Force on Climate-related Financial Disclosures, now superseded by IFRS S2, on a comply or explain basis, with mandatory climate reporting being phased in for listed issuers from FY2025.',
+          'The practical consequence is that a board cannot discharge this duty by approving a report drafted by consultants two weeks before the annual report deadline. Directors need a schedule of sustainability matters that came to the board during the year, minutes showing what was discussed, and a record of what management was asked to do differently.',
+        ],
+      },
+      {
+        heading: 'What IFRS S1 and S2 require directors to disclose',
+        id: 'ifrs-s1-s2-governance-disclosure',
+        body: [
+          'IFRS S1 and IFRS S2 both open with a governance pillar, and the requirements are specific. The entity must disclose the governance body or bodies responsible for oversight of sustainability-related risks and opportunities, and for climate-related risks and opportunities specifically. It must disclose how responsibility is reflected in the body\'s terms of reference, mandates, role descriptions and related policies.',
+          'The standard also requires disclosure of how the governance body ensures that appropriate skills and competencies are available to oversee strategy, how and how often the body is informed about sustainability and climate matters, and how the body considers those matters when overseeing strategy, major transactions, risk management and target setting. IFRS S2 adds the requirement to describe how the body sets and monitors targets, and how remuneration policies are linked to performance on those targets.',
+          'These are testable statements. If an issuer discloses that the Audit and Risk Committee reviews climate matters quarterly, an assurance provider may ask for the four sets of minutes. If the issuer discloses that the board has climate competence, it may be asked to describe it. The disclosure should be written by someone who has seen the evidence, not by someone drafting to a template.',
+        ],
+      },
+      {
+        heading: 'Allocating responsibility: the three models in practice',
+        id: 'allocating-responsibility-models',
+        body: [
+          'Singapore issuers generally adopt one of three structures, and each has trade-offs that should be documented rather than assumed.',
+        ],
+        list: [
+          'Board-level sustainability committee: a dedicated committee with its own terms of reference, meeting at least twice a year, reporting to the full board. Strongest signal to investors, but only credible if the committee has real decision rights over capital allocation and target setting.',
+          'Delegation to an existing committee: typically the Audit and Risk Committee, which already owns risk and internal control. Efficient, and consistent with the principle that climate is a risk category, but risks crowding out strategy discussion in an agenda already dominated by financial reporting.',
+          'Whole-board ownership with management committee support: the full board retains the topic and a management sustainability committee prepares the papers. Common in smaller issuers, but requires discipline to ensure the topic appears on every board agenda rather than once a year.',
+        ],
+      },
+      {
+        heading: 'The management reporting line that makes oversight real',
+        id: 'management-reporting-line',
+        body: [
+          'Board oversight fails when the information pipeline is weak. The board needs a defined management counterpart with authority to compel data from business units, finance and operations. In practice this is a Chief Sustainability Officer reporting to the CEO, or a sustainability function embedded in the finance or risk organisation.',
+          'The reporting line matters because it determines whether sustainability data is subject to the same controls as financial data. If emissions figures reach the board through a communications team, they will not have been reconciled, reviewed or challenged. If they pass through the same consolidation and review process as revenue, they will have been.',
+          'CER recommends that Singapore issuers document, in a single governance paper, who prepares each sustainability metric, who reviews it, what system of record it comes from, and at which committee it is approved. This is the same control logic as financial reporting, applied to a different dataset, and it is what assurance providers will ask for under ISSA 5000 or ISAE 3000 engagements.',
+        ],
+      },
+      {
+        heading: 'Questions directors should ask before signing the board statement',
+        id: 'questions-directors-should-ask',
+        body: [
+          'A board statement is only defensible if directors have tested the material beneath it. The following questions are a reasonable minimum for a Singapore issuer preparing its first IFRS S2 aligned report.',
+        ],
+        list: [
+          'Which of our disclosed metrics have been subject to internal review, and by whom? Which have not?',
+          'What changed in our Scope 1 and Scope 2 figures this year, and can management explain the variance without reference to the consultant\'s model?',
+          'Which climate scenarios did we use, who selected them, and what did the board do with the output?',
+          'Are our disclosed targets approved by the board, and are they linked to any remuneration outcome?',
+          'What did we decide not to disclose, and on what basis?',
+          'If a regulator asked for the minutes evidencing oversight of each material ESG factor, could we produce them?',
+        ],
+      },
+      {
+        heading: 'Building the evidence trail',
+        id: 'building-evidence-trail',
+        body: [
+          'Oversight is proven by artefacts: terms of reference, meeting schedules, board papers, minutes, and a skills matrix. Singapore issuers preparing for mandatory climate reporting should build these now, because they take a full reporting cycle to accumulate and cannot be retrofitted at the point of assurance.',
+          'The practical starting point is a governance review that maps each disclosed ESG factor to a responsible board committee, a management owner, a reporting frequency and a data source. Where the map has gaps, the fix is usually procedural rather than technical: add the item to the agenda, assign the owner, and record the discussion.',
+          'CER supports Singapore boards through materiality assessment, ESG data and KPI design, and assurance readiness reviews that test whether the governance disclosures can be substantiated. The work is unglamorous and it is what regulators and assurance providers actually examine.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'esg-strategy',
+      'materiality-assessment',
+      'esg-data-kpis',
+      'assurance-readiness',
+      'governance-controls',
+    ],
+    relatedArticles: [
+      'esg-data-governance-framework-singapore',
+      'double-materiality-assessment-singapore-practice',
+      'singapore-mandatory-climate-reporting-issb-ifrs-s1-s2-readiness',
+      'sgx-climate-reporting-assurance-readiness',
+      'what-assurance-providers-actually-test',
+    ],
+    tags: [
+      'Board ESG oversight',
+      'SGX sustainability reporting',
+      'IFRS S2 governance',
+      'ESG governance Singapore',
+      'Sustainability reporting',
+    ],
+    seo: {
+      title: 'Board ESG Oversight: What Singapore Directors Must Do',
+      description: 'Board ESG oversight under SGX Practice Note 7.6 and IFRS S1 and S2: what Singapore directors must allocate, disclose and evidence in the sustainability report.',
+      primaryKeyword: 'board esg oversight',
+      secondaryKeywords: [
+        'board level esg oversight',
+        'board esg oversight singapore',
+        'IFRS S2 governance disclosure',
+        'SGX Practice Note 7.6 board statement',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'ifrs-s2-effective-date-asia-application',
     title: 'IFRS S2 effective date: when it applies to Asian companies',
     excerpt: 'The IFRS S2 effective date is 1 January 2024 for entities adopting ISSB Standards, but for most Singapore and ASEAN companies the binding date is set by SGX, ACRA or their home regulator. Here is what actually applies, and when.',
