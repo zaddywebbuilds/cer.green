@@ -23,7 +23,7 @@ import {
   readingTime,
 } from '@/lib/content';
 import { buildCrumbs, buildMetadata } from '@/lib/seo';
-import { articleSchema, breadcrumbSchema, jsonLd } from '@/lib/schema';
+import { articleSchema, breadcrumbSchema, faqSchema, jsonLd } from '@/lib/schema';
 import { cta, site } from '@/lib/site';
 import { formatDate, initials } from '@/lib/utils';
 
@@ -72,7 +72,11 @@ export default async function ArticlePage({ params }: Params) {
   return (
     <>
       <JsonLd
-        data={jsonLd(breadcrumbSchema(crumbs), articleSchema(article, author, minutes))}
+        data={jsonLd(
+          breadcrumbSchema(crumbs),
+          articleSchema(article, author, minutes),
+          article.faqs?.length ? faqSchema(article.faqs) : null,
+        )}
       />
       <ArticleProgress slug={slug} />
 
@@ -190,6 +194,20 @@ export default async function ArticlePage({ params }: Params) {
                 ) : null}
               </section>
             ))}
+
+            {article.faqs?.length ? (
+              <div className="not-prose mt-12 border-t border-line pt-8">
+                <h2 className="text-h4 text-forest">Frequently asked questions</h2>
+                <dl className="mt-6 flex flex-col gap-6">
+                  {article.faqs.map((faq) => (
+                    <div key={faq.question} className="border-l-2 border-lime pl-5">
+                      <dt className="font-heading font-semibold text-ink">{faq.question}</dt>
+                      <dd className="mt-2 text-ink-700">{faq.answer}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+            ) : null}
 
             {article.tags?.length ? (
               <div className="not-prose mt-12 border-t border-line pt-6">

@@ -210,27 +210,38 @@ export function courseSchema(course: Course, instructors: Expert[]): Json {
 export function articleSchema(article: Article, author: Expert | undefined, minutes: number): Json {
   const url = absoluteUrl(`/insights/${article.slug}/`);
   return clean({
-    '@type': 'BlogPosting',
+    '@type': 'Article',
     '@id': `${url}#article`,
     headline: article.title,
     description: article.excerpt,
     url,
-    mainEntityOfPage: url,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    isPartOf: { '@id': WEBSITE_ID },
     datePublished: article.publishedAt,
     dateModified: article.updatedAt ?? article.publishedAt,
     inLanguage: 'en-SG',
     wordCount: minutes * 225,
-    keywords: article.tags,
+    keywords: article.tags?.join(', '),
     image: article.image ? absoluteUrl(article.image.src) : undefined,
     author: author
       ? {
           '@type': 'Person',
+          '@id': absoluteUrl(`/about/experts/${author.slug}/`) + '#person',
           name: author.name,
           jobTitle: author.role,
           url: absoluteUrl(`/about/experts/${author.slug}/`),
         }
       : { '@id': ORGANISATION_ID },
     publisher: { '@id': ORGANISATION_ID },
+    // speakable tells AI crawlers which text best summarises the page.
+    speakable: {
+      '@type': 'SpeakableSpecification',
+      cssSelector: ['h1', '.prose-cer p:first-child'],
+    },
+    about: article.seo?.secondaryKeywords?.map((kw) => ({
+      '@type': 'Thing',
+      name: kw,
+    })),
   });
 }
 

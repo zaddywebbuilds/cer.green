@@ -40,52 +40,53 @@ if (!API_KEY) throw new Error('DEEPSEEK_API_KEY is not set.');
 
 const QUERY_SEEDS = {
   singapore: [
-    'singapore climate reporting',
-    'sgx sustainability reporting',
-    'acra sustainability reporting',
-    'singapore carbon tax',
+    'sustainability reporting singapore',
+    'sgx sustainability reporting requirements',
+    'acra sustainability reporting mandatory',
+    'sustainability reporting grant singapore',
+    'sme sustainability reporting programme',
   ],
   'carbon-climate': [
-    'scope 3 emissions',
-    'ghg inventory',
-    'internal carbon price',
-    'product carbon footprint',
+    'scope 3 emissions measurement',
+    'carbon accounting singapore',
+    'ghg inventory singapore',
+    'scope 1 2 3 emissions reporting',
   ],
   'sustainable-finance': [
-    'sustainability linked loan',
-    'financed emissions',
-    'green bond framework',
-    'climate transition plan',
+    'sustainability linked loan singapore',
+    'financed emissions reporting',
+    'green bond framework singapore',
+    'climate transition plan finance',
   ],
   standards: [
-    'iso 14064',
-    'iso 14001',
-    'iso 50001',
-    'limited assurance sustainability',
+    'sustainability reporting standards gri ifrs',
+    'what is sustainability reporting',
+    'sustainability reporting framework singapore',
+    'gri vs ifrs s1 s2 standards',
   ],
   esg: [
-    'double materiality',
-    'esg data governance',
-    'sustainable procurement',
-    'board esg oversight',
+    'esg consulting singapore',
+    'what is esg consulting',
+    'esg consulting services',
+    'esg reporting consulting firms',
   ],
   asean: [
-    'asean taxonomy',
-    'malaysia sustainability reporting',
+    'asean sustainability reporting',
+    'malaysia sustainability reporting bursa',
     'indonesia esg regulation',
-    'thailand sustainability disclosure',
+    'sustainability reporting regional comparison',
   ],
   regulation: [
     'eu csddd supply chain',
     'ifrs s2 climate disclosure',
     'singapore mandatory climate reporting',
-    'nature disclosure regulations',
+    'sustainability reporting mandatory voluntary',
   ],
   training: [
-    'carbon accounting course',
-    'esg training',
-    'sustainability certification',
-    'ghg protocol training',
+    'carbon accounting training course',
+    'ghg protocol training singapore',
+    'esg analyst training',
+    'sustainability reporting training course',
   ],
 };
 
@@ -113,56 +114,57 @@ const CATEGORY_ROTATION = [
 /** Seeds per category, so the suggested ground matches the day's assignment. */
 const TOPIC_POOL = {
   singapore: [
-    'SGX and ACRA reporting phasing by listing status and size',
-    'Singapore Green Plan 2030 obligations for business',
-    'MAS sustainability guidelines for financial institutions',
-    'Singapore plastic and packaging reporting',
+    'Singapore sustainability reporting requirements: SGX and ACRA timelines by company size',
+    'Sustainability reporting grant Singapore: SME eligibility and how to apply',
+    'SME sustainability reporting programme: what it covers and who qualifies',
+    'Singapore carbon tax 2026: what businesses need to report and pay',
+    'MAS sustainability guidelines for financial institutions in Singapore',
   ],
   'carbon-climate': [
-    'Scope 3 screening and supplier engagement',
-    'Internal carbon pricing as a decision tool',
-    'Decarbonisation roadmaps and abatement sequencing',
-    'Product carbon footprints and life cycle assessment',
+    'Scope 1, 2 and 3 emissions: what each means and how to measure them',
+    'Carbon accounting for Singapore businesses: a practical starting point',
+    'GHG inventory for first-time reporters: common mistakes and how to avoid them',
+    'Product carbon footprint methodology: PCF under ISO 14067 explained',
   ],
   'sustainable-finance': [
-    'Green and sustainability-linked loan structuring',
-    'Financed emissions and PCAF methodology',
-    'Transition finance and credibility of transition plans',
-    'Climate risk in lending and investment decisions',
+    'Green and sustainability-linked loan structuring for Singapore borrowers',
+    'Financed emissions and PCAF methodology for financial institutions',
+    'Transition finance and what makes a credible transition plan',
+    'Climate risk disclosure in lending and investment decisions',
   ],
   standards: [
-    'ISO 14001 implementation beyond certification',
-    'ISO 50001 and energy management in practice',
-    'ISO 14064 and greenhouse gas quantification',
-    'Assurance readiness and evidence retention',
+    'GRI vs IFRS S1 and S2: which sustainability reporting standard applies to your organisation',
+    'What is sustainability reporting and why does it matter for Singapore companies',
+    'How to do sustainability reporting: a practical guide for first-time reporters',
+    'Sustainability reporting frameworks compared: GRI, ISSB, TCFD and ESRS',
+    'Assurance readiness: what auditors look for when reviewing sustainability data',
   ],
   esg: [
-    'Double materiality assessment in practice',
-    'ESG data governance and traceable KPIs',
-    'Sustainable procurement and supplier standards',
-    'Board oversight of sustainability performance',
+    'What does an ESG consulting firm actually do, and when do you need one',
+    'ESG consulting services in Singapore: what to expect and how to choose',
+    'How to get into ESG consulting: skills, qualifications and career paths',
+    'ESG reporting consulting: bridging data collection and regulatory disclosure',
+    'Top ESG consulting considerations for businesses operating across Asia',
   ],
   asean: [
-    'ASEAN taxonomy adoption across member states',
-    'Cross-border reporting for regional groups',
-    'Indonesia, Malaysia and Thailand disclosure developments',
-    'Regional supply chain due diligence exposure',
+    'Sustainability reporting requirements across ASEAN: how Singapore, Malaysia and Indonesia compare',
+    'Bursa Malaysia sustainability reporting: what Singapore-listed groups with Malaysian operations must know',
+    'Regional supply chain due diligence: managing ESG exposure across Southeast Asia',
+    'ASEAN taxonomy and green finance: implications for regional project finance',
   ],
   regulation: [
-    'EU CSDDD supply chain due diligence reach into Asia',
-    'IFRS S1 and S2 adoption across Asian jurisdictions',
-    'Voluntary carbon market integrity rules',
-    'Singapore mandatory climate reporting under SGX and MAS',
-    'Nature-related financial disclosure obligations',
-    'Carbon border adjustment mechanism impact on Asian manufacturers',
-    'EU taxonomy alignment requirements for Asian corporates',
-    'TCFD successor frameworks and what changes for reporters',
+    'EU CSDDD supply chain due diligence: obligations for Asian suppliers',
+    'IFRS S1 and S2 adoption across Asian jurisdictions: a progress report',
+    'Is sustainability reporting mandatory in Singapore? The current rules explained',
+    'Corporate sustainability reporting directive CSRD: does it apply to Singapore entities',
+    'Voluntary vs mandatory sustainability reporting: where the line now sits in Singapore',
   ],
   training: [
-    'Building an internal sustainability capability',
-    'What a competent carbon accounting team needs to know',
-    'Training boards and executives on climate risk',
-    'Closing the skills gap for assurance readiness',
+    'Carbon accounting training: what a good course covers and who should attend',
+    'GHG Protocol carbon accounting training: the standard course explained',
+    'Carbon accounting and ESG analyst training: skills and certification options',
+    'Sustainability reporting training: courses available in Singapore and online',
+    'Building internal capability: how to train your team for sustainability reporting',
   ],
 };
 
@@ -470,6 +472,20 @@ Write the article and return ONLY a JSON object (no markdown, no explanation, no
   "relatedSolutions": ["carbon-accounting"],
   "relatedArticles": ["${existingSlugs[0] ?? ''}"],
   "tags": ["Tag1", "Tag2", "Tag3"],
+  "faqs": [
+    {
+      "question": "A specific question someone searching this topic would ask",
+      "answer": "A direct, factual answer of 2 to 4 sentences. No em dashes."
+    },
+    {
+      "question": "Another frequently asked follow-up question",
+      "answer": "Direct answer. Use plain language. Cite real figures or timelines where they exist."
+    },
+    {
+      "question": "A third question that covers a common point of confusion",
+      "answer": "Clear, specific answer. If the answer depends on the reader's situation, say so briefly."
+    }
+  ],
   "seo": {
     "title": "SEO title (under 65 characters)",
     "description": "Meta description under 160 characters.",
@@ -492,6 +508,7 @@ CONSTRAINTS:
 - relatedSolutions: slugs from this list only: esg-strategy, sustainability-reporting, materiality-assessment, esg-risk-management, esg-data-kpis, sustainable-procurement, carbon-accounting, ghg-inventory, scope-1-2-3, iso-14064, decarbonisation, life-cycle-assessment, green-finance, climate-risk, financed-emissions, iso-advisory, cbam-readiness, assurance-readiness, governance-controls
 - relatedArticles: slugs from this list only: ${existingSlugs.join(', ')}
 - Write 4 to 6 sections, each with 2 to 4 paragraphs
+- faqs: include exactly 3 to 5 Q&A pairs. Questions must be phrased as a real person would type them into Google. Answers must be factual, specific and 2 to 4 sentences. These are what AI search engines and Google AI Overviews pull from, so make each answer stand completely alone.
 - Never use em dashes or en dashes. Use commas, colons, or full stops instead.
 - Base all regulatory claims on real published requirements. Do not invent timelines or thresholds.
 - Output ONLY valid JSON. Start with { and end with }.`;
@@ -567,6 +584,15 @@ function parseArticle(raw, category) {
   // Drop any relatedArticles entries that don't exist
   if (Array.isArray(obj.relatedArticles)) {
     obj.relatedArticles = obj.relatedArticles.filter(s => existingSlugs.includes(s));
+  }
+
+  // Normalise faqs: keep valid Q&A pairs, discard malformed ones, default to [].
+  if (!Array.isArray(obj.faqs)) {
+    obj.faqs = [];
+  } else {
+    obj.faqs = obj.faqs
+      .filter(f => f && typeof f.question === 'string' && typeof f.answer === 'string')
+      .slice(0, 5);
   }
 
   return obj;

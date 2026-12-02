@@ -299,6 +299,7 @@ export interface Article {
   relatedSolutions?: string[];
   relatedArticles?: string[];
   tags?: string[];
+  faqs?: Faq[];
   seo: Seo;
   status: 'published' | 'draft';
 }
