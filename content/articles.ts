@@ -58,6 +58,119 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'sustainability-reporting-training-course-singapore',
+    title: 'Sustainability Reporting Training Course Singapore: What to Learn',
+    excerpt: 'A practical guide to sustainability reporting training in Singapore: what a credible course must cover, how it maps to SGX and IFRS S1 and S2 requirements, and who on your team should attend.',
+    type: 'Guide',
+    categorySlug: 'training',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '',
+    intro: [
+      'A sustainability reporting training course in Singapore should teach you to produce a report that survives assurance, not one that reads well. That means coverage of the IFRS S1 and S2 standards adopted by SGX, the GHG Protocol Corporate Standard for emissions data, the ACRA and SGX filing timelines, and the evidence trail behind every disclosed figure. A course that stops at frameworks and case studies will leave your team unable to answer the first question an assurance provider asks.',
+      'The demand is now structural. SGX introduced mandatory climate reporting for issuers on a comply or explain basis from financial year 2022, and ACRA and SGX have set out a phased timeline for ISSB-aligned reporting: larger issuers first, then the broader market. Companies in scope need named individuals who can run the process, not a single sustainability lead carrying the whole report.',
+      'This article sets out what a good course covers, which roles should attend, how to tell a substantive programme from a superficial one, and how to turn training into internal capability that holds up under assurance.',
+    ],
+    sections: [
+      {
+        heading: 'What a credible sustainability reporting course must cover',
+        id: 'what-a-course-must-cover',
+        body: [
+          'The core syllabus has four parts. First, the reporting architecture: IFRS S1 and S2, the SGX listing rules on sustainability reporting, and the ACRA requirements for companies that file. Second, the data: GHG Protocol Scope 1, 2 and 3 accounting, emission factors, organisational boundaries and base year recalculation. Third, the process: materiality assessment, data collection controls, and internal review before sign-off. Fourth, assurance readiness: what evidence providers test and how to document it.',
+          'A course that omits any of these four leaves a gap that shows up at the worst moment, usually during the first assurance engagement. Framework overviews are the easy part and are widely available free. The value sits in the controls, the calculation methods and the documentation standards.',
+          'For Singapore audiences, the course should also address the local specifics: the SGX climate reporting rules as they apply to issuers, the transition reliefs and phased commencement dates, and the interaction between Singapore requirements and group-level reporting under ISSB or CSRD for regional subsidiaries.',
+        ],
+      },
+      {
+        heading: 'Who should attend',
+        id: 'who-should-attend',
+        body: [
+          'Sustainability reporting is a team process, and training only one function creates a bottleneck. The roles that need direct training are the finance and reporting team who own the numbers, the sustainability or ESG lead who owns the process, and the internal audit or risk function who will be asked to provide independent review.',
+          'Beyond that core, operations and procurement staff need working knowledge of the data they supply, particularly for Scope 3 categories and for energy and fuel consumption. Board and audit committee members need a shorter briefing on oversight duties, which is a different course from the practitioner programme.',
+          'A useful test: after the course, can each attendee name the specific disclosures their role is responsible for and the evidence that supports them? If not, the course was too general.',
+        ],
+      },
+      {
+        heading: 'How to tell a substantive course from a superficial one',
+        id: 'how-to-tell-a-good-course',
+        body: [
+          'Ask three questions before booking. Does the course include a calculation exercise using real emission factors, or does it only discuss methodology? Does it cover assurance readiness and the evidence an auditor will request? Is the trainer a practitioner who has prepared or assured a report, or a generalist instructor?',
+          'Free courses are useful for orientation and for staff outside the core team. They rarely go deep enough on data controls, boundary setting or Scope 3 estimation methods to build capability that survives review. Treat them as an entry point, not a substitute.',
+          'Course length is a weak signal on its own. A two day practitioner course with worked examples and a data exercise will build more capability than a five day lecture series without one. Ask for the syllabus and check whether the assessment, if any, requires you to produce something.',
+        ],
+        list: [
+          'Worked GHG calculation exercises using published emission factors',
+          'Coverage of IFRS S1 and S2 as adopted for SGX issuers',
+          'A module on assurance readiness and evidence files',
+          'Trainers with hands-on reporting or assurance experience',
+          'A syllabus that names the standards, not just the topics',
+        ],
+      },
+      {
+        heading: 'Building internal capability after the course',
+        id: 'building-internal-capability',
+        body: [
+          'Training is the start, not the end. The organisations that report well run a defined calendar: data collection windows, calculation and review cycles, internal sign-off, and a dry run against the assurance provider\'s information requests before the reporting deadline.',
+          'Assign ownership. Each disclosure in the report should have a named preparer and a named reviewer. The preparer understands the source data; the reviewer checks completeness and consistency with prior years. This mirrors financial reporting controls and is what assurance providers expect to see.',
+          'Refresh annually. The standards are moving: the GHG Protocol is undergoing a revision process, and ISSB and local requirements continue to develop. A one-off course from three years ago will not cover the current rules. Plan for a refresher each reporting cycle, focused on what changed.',
+        ],
+      },
+      {
+        heading: 'How CER\'s training fits',
+        id: 'cer-training',
+        body: [
+          'CER runs professional ESG and sustainability training for Singapore and ASEAN organisations, built around the standards that actually apply: IFRS S1 and S2, the GHG Protocol, ISO 14064 and the SGX and ACRA requirements. Courses combine method with worked examples drawn from live reporting and assurance engagements.',
+          'Programmes can be delivered as open courses or in-house, and can be tailored to the roles attending, from finance and reporting teams to internal audit and board committees. For teams preparing for their first ISSB-aligned report or their first assurance engagement, a structured programme is faster and cheaper than learning through the review cycle.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'assurance-readiness',
+      'sustainability-reporting',
+      'ghg-inventory',
+    ],
+    relatedArticles: [
+      'ghg-protocol-training-certification-what-it-covers',
+      'carbon-accounting-team-training-singapore',
+      'singapore-climate-reporting-what-applies-and-when',
+    ],
+    tags: [
+      'Sustainability reporting training',
+      'Singapore',
+      'IFRS S1 S2',
+      'Assurance readiness',
+      'ESG training',
+    ],
+    faqs: [
+      {
+        question: 'Is there a sustainability reporting course in Singapore recognised by SGX?',
+        answer: 'SGX does not accredit or endorse individual training providers. What matters is whether a course covers the SGX listing rules on sustainability reporting and the IFRS S1 and S2 requirements as adopted in Singapore. Check the syllabus for named standards and practical calculation exercises rather than accreditation claims.',
+      },
+      {
+        question: 'How long does it take to train a team to produce an ISSB-aligned report?',
+        answer: 'A focused practitioner course of two to three days gives a team the method. Producing a first report typically takes one full reporting cycle, usually six to nine months of data collection, calculation and review. Most organisations run a dry run against assurance information requests before the first formal engagement.',
+      },
+      {
+        question: 'Do finance staff need separate training from sustainability staff?',
+        answer: 'They need overlapping but different content. Finance teams need the GHG accounting methods, boundary rules and data controls because they own the numbers. Sustainability teams need the framework and disclosure requirements. A joint session on assurance evidence is worth running for both.',
+      },
+      {
+        question: 'Are free carbon accounting courses enough for reporting purposes?',
+        answer: 'Free courses are useful for orientation but rarely cover boundary setting, Scope 3 estimation methods or assurance evidence in enough depth. For companies in scope of SGX climate reporting or preparing for assurance, a paid practitioner course with worked examples is the more reliable route.',
+      },
+    ],
+    seo: {
+      title: 'Sustainability Reporting Training Course Singapore Guide',
+      description: 'What a sustainability reporting training course in Singapore must cover: IFRS S1 and S2, GHG Protocol, assurance readiness, and who should attend.',
+      primaryKeyword: 'sustainability reporting course singapore',
+      secondaryKeywords: [
+        'sustainability reporting training course',
+        'sustainability reporting training',
+        'carbon accounting training course',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'board-esg-oversight-singapore',
     title: 'Board ESG Oversight: What Singapore Directors Must Actually Do',
     excerpt: 'Board ESG oversight is not a committee name. It is a documented allocation of responsibility, a reporting line into the board, and evidence that directors challenged the numbers. Here is what SGX and IFRS S1 and S2 expect of Singapore boards.',
