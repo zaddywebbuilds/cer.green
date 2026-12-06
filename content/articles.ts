@@ -58,6 +58,127 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'what-is-a-ghg-inventory-singapore',
+    title: 'What is a GHG inventory? A Singapore company\'s guide',
+    excerpt: 'A GHG inventory is the itemised record of every emission source a company controls, expressed in tCO2e using the GHG Protocol. Here is what it must contain, which standard applies in Singapore, and how it differs from a carbon footprint.',
+    type: 'Guide',
+    categorySlug: 'carbon-climate',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '',
+    intro: [
+      'A GHG inventory is a complete, itemised account of the greenhouse gases a company emits and removes over a defined reporting period, expressed in tonnes of carbon dioxide equivalent (tCO2e). It is built by multiplying activity data, such as litres of diesel or kWh of electricity, by an emission factor, and it must cover Scope 1, Scope 2 and the Scope 3 categories that are relevant and material to the business. In Singapore, a GHG inventory is the evidence base behind SGX climate reporting under IFRS S2, the ACRA filing regime for listed issuers, and the carbon tax returns filed with NEA.',
+      'The word inventory matters. A carbon footprint is often a single headline number used for marketing or a product label. A GHG inventory is the underlying ledger: every source, every factor, every calculation, every assumption, documented so that an assurance provider can trace the number back to a meter reading or an invoice. That distinction is what separates a report that survives limited assurance from one that does not.',
+      'This guide sets out what a GHG inventory must contain, which standard a Singapore company should follow, and the practical steps to build one that will hold up when SGX climate disclosure becomes mandatory for listed issuers from FY2025 and for large non-listed companies in later years.',
+    ],
+    sections: [
+      {
+        heading: 'What a GHG inventory must contain',
+        id: 'what-a-ghg-inventory-must-contain',
+        body: [
+          'Under the GHG Protocol Corporate Standard, a GHG inventory has seven required elements: an organisational boundary, an operational boundary, a base year, a calculation methodology for each source, emission factors with their sources, a data management process, and a quality management process. Missing any one of these is the most common reason a first-time inventory fails review.',
+          'The organisational boundary determines which entities are consolidated. A Singapore group can choose the equity share approach or the control approach, but it must apply the choice consistently and disclose it. If a subsidiary in Malaysia or Indonesia is consolidated for financial reporting, the same treatment should generally apply to emissions, or the difference must be explained.',
+          'The operational boundary determines which emissions are counted. Scope 1 covers direct combustion, process emissions, refrigerant leakage and company-owned vehicles. Scope 2 covers purchased electricity, steam and cooling. Scope 3 covers the fifteen upstream and downstream categories, of which purchased goods and services, capital goods, upstream transport, business travel, employee commuting and downstream use of sold products are the ones most often material for Singapore companies.',
+        ],
+      },
+      {
+        heading: 'Which standard applies to a Singapore company',
+        id: 'which-standard-applies-singapore',
+        body: [
+          'The GHG Protocol Corporate Accounting and Reporting Standard is the default reference for SGX-listed issuers and for most multinational supply chain requests. ISO 14064-1 is the ISO equivalent and is the standard used where verification against an ISO scheme is required, for example under ISO 14064-3 verification engagements.',
+          'The two are compatible in structure but not identical in presentation. ISO 14064-1 requires removal and sink reporting and organises indirect emissions into categories rather than the GHG Protocol\'s fifteen Scope 3 categories. A Singapore company reporting to SGX under IFRS S2 should use the GHG Protocol as its primary framework and map to ISO 14064-1 where a customer or verifier requires it.',
+          'For the carbon tax, NEA prescribes its own measurement and reporting methodology and emission factors, which differ from GHG Protocol defaults. A company subject to the carbon tax should maintain one inventory for tax and one for disclosure, reconciled at the total level, rather than trying to force a single dataset to serve both.',
+        ],
+      },
+      {
+        heading: 'The steps to build a defensible inventory',
+        id: 'steps-to-build-defensible-inventory',
+        body: [
+          'Start with the boundary and the base year, not with the data. Document the consolidation approach, list every legal entity in scope, and fix a base year with a written recalculation policy for acquisitions, divestments and methodology changes. Retrospective changes without a policy are a recurring assurance finding.',
+          'Then build a source register. For each facility, list every emission source, the activity data that measures it, the owner of that data, the system of record, and the emission factor applied. This register is the single most useful artefact in the whole exercise, because it converts an abstract reporting obligation into a list of named people and specific documents.',
+          'Only then collect data. Electricity is usually the easiest and largest Scope 2 line: use metered kWh from SP Group bills, not floor area estimates. Scope 1 fuel should come from supplier invoices or flow meters. Refrigerant top-ups should come from maintenance records, with GWP values taken from the IPCC AR6 assessment where the standard permits.',
+        ],
+      },
+      {
+        heading: 'Common mistakes in a first GHG inventory',
+        id: 'common-mistakes-first-inventory',
+        body: [
+          'The most frequent error is an incomplete Scope 3 screening. Companies often report business travel and employee commuting because the data is easy, while omitting purchased goods and services, which is typically the largest category for a Singapore trading, manufacturing or food company. A screening using spend data is acceptable as a first pass, provided the method and its limitations are disclosed.',
+          'The second is inconsistent emission factors. Mixing UK DEFRA factors, US EPA factors and Singapore grid factors across facilities without disclosure produces a number that cannot be compared year on year. Singapore\'s grid emission factor is published annually and should be applied consistently, with the version year stated.',
+          'The third is undocumented estimates. Estimates are permitted, but each one must be flagged, justified and, where possible, replaced with measured data in the following cycle. An inventory that is 40 percent estimated may still be reported, but it will attract qualified assurance conclusions.',
+        ],
+        list: [
+          'Boundary not documented, so subsidiaries drift in and out between years',
+          'Base year never fixed, or changed without a recalculation policy',
+          'Scope 3 screening limited to the easy categories',
+          'Emission factor sources not recorded or mixed across facilities',
+          'Estimates not flagged, so the verifier cannot distinguish measured from modelled data',
+          'No data owner named for each source, so collection restarts from scratch each year',
+        ],
+      },
+      {
+        heading: 'How a GHG inventory connects to SGX and IFRS S2 reporting',
+        id: 'ghg-inventory-sgx-ifrs-s2',
+        body: [
+          'IFRS S2 requires disclosure of Scope 1, Scope 2 and Scope 3 greenhouse gas emissions, measured in accordance with the GHG Protocol, with the measurement approach, inputs and assumptions disclosed. SGX has aligned its climate reporting rules with the ISSB standards, with mandatory climate reporting for listed issuers phased from FY2025 and for large non-listed companies from FY2027, subject to the final ACRA timetable.',
+          'The inventory is therefore not a separate exercise from sustainability reporting. It is the source system. Companies that build the inventory first, with a documented source register and a data governance process, find the IFRS S2 disclosure largely writes itself. Companies that start from the disclosure template spend the first year reverse engineering numbers.',
+          'Assurance readiness follows the same logic. A limited assurance provider will test the boundary, trace a sample of activity data to source documents, recalculate a sample of emission factor applications, and review the Scope 3 screening method. An inventory built with those tests in mind passes far more quickly than one assembled after the fact.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'ghg-inventory',
+      'carbon-accounting',
+      'scope-1-2-3',
+      'assurance-readiness',
+    ],
+    relatedArticles: [
+      'scope-3-where-to-start',
+      'iso-14064-1-vs-ghg-protocol',
+      'singapore-climate-reporting-what-applies-and-when',
+      'what-assurance-providers-actually-test',
+    ],
+    tags: [
+      'GHG inventory',
+      'Carbon accounting',
+      'Scope 1 2 3',
+      'SGX climate reporting',
+      'IFRS S2',
+    ],
+    faqs: [
+      {
+        question: 'What is a GHG inventory in simple terms?',
+        answer: 'A GHG inventory is a company\'s itemised record of every greenhouse gas it emits and removes in a reporting year, converted to tonnes of CO2 equivalent. It covers direct emissions, purchased energy and relevant indirect value chain emissions. It is the auditable evidence base behind any climate disclosure.',
+      },
+      {
+        question: 'Is a GHG inventory the same as a carbon footprint?',
+        answer: 'No. A carbon footprint is usually a single summary number, often used for a product or an organisation. A GHG inventory is the full ledger behind that number, with every source, emission factor and assumption documented. Assurance providers test the inventory, not the headline figure.',
+      },
+      {
+        question: 'Does my Singapore company need a GHG inventory if it is not listed on SGX?',
+        answer: 'It depends on your size and your customers. SGX climate reporting applies to listed issuers, and ACRA has set out a phased timetable for large non-listed companies. Separately, many Singapore companies are asked for emissions data by multinational customers and by banks under sustainability-linked loan covenants. If either applies, you need an inventory.',
+      },
+      {
+        question: 'Which standard should a Singapore company use for its GHG inventory?',
+        answer: 'Most Singapore companies use the GHG Protocol Corporate Standard, because IFRS S2 and SGX climate reporting reference it. ISO 14064-1 is used where a customer or verifier requires ISO certification or verification. The two can be reconciled, but the primary framework should be chosen and disclosed at the outset.',
+      },
+      {
+        question: 'How long does it take to build a first GHG inventory?',
+        answer: 'For a single-site Singapore company with metered electricity and fuel invoices, a Scope 1 and 2 inventory can be built in four to eight weeks. A group with regional operations and a full Scope 3 screening typically takes three to six months, depending on data availability. The boundary and source register take the longest, not the calculations.',
+      },
+    ],
+    seo: {
+      title: 'What is a GHG inventory? Singapore company guide',
+      description: 'A GHG inventory is the auditable record of a Singapore company\'s Scope 1, 2 and 3 emissions. Learn what it must contain and which standard applies.',
+      primaryKeyword: 'what is a ghg inventory',
+      secondaryKeywords: [
+        'what is a greenhouse gas inventory',
+        'ghg emissions singapore',
+        'scope 1 2 3 emissions reporting',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'sustainability-reporting-training-course-singapore',
     title: 'Sustainability Reporting Training Course Singapore: What to Learn',
     excerpt: 'A practical guide to sustainability reporting training in Singapore: what a credible course must cover, how it maps to SGX and IFRS S1 and S2 requirements, and who on your team should attend.',
