@@ -58,6 +58,135 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'sustainability-linked-loan-singapore-sme-guide',
+    title: 'Sustainability Linked Loan Singapore: What Borrowers Must Agree',
+    excerpt: 'A sustainability linked loan ties your interest margin to measured sustainability performance. Here is what Singapore borrowers, including SMEs, actually commit to and how to structure it defensibly.',
+    type: 'Guide',
+    categorySlug: 'sustainable-finance',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '',
+    intro: [
+      'A sustainability linked loan in Singapore is a loan where the interest margin adjusts against pre-agreed sustainability performance targets (SPTs), and the proceeds are not restricted to green projects. That is the defining difference from a green loan: the borrower\'s performance determines the pricing, not the use of funds.',
+      'The structure follows the Loan Market Association\'s Sustainability Linked Loan Principles, which were updated in 2023 and are used by Singapore banks alongside the Monetary Authority of Singapore\'s green finance agenda. A typical facility sets two to four SPTs, an external reviewer verifies them annually, and a margin ratchet of a few basis points applies up or down depending on whether targets are met.',
+      'For Singapore SMEs, the practical question is not whether the loan exists but what a bank will accept as an SPT. Targets must be measurable, benchmarkable, and material to the borrower\'s business. A carbon intensity target built on an unverified baseline is where most first attempts fail.',
+    ],
+    sections: [
+      {
+        heading: 'How a sustainability linked loan differs from a green loan',
+        id: 'sll-vs-green-loan',
+        body: [
+          'A green loan follows the Green Loan Principles and restricts proceeds to eligible green projects such as renewable energy, clean transport, or green buildings. The lender assesses the project, not the whole company. A sustainability linked loan does the opposite: proceeds can be used for general corporate purposes, but the borrower\'s company-level sustainability performance is what gets measured and priced.',
+          'This matters for Singapore SMEs that do not have a discrete green project to finance. A logistics firm buying delivery vans is a green loan candidate. A precision engineering firm refinancing working capital is not, but it can still take a sustainability linked loan if it commits to reducing its Scope 1 and 2 emissions intensity or improving its energy use per unit of output.',
+          'The Sustainability Linked Loan Principles require four core elements: a relationship to the borrower\'s overall sustainability strategy, negotiated SPTs, reporting obligations, and independent external review. The 2023 update tightened the requirement that SPTs be ambitious and based on a credible baseline, which has raised the bar for borrowers who previously set soft targets.',
+        ],
+      },
+      {
+        heading: 'What SPTs Singapore banks will actually accept',
+        id: 'spt-structure',
+        body: [
+          'Banks in Singapore typically want SPTs that are core to the business, not peripheral. A real estate group might set a target for the proportion of its portfolio certified to a green building standard. A manufacturer might set emissions intensity per tonne of product. A services firm without material operational emissions may struggle, which is why some SMEs are steered towards green loans or transition finance instead.',
+          'Each SPT needs a baseline year, a measurement methodology, a target date, and a defined calculation method. The Sustainability Linked Loan Principles expect the baseline to be the most recent data available and the methodology to be consistent across the loan term. If you change your organisational boundary or acquire a business, the SPT must specify how that is handled.',
+          'Targets should be benchmarkable against a recognised reference. For emissions targets, that usually means alignment with a science-based pathway or a sectoral decarbonisation trajectory. A target that simply promises a five percent reduction over three years without reference to a pathway is increasingly rejected by credit teams that have their own financed emissions reporting obligations.',
+        ],
+      },
+      {
+        heading: 'The external review and verification requirement',
+        id: 'external-review',
+        body: [
+          'The Sustainability Linked Loan Principles require an independent external review before the loan is signed, confirming that the SPTs are ambitious, meaningful, and aligned with the borrower\'s sustainability strategy. This is typically done by a second party opinion provider, and the cost falls on the borrower.',
+          'After signing, the borrower must report on SPT performance at least annually, and the lender will usually require independent verification of the reported figures. This is where the real cost sits. If your baseline was built on estimated data or a spreadsheet that cannot be traced, the verifier will qualify the figure and the SPT may be deemed unmet, triggering the margin step-up.',
+          'The verification standard is usually ISAE 3000 or ISO 14064-3 for emissions data. A borrower that has already built a GHG inventory under ISO 14064-1 has a much easier path, because the data trail and uncertainty assessment are already in place. Borrowers without that foundation often spend more on verification than they save on the margin ratchet.',
+        ],
+      },
+      {
+        heading: 'What SME sustainability linked loans in Singapore look like',
+        id: 'sme-loans',
+        body: [
+          'Enterprise Singapore and several local banks have introduced SME-focused sustainability linked loan programmes with simplified structures. These typically use one or two SPTs, a shorter reporting cycle, and in some cases subsidised advisory support to help the borrower build the baseline.',
+          'The margin adjustment on SME facilities is usually small, often in the range of five to fifteen basis points in either direction. The financial incentive alone rarely justifies the reporting cost. The stronger case is that the SPT process forces a company to build the emissions and energy data infrastructure it will need anyway for SGX climate reporting, CBAM responses from EU customers, and supply chain questionnaires.',
+          'SMEs should be realistic about which SPTs they can measure reliably within twelve months. Energy intensity and Scope 1 and 2 emissions intensity are the most common starting points because the data comes from utility bills and fuel records. Scope 3 targets are harder and usually appear only in larger facilities where the borrower has supplier data.',
+        ],
+        list: [
+          'Energy consumption per unit of revenue or output, sourced from utility bills',
+          'Scope 1 and 2 emissions intensity, calculated under GHG Protocol or ISO 14064-1',
+          'Proportion of revenue from products or services with a documented sustainability benefit',
+          'Waste diversion rate or water intensity for manufacturing borrowers',
+          'Percentage of suppliers screened against a sustainability standard',
+        ],
+      },
+      {
+        heading: 'Common structuring mistakes and how to avoid them',
+        id: 'structuring-mistakes',
+        body: [
+          'The most common failure is a baseline that cannot be replicated. If the baseline year was calculated by a consultant using a bespoke method and the annual reporting is done by a finance team using a different method, the comparison is invalid and the verifier will say so. The baseline methodology must be documented in the loan agreement and carried forward.',
+          'The second mistake is setting SPTs that are outside the borrower\'s operational control. A target that depends on a landlord\'s building performance or a supplier\'s emissions is not a target the borrower can manage. The Sustainability Linked Loan Principles do allow Scope 3 SPTs, but they require the borrower to demonstrate influence over the outcome.',
+          'The third is ignoring the step-up risk. Some borrowers focus on the margin discount and overlook the step-up if targets are missed. Model both scenarios and confirm the step-up is manageable. A sustainability linked loan should not create a refinancing risk if performance falls short in a difficult year.',
+        ],
+      },
+      {
+        heading: 'How to prepare before approaching a bank',
+        id: 'preparation',
+        body: [
+          'Start with a GHG inventory covering Scope 1 and 2 at minimum, calculated under ISO 14064-1 or the GHG Protocol Corporate Standard, with a documented base year and a clear organisational boundary. This is the single most useful asset when negotiating an SPT because it gives the bank a credible starting point.',
+          'Next, identify which sustainability issues are material to your business and to your lenders. A bank with its own financed emissions targets under PCAF will care about the emissions intensity of what it finances. A borrower that can present a credible intensity metric aligned with the bank\'s sector pathway is in a stronger negotiating position.',
+          'Finally, decide who will own the reporting internally. Sustainability linked loan reporting is an annual obligation for the life of the facility, often three to five years. If the data sits with one person who leaves, the obligation is at risk. Document the method, assign ownership in finance or operations, and build the evidence file before the first verification.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'green-finance',
+      'ghg-inventory',
+      'assurance-readiness',
+      'iso-14064',
+    ],
+    relatedArticles: [
+      'sustainability-linked-loans-vs-green-loans',
+      'green-bond-framework-singapore-issuers',
+      'financed-emissions-pcaf-measurement-singapore',
+      'what-is-a-ghg-inventory-singapore',
+    ],
+    tags: [
+      'Sustainability Linked Loans',
+      'Sustainable Finance',
+      'Singapore SMEs',
+      'Green Finance',
+      'SPTs',
+    ],
+    faqs: [
+      {
+        question: 'What is a sustainability linked loan?',
+        answer: 'A sustainability linked loan is a loan where the interest margin adjusts based on whether the borrower meets pre-agreed sustainability performance targets. The proceeds are not restricted to green projects, so the borrower can use the funds for general corporate purposes. The structure follows the Loan Market Association\'s Sustainability Linked Loan Principles.',
+      },
+      {
+        question: 'Are there sustainability linked loans for SMEs in Singapore?',
+        answer: 'Yes. Several Singapore banks offer SME-focused sustainability linked loan programmes, some supported by Enterprise Singapore, with simplified structures using one or two targets. Margin adjustments are typically smaller than for large corporate facilities, often five to fifteen basis points. The reporting and verification obligations still apply.',
+      },
+      {
+        question: 'What is the difference between green bonds and sustainability linked bonds?',
+        answer: 'A green bond restricts proceeds to eligible green projects and is assessed on the project. A sustainability linked bond does not restrict proceeds but ties the coupon to the issuer\'s sustainability performance against agreed targets. The same distinction applies to green loans versus sustainability linked loans.',
+      },
+      {
+        question: 'Do sustainability linked loans need external verification?',
+        answer: 'Yes. The Sustainability Linked Loan Principles require an independent external review before signing, usually a second party opinion, and annual reporting on target performance during the loan term. Lenders typically also require independent verification of the reported figures, often under ISAE 3000 or ISO 14064-3.',
+      },
+      {
+        question: 'What happens if a company misses its sustainability linked loan targets?',
+        answer: 'Missing a target usually triggers a margin step-up, meaning the interest rate increases by the agreed number of basis points. The step-up is defined in the loan agreement and is separate from any default. Borrowers should model the step-up scenario before signing to confirm it is manageable.',
+      },
+    ],
+    seo: {
+      title: 'Sustainability Linked Loan Singapore: Borrower Guide',
+      description: 'Sustainability linked loan Singapore guide: how SPTs, margin ratchets, external review and verification work for corporates and SMEs borrowing from local banks.',
+      primaryKeyword: 'sustainability linked loan singapore',
+      secondaryKeywords: [
+        'sme sustainability linked loans singapore',
+        'what is a sustainability linked loan',
+        'green bonds vs sustainability linked bonds',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'what-is-a-ghg-inventory-singapore',
     title: 'What is a GHG inventory? A Singapore company\'s guide',
     excerpt: 'A GHG inventory is the itemised record of every emission source a company controls, expressed in tCO2e using the GHG Protocol. Here is what it must contain, which standard applies in Singapore, and how it differs from a carbon footprint.',
