@@ -58,6 +58,122 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'gri-vs-ifrs-s1-s2-singapore',
+    title: 'GRI vs IFRS S1 and S2: which standard applies in Singapore?',
+    excerpt: 'GRI and the IFRS Sustainability Disclosure Standards answer different questions. For SGX-listed companies, the mandatory baseline is IFRS S1 and S2; GRI remains the tool for impact reporting to a wider stakeholder base.',
+    type: 'Article',
+    categorySlug: 'standards',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '',
+    intro: [
+      'For a Singapore company, the two standards do not compete for the same slot. IFRS S1 and S2 are the mandatory baseline for SGX-listed issuers under the Singapore Exchange climate reporting rules, phased in from FY2025 for the largest issuers. GRI remains the framework of choice when the report must explain the company\'s impacts on the economy, environment and people, which is what most non-listed corporates and many listed groups still need for their broader stakeholder base.',
+      'The confusion arises because both are called sustainability reporting standards, and many companies in Singapore have used GRI for a decade while the ISSB standards are new. The practical answer is that IFRS S1 and S2 govern the financial materiality lens: what sustainability risks and opportunities affect enterprise value. GRI governs the impact materiality lens: what the company does to the world. A single report can serve both, but only if the company maps the two lenses deliberately rather than bolting one onto the other.',
+      'This article sets out the difference in scope, the Singapore regulatory backdrop, and how a company already using GRI should prepare for IFRS S1 and S2 without discarding what it has built.',
+    ],
+    sections: [
+      {
+        heading: 'Two standards, two different questions',
+        id: 'two-standards-two-questions',
+        body: [
+          'IFRS S1 sets the general requirements for disclosing sustainability related financial information, and IFRS S2 sets the specific requirements for climate related disclosures. Both were issued by the International Sustainability Standards Board in June 2023 and are built on the TCFD architecture: governance, strategy, risk management, and metrics and targets. The test for inclusion is whether information is material to investors\' assessment of enterprise value.',
+          'GRI Standards are issued by the Global Reporting Initiative and are organised around impact materiality. The GRI Universal Standards, GRI 1, 2 and 3, set out the principles and general disclosures, and the topic standards cover impacts on the economy, environment and people. GRI also publishes sector standards, including for financial services, which set out expected disclosures for banks, insurers and asset managers.',
+          'The two can coexist because they answer different questions. A Singapore bank reporting under IFRS S2 will disclose financed emissions and its climate transition plan because those affect enterprise value. The same bank reporting under GRI will disclose its impacts on customers, employees and communities. Neither framework is a substitute for the other.',
+        ],
+      },
+      {
+        heading: 'What Singapore regulation actually requires',
+        id: 'singapore-regulation-requires',
+        body: [
+          'SGX Listing Rule 711B requires issuers to prepare an annual sustainability report on a comply or explain basis, with primary components including material ESG factors, climate related disclosures consistent with TCFD, policies, practices, targets and performance, and a board statement. The SGX practice note sets out the reporting framework, and the exchange has confirmed that IFRS S1 and S2 will become the mandatory standard for climate reporting.',
+          'The phased timeline is the part most companies need to pin down. From FY2025, issuers in the Straits Times Index, together with issuers in the top tier of the SGX list by market capitalisation, must report climate disclosures aligned with IFRS S2. From FY2026 the requirement extends to large non-listed companies above the revenue and asset thresholds set out by ACRA and SGX. From FY2027 it extends to all remaining listed issuers.',
+          'ACRA and SGX have also confirmed that the first two years of IFRS S2 climate reporting will be on a comply or explain basis for scope 3 greenhouse gas emissions, and that assurance will be phased in. The practical consequence is that IFRS S1 and S2 are the standard against which a listed issuer\'s climate report will be read by regulators and investors, regardless of what else the report contains.',
+        ],
+      },
+      {
+        heading: 'Where GRI still earns its place',
+        id: 'gri-still-earns-its-place',
+        body: [
+          'GRI is not being displaced in Singapore. Many listed issuers continue to publish a GRI content index alongside their IFRS S2 disclosures because lenders, customers and civil society organisations expect impact disclosures that IFRS S1 and S2 do not require. Non-listed companies, social enterprises and subsidiaries of foreign groups often have no IFRS S1 and S2 obligation at all and use GRI as their primary framework.',
+          'The GRI content index is also a useful discipline. It forces a company to state, topic by topic, which disclosures it has made and where. That habit transfers directly to the IFRS S1 and S2 requirement to identify the standards applied and to disclose the judgements made in preparing the report.',
+          'Where GRI and IFRS S1 and S2 overlap, for example on governance, strategy and risk management, a company can write once and cross reference. Where they diverge, for example on stakeholder impacts versus enterprise value, the company should say so explicitly rather than pretend the two are the same.',
+        ],
+      },
+      {
+        heading: 'How to run both without doubling the work',
+        id: 'run-both-without-doubling-work',
+        body: [
+          'The efficient approach is to build a single data model and tag each data point to the disclosures it serves. A GHG emissions figure, for example, serves IFRS S2 metrics and targets, GRI 305 emissions, and the SGX climate reporting requirement. One number, three citations.',
+          'The materiality process should also be unified. A double materiality assessment, which tests both financial materiality and impact materiality, produces the input for IFRS S1 and S2 and for GRI at the same time. CER has written separately on running a defensible double materiality assessment; the point here is that the assessment is the shared engine, not a separate exercise for each framework.',
+          'Finally, the report structure should lead with the mandatory content. For an SGX-listed issuer that means the IFRS S2 disclosures, the TCFD aligned climate section, and the board statement. GRI content can follow as a supplementary index. Readers who need the impact view will find it; readers who need the financial view will not have to hunt for it.',
+        ],
+        list: [
+          'Map every disclosed data point to the IFRS S1 and S2 requirement and the GRI disclosure it satisfies.',
+          'Run one double materiality assessment and use its output for both frameworks.',
+          'Lead the report with IFRS S2 climate disclosures and the SGX required components.',
+          'Publish a GRI content index as a supplementary section with clear cross references.',
+          'State explicitly where GRI and IFRS S1 and S2 diverge so readers are not misled.',
+        ],
+      },
+      {
+        heading: 'Common mistakes when switching',
+        id: 'common-mistakes-when-switching',
+        body: [
+          'The most frequent error is treating the existing GRI report as if it were an IFRS S1 and S2 report. It is not. GRI does not require the same industry based metrics, the same scenario analysis, or the same connectivity between sustainability disclosures and the financial statements that IFRS S1 and S2 expect.',
+          'The second error is ignoring the comparative requirement. IFRS S1 requires comparative information for the prior period, which means a company reporting under IFRS S2 for FY2025 needs FY2024 data prepared on a consistent basis. Companies that start collecting data in the reporting year will find themselves unable to comply.',
+          'The third error is treating assurance as a later problem. SGX has signalled that assurance will be required, and assurance providers will test the controls behind the data, not just the numbers. A company that has built its GRI report on spreadsheet collation will need to rebuild before the assurance requirement bites.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'sustainability-reporting',
+      'assurance-readiness',
+      'materiality-assessment',
+      'esg-strategy',
+    ],
+    relatedArticles: [
+      'singapore-mandatory-climate-reporting-issb-ifrs-s1-s2-readiness',
+      'ifrs-s1-s2-adoption-asia-jurisdictions',
+      'double-materiality-assessment-singapore-practice',
+      'acra-sustainability-reporting-timeline',
+    ],
+    tags: [
+      'GRI',
+      'IFRS S1',
+      'IFRS S2',
+      'Sustainability Reporting',
+      'Singapore',
+    ],
+    faqs: [
+      {
+        question: 'Is GRI or IFRS S1 and S2 mandatory in Singapore?',
+        answer: 'IFRS S1 and S2 are the mandatory standard for climate reporting by SGX-listed issuers, phased in from FY2025 for STI constituents and larger issuers. GRI is not mandated by SGX, though many issuers continue to publish a GRI content index voluntarily. Non-listed companies may have no IFRS S1 and S2 obligation and can use GRI as their primary framework.',
+      },
+      {
+        question: 'What is the difference between GRI and IFRS sustainability reporting?',
+        answer: 'GRI reports a company\'s impacts on the economy, environment and people, using an impact materiality lens. IFRS S1 and S2 report sustainability related risks and opportunities that affect enterprise value, using a financial materiality lens. The two can be produced from the same underlying data but they answer different questions and are not interchangeable.',
+      },
+      {
+        question: 'Can a company report under both GRI and IFRS S1 and S2?',
+        answer: 'Yes, and many Singapore issuers do. The efficient method is to build one data model, tag each data point to the disclosures it serves, and run a single double materiality assessment that feeds both frameworks. The report should lead with the mandatory IFRS S2 content and present GRI as a supplementary index with cross references.',
+      },
+      {
+        question: 'When do Singapore companies need to report under IFRS S2?',
+        answer: 'From FY2025 for STI constituents and issuers in the top tier by market capitalisation, from FY2026 for large non-listed companies above the ACRA and SGX thresholds, and from FY2027 for all remaining listed issuers. Scope 3 emissions are on a comply or explain basis for the first two years, and assurance is being phased in.',
+      },
+    ],
+    seo: {
+      title: 'GRI vs IFRS S1 and S2: Singapore reporting guide',
+      description: 'GRI vs IFRS S1 and S2 for Singapore companies: which standard is mandatory under SGX rules, where GRI still applies, and how to report under both.',
+      primaryKeyword: 'gri vs ifrs s1 and s2',
+      secondaryKeywords: [
+        'ifrs sustainability disclosure standards',
+        'gri standards for sustainability reporting',
+        'singapore sustainability reporting requirements',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'sustainability-linked-loan-singapore-sme-guide',
     title: 'Sustainability Linked Loan Singapore: What Borrowers Must Agree',
     excerpt: 'A sustainability linked loan ties your interest margin to measured sustainability performance. Here is what Singapore borrowers, including SMEs, actually commit to and how to structure it defensibly.',
