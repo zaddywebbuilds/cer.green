@@ -58,6 +58,135 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'what-do-esg-consultants-do-singapore',
+    title: 'What do ESG consultants do? A Singapore guide to ESG consulting',
+    excerpt: 'ESG consultants help Singapore companies meet SGX and ACRA reporting requirements, build carbon inventories and prepare for assurance. Here is what the work actually involves and when to engage one.',
+    type: 'Article',
+    categorySlug: 'esg',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '',
+    intro: [
+      'An ESG consultant helps a company meet specific sustainability obligations: measuring emissions to ISO 14064 or the GHG Protocol, running a materiality assessment that will survive scrutiny, preparing disclosures under IFRS S1 and S2, and getting data ready for assurance. In Singapore the demand is driven less by marketing than by regulation. SGX-listed issuers must report on a comply or explain basis against the SGX Sustainability Reporting Guide, and from FY2025 larger listed companies face mandatory climate reporting aligned with IFRS S1 and S2, with ACRA phasing in requirements for large non-listed companies from FY2027.',
+      'That regulatory timetable explains why the phrase ESG consulting covers a wide range of work. At one end it is technical: building a Scope 1 and 2 inventory, mapping Scope 3 categories, documenting emission factors and calculation methods so an assurance provider can test them. At the other it is strategic: deciding which sustainability matters are financially material, setting targets, and structuring a transition plan that a board can defend to investors and lenders.',
+      'This article sets out what ESG consultants actually do in the Singapore market, the qualifications and standards they should be able to cite, and the signals that tell a company it is time to engage one rather than continue with spreadsheets and internal effort.',
+    ],
+    sections: [
+      {
+        heading: 'What ESG consulting actually covers',
+        id: 'what-esg-consulting-covers',
+        body: [
+          'ESG consulting is the advisory work that connects a company\'s sustainability obligations to its operating data and governance. It is not public relations and it is not a certification. A consultant does not certify an emissions figure; an accredited verification body does that under ISO 14064-3. The consultant\'s job is to build the system that makes verification possible: the inventory boundary, the calculation methodology, the evidence trail and the controls.',
+          'In Singapore, the work usually falls into five buckets. Reporting advisory covers the SGX Sustainability Reporting Guide, IFRS S1 and S2, and the ACRA regime for large non-listed entities. Carbon accounting covers Scope 1, 2 and 3 inventories under the GHG Protocol or ISO 14064-1, including the emissions data that feeds the carbon tax filings required under the Carbon Pricing Act. Materiality and strategy work covers double materiality assessments and target setting. Sustainable finance work covers green loan and sustainability-linked loan frameworks and taxonomy alignment. Assurance readiness covers the internal controls, data governance and documentation an assurance provider will test.',
+          'The common thread is defensibility. A consultant is engaged because a number will be published, submitted to a regulator, or used to price a loan, and the company needs that number to hold up when someone independent checks it.',
+        ],
+      },
+      {
+        heading: 'The standards a Singapore ESG consultant should be able to cite',
+        id: 'standards-a-consultant-should-cite',
+        body: [
+          'Ask any prospective consultant which standards they work to. A credible answer in the Singapore market will name specific instruments, not general frameworks. For greenhouse gas inventories, that means the GHG Protocol Corporate Standard and Scope 3 Standard, or ISO 14064-1 for organisational quantification and ISO 14064-3 for verification. For life cycle work, ISO 14066 and ISO 14067 for product carbon footprints.',
+          'For disclosure, the relevant references are IFRS S1 and S2 issued by the ISSB, the SGX Sustainability Reporting Guide, and the ACRA requirements for large non-listed companies. For climate risk, TCFD and its successor framework under IFRS S2, and TNFD for nature. For management systems, ISO 14001 and ISO 50001. For sustainable finance, the MAS Green Taxonomy, the ASEAN Taxonomy and the relevant loan principles.',
+          'A consultant who cannot distinguish between ISO 14064-1 and the GHG Protocol, or who treats IFRS S1 and GRI as interchangeable, will produce work that fails at the assurance stage. The standards are not decorative. Each one specifies boundary, calculation or disclosure rules that an assurance provider will test against.',
+        ],
+      },
+      {
+        heading: 'When a Singapore company actually needs an ESG consultant',
+        id: 'when-to-engage-a-consultant',
+        body: [
+          'The trigger is usually a date. For SGX-listed issuers, the SGX climate reporting requirements aligned with IFRS S1 and S2 apply from FY2025 for the largest issuers, with the timeline set out in the SGX Sustainability Reporting Guide. For large non-listed companies, ACRA has set out a phased timeline beginning with FY2027 for the largest entities. For exporters to the EU, CBAM reporting obligations have applied since October 2023 and the definitive regime begins in 2026. For borrowers, a sustainability-linked loan with an sustainability performance target requires a baseline that the lender\'s adviser will review.',
+          'Beyond dates, there are structural triggers. A company preparing for its first assurance engagement needs its data governance, controls and evidence trail reviewed before the assurance provider arrives, not after. A company with operations across Malaysia, Indonesia, Vietnam and Singapore faces multiple reporting regimes and needs a group-level inventory that reconciles to each jurisdiction. A company that has just been asked by a major customer to disclose Scope 3 emissions needs a category-level plan, not a single estimate.',
+          'The signal that a company does not yet need external help is usually the opposite: no reporting obligation, no lender or customer request, and no internal decision that depends on the data. In that case, training the internal team first is the more efficient route.',
+        ],
+      },
+      {
+        heading: 'How to choose an ESG consulting firm in Singapore',
+        id: 'how-to-choose-a-firm',
+        body: [
+          'The Singapore market has three broad categories of provider: the large audit and advisory networks, specialist sustainability consultancies, and boutique firms focused on one or two technical areas such as carbon accounting or CBAM. The right choice depends on what the company needs. An assurance readiness engagement is best handled by a firm that understands what assurance providers test and is independent of the assurance provider itself. A carbon inventory build is best handled by a firm with hands-on experience of emission factors and calculation methodologies in the company\'s sector.',
+          'There are practical checks worth applying to any shortlisted firm. First, ask for the names and roles of the people who will do the work, not the partners who pitch. Second, ask for a sample deliverable, redacted, that shows the level of documentation: an inventory workbook, a materiality matrix with its scoring method, a gap assessment against IFRS S2. Third, ask how the firm handles independence, particularly if it also provides assurance or has a related assurance practice.',
+          'Fourth, check the training and certification of the team. The GHG Protocol training and certification, ISO 14064 lead verifier courses, and the CFA or GARP sustainability qualifications are all relevant, but the more useful signal is whether the team can explain how a specific emission factor was selected and why. Fifth, ask what happens after the report is filed: whether the firm hands over a documented methodology the internal team can run next year, or keeps the process opaque.',
+        ],
+        list: [
+          'Ask who will actually do the work, not who pitched',
+          'Request a redacted sample deliverable showing documentation depth',
+          'Confirm independence from any assurance provider',
+          'Check the team\'s technical certifications and sector experience',
+          'Agree a handover plan so the internal team can run the process in future years',
+        ],
+      },
+      {
+        heading: 'What a typical ESG consulting engagement looks like',
+        id: 'typical-engagement',
+        body: [
+          'A first-time reporting engagement usually runs in four phases over three to six months. The scoping phase sets the reporting boundary, identifies the applicable regimes (SGX, ACRA, IFRS S1 and S2, or a lender\'s framework) and agrees the materiality approach. The data phase builds the inventory or the disclosure dataset, documents the methodology and identifies gaps. The drafting phase produces the disclosure or the report section. The readiness phase tests the data against likely assurance questions and fixes the weaknesses.',
+          'For carbon accounting specifically, the engagement should produce a documented inventory: the organisational boundary, the operational boundary, the emission factors and their sources, the calculation method for each source, and the evidence retained for each figure. Under ISO 14064-1, this includes the quantification approach and the uncertainty assessment. Under the GHG Protocol, it includes the Scope 3 category screening and the reasons for any category excluded.',
+          'A well-run engagement leaves the company with more than a report. It leaves a repeatable process, a data governance structure and a team that understands why each number is what it is. That is what makes the next year cheaper and the assurance engagement less painful.',
+        ],
+      },
+      {
+        heading: 'ESG consulting careers and qualifications in Singapore',
+        id: 'esg-consulting-careers',
+        body: [
+          'The career question is common enough to address directly. ESG consulting in Singapore draws from three backgrounds: sustainability and environmental science, finance and accounting, and engineering and operations. The work rewards people who can move between a spreadsheet and a board paper. The most useful qualifications are the GHG Protocol training and certification for carbon work, ISO 14064 lead verifier or implementer courses, and the CFA Certificate in ESG Investing or GARP Sustainability and Climate Risk for the finance side.',
+          'Salary expectations vary widely by firm and seniority. Analysts and associates at the large networks typically start in a range comparable to other advisory roles, while experienced managers and directors with assurance or carbon accounting depth command a premium. The more reliable career signal is specialisation: a consultant who can run an IFRS S2 gap assessment or a CBAM readiness review is more valuable than a generalist who can only describe frameworks.',
+          'For companies building internal capability rather than hiring consultants, the same logic applies. Train the people who own the data, not just the people who write the report. A carbon accounting team that understands the methodology is the difference between a report that survives assurance and one that generates findings.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'esg-strategy',
+      'sustainability-reporting',
+      'carbon-accounting',
+      'assurance-readiness',
+    ],
+    relatedArticles: [
+      'singapore-climate-reporting-what-applies-and-when',
+      'carbon-accounting-team-training-singapore',
+      'what-assurance-providers-actually-test',
+      'singapore-mandatory-climate-reporting-issb-ifrs-s1-s2-readiness',
+    ],
+    tags: [
+      'ESG consulting',
+      'Singapore',
+      'Sustainability reporting',
+      'Carbon accounting',
+      'Assurance readiness',
+    ],
+    faqs: [
+      {
+        question: 'What does an ESG consultant do?',
+        answer: 'An ESG consultant helps a company measure and disclose its environmental, social and governance performance in line with specific regulatory or lender requirements. In Singapore that typically means building a GHG inventory to the GHG Protocol or ISO 14064, running a materiality assessment, preparing IFRS S1 and S2 disclosures, and getting data ready for assurance. The work is technical and document-heavy, not marketing.',
+      },
+      {
+        question: 'Is ESG consulting mandatory for SGX-listed companies?',
+        answer: 'No, but the underlying reporting is. SGX-listed issuers must report on a comply or explain basis under the SGX Sustainability Reporting Guide, and from FY2025 the largest issuers face mandatory climate reporting aligned with IFRS S1 and S2. Companies can meet these requirements internally, but many engage consultants because the data and assurance requirements are demanding.',
+      },
+      {
+        question: 'How much does an ESG consultant cost in Singapore?',
+        answer: 'Fees depend on scope. A focused gap assessment against IFRS S2 might run from a few thousand Singapore dollars, while a full first-time GHG inventory with Scope 3 screening and assurance readiness typically runs into the tens of thousands. Multi-jurisdiction engagements for regional groups cost more. Ask for a fixed scope with named deliverables rather than an open-ended retainer.',
+      },
+      {
+        question: 'What qualifications should an ESG consultant have?',
+        answer: 'Look for GHG Protocol training and certification, ISO 14064 lead verifier or implementer training, and relevant finance qualifications such as the CFA Certificate in ESG Investing or GARP SCR for the finance side. More important than the certificate is whether the consultant can explain how a specific emission factor was chosen and how the figure would be defended under assurance.',
+      },
+      {
+        question: 'What is the difference between ESG consulting and sustainability assurance?',
+        answer: 'ESG consulting helps a company prepare its data, methodology and disclosures. Sustainability assurance is an independent review, usually by an accredited verification body, that tests whether the disclosures are accurate. The two must be independent: a consultant who prepares the data should not also provide the assurance opinion on it.',
+      },
+    ],
+    seo: {
+      title: 'What Do ESG Consultants Do? Singapore ESG Consulting Guide',
+      description: 'ESG consultants help Singapore companies meet SGX, ACRA and IFRS S1 and S2 requirements, build carbon inventories and prepare for assurance. What the work',
+      primaryKeyword: 'what do esg consultants do',
+      secondaryKeywords: [
+        'esg consulting singapore',
+        'esg consultant singapore',
+        'esg consulting services',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'gri-vs-ifrs-s1-s2-singapore',
     title: 'GRI vs IFRS S1 and S2: which standard applies in Singapore?',
     excerpt: 'GRI and the IFRS Sustainability Disclosure Standards answer different questions. For SGX-listed companies, the mandatory baseline is IFRS S1 and S2; GRI remains the tool for impact reporting to a wider stakeholder base.',
