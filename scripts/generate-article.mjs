@@ -235,7 +235,11 @@ async function harvestQueries(category) {
 
 const articlesSource = readFileSync(ARTICLES_PATH, 'utf-8');
 const existingSlugs = [...articlesSource.matchAll(/slug:\s*'([^']+)'/g)].map(m => m[1]);
-const today = (process.env.DATE_OVERRIDE ?? new Date().toISOString()).split('T')[0];
+// `||`, not `??`. The workflow passes DATE_OVERRIDE from a dispatch input, so
+// on a scheduled run it arrives as an empty string rather than unset, and `??`
+// keeps it. That wrote publishedAt: '' on every scheduled article, which threw
+// Invalid time value while prerendering the sitemap and failed every deploy.
+const today = (process.env.DATE_OVERRIDE || new Date().toISOString()).split('T')[0];
 
 const unescape = (s) => s.replace(/\\'/g, "'");
 
@@ -622,6 +626,13 @@ function parseArticle(raw, category) {
   // SEO fields are the whole point of the exercise, so they are checked rather
   // than trusted. The model counts characters badly and will cheerfully return
   // a 190 character meta description that Google truncates.
+  // A date the sitemap cannot parse fails the build rather than the run, so it
+  // takes every later deploy down with it until someone reads the build log.
+  // Cheaper to refuse it here.
+  if (Number.isNaN(new Date(obj.publishedAt).getTime())) {
+    throw new Error(`publishedAt is not a usable date: '${obj.publishedAt}'`);
+  }
+
   const seo = obj.seo ?? {};
   const keyword = seo.primaryKeyword;
   if (!keyword) throw new Error('Missing seo.primaryKeyword');
