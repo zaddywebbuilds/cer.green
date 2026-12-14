@@ -58,6 +58,127 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'singapore-emission-factors-registry-sefr-guide',
+    title: 'Singapore Emission Factors Registry: What Companies Must Use',
+    excerpt: 'The Singapore Emission Factors Registry (SEFR) provides the grid emission factor and fuel factors that SGX-listed companies need for Scope 1 and Scope 2 reporting. Here is what it contains and how to apply it.',
+    type: 'Guide',
+    categorySlug: 'carbon-climate',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '',
+    intro: [
+      'The Singapore Emission Factors Registry (SEFR) is the national database of emission factors published by the National Environment Agency (NEA) and the Energy Market Authority (EMA). Companies use it to convert activity data such as electricity consumed, diesel burned or town gas used into tonnes of carbon dioxide equivalent (tCO2e). For SGX-listed issuers preparing climate disclosures under the SGX Sustainability Reporting Rules, SEFR factors are the default basis for Scope 1 and Scope 2 calculations.',
+      'The registry matters because Singapore\'s grid emission factor is not the same as regional or international defaults. Using a UK DEFRA factor or an IEA average for Singapore electricity will produce a different Scope 2 figure from the one your auditor or assurance provider expects. SEFR gives you the jurisdiction-specific numbers, and it is updated annually as the grid decarbonises and as fuel specifications change.',
+      'This guide explains what SEFR contains, which factors apply to which emission sources, and how to document your use of the registry so that your GHG inventory withstands assurance under ISO 14064-3 or ISAE 3410.',
+    ],
+    sections: [
+      {
+        heading: 'What the Singapore Emission Factors Registry contains',
+        id: 'what-sefr-contains',
+        body: [
+          'SEFR is maintained as a public reference for organisations and is published on the NEA website. It covers the factors most commonly needed for corporate GHG inventories in Singapore: the grid emission factor for purchased electricity, and factors for fuels such as diesel, petrol, natural gas and town gas. It also includes factors for other activity data relevant to Singapore operations, including water consumption and waste sent to incineration or landfill.',
+          'The grid emission factor is the single most important number for most Singapore companies. It is expressed in kgCO2e per kWh and reflects the mix of natural gas, fuel oil and other sources in Singapore\'s electricity system. Because the grid factor changes each year, a company that carries forward last year\'s factor will misstate its Scope 2 emissions.',
+          'SEFR is aligned with the GHG Protocol Corporate Standard and the Scope 2 Guidance. That alignment is what allows a Singapore company to use SEFR factors and still claim conformity with the GHG Protocol, which is the basis for most sustainability reporting frameworks, including IFRS S2 and the SGX rules.',
+        ],
+      },
+      {
+        heading: 'Which factor applies to which emission source',
+        id: 'which-factor-applies',
+        body: [
+          'Scope 1 emissions come from sources the company owns or controls. In Singapore, the common Scope 1 sources are diesel for standby generators, petrol for company vehicles, natural gas for boilers or process heat, and refrigerant leakage from air conditioning. SEFR provides the combustion factors for these fuels. Refrigerant factors are usually taken from the IPCC Fifth Assessment Report or the UK DEFRA set, because SEFR does not cover every refrigerant blend.',
+          'Scope 2 emissions come from purchased electricity. Use the SEFR grid emission factor for the reporting year. If your company purchases electricity through a retailer or has a renewable energy certificate (REC) arrangement, the Scope 2 Guidance allows you to report a market-based figure alongside the location-based figure. The location-based figure must still use the SEFR grid factor.',
+          'Scope 3 emissions are generally not covered by SEFR. For categories such as purchased goods and services, business travel or upstream transport, you will need supplier-specific data, industry averages or international databases. SEFR is not a substitute for a Scope 3 methodology, but it does give you a consistent Singapore baseline for the Scope 1 and 2 categories that feed into a full inventory.',
+        ],
+      },
+      {
+        heading: 'How to apply SEFR factors in your GHG inventory',
+        id: 'how-to-apply-sefr',
+        body: [
+          'The calculation is activity data multiplied by the emission factor, then multiplied by the global warming potential where the factor is not already expressed in CO2e. SEFR factors are typically published in kgCO2e per unit, so the arithmetic is straightforward. The discipline is in the activity data: meter readings, fuel invoices and purchase records must be retained and reconciled.',
+          'Document the version of SEFR you used. The registry is updated, and an assurance provider will ask which publication date or version your factors came from. Record the grid emission factor value, the source (SEFR, with the year), and the activity data source for each source stream. This is the evidence that supports your Scope 1 and Scope 2 figures.',
+          'If your company operates across ASEAN, do not apply SEFR factors to overseas sites. Each jurisdiction has its own grid factor. SEFR is for Singapore operations only. For regional inventories, use the local grid factor or an internationally recognised database, and state the source clearly in your methodology note.',
+        ],
+        list: [
+          'Obtain the current SEFR publication for the reporting year.',
+          'Map each emission source to the correct SEFR factor.',
+          'Retain activity data evidence: invoices, meter logs, fuel records.',
+          'Record the SEFR version and grid factor value in your methodology note.',
+          'Apply market-based Scope 2 only where you hold valid RECs or supplier-specific evidence.',
+        ],
+      },
+      {
+        heading: 'Common errors that assurance providers will test',
+        id: 'common-errors',
+        body: [
+          'The most frequent error is using an outdated grid emission factor. Because the factor is updated annually, a company that reuses the prior year\'s value without checking will have a Scope 2 figure that does not match the current SEFR. An assurance provider will compare your factor to the published SEFR value for the reporting year.',
+          'The second error is unit confusion. SEFR factors may be expressed per kWh or per MWh, and per litre or per tonne. Mixing units without conversion is a common source of order-of-magnitude errors. Build a calculation template that fixes the units and shows the conversion.',
+          'The third error is applying the grid factor to self-generated renewable electricity. If you have solar PV on your roof, the self-consumed electricity is not purchased electricity and should not carry the grid factor. It is reported as zero Scope 2, with the generation disclosed separately. The distinction matters for both accuracy and credibility.',
+        ],
+      },
+      {
+        heading: 'SEFR and the wider reporting chain',
+        id: 'sefr-reporting-chain',
+        body: [
+          'SEFR sits inside a chain that runs from activity data to disclosure. The GHG Protocol defines the calculation principles. ISO 14064-1 specifies the inventory design and quantification requirements. SEFR supplies the Singapore-specific factors. The SGX Sustainability Reporting Rules and IFRS S2 set what must be disclosed. If any link is weak, the disclosure is exposed.',
+          'For companies preparing for assurance, the SEFR reference is one of the first items an assurance provider will request. It is simple to get right, but only if the factor is sourced, dated and documented at the time of calculation, not reconstructed afterwards.',
+          'CER supports Singapore companies in building GHG inventories that use SEFR correctly and that are ready for ISO 14064-3 verification or ISAE 3410 assurance. That work includes factor selection, activity data controls and the methodology documentation that assurance providers test.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'ghg-inventory',
+      'carbon-accounting',
+      'scope-1-2-3',
+      'assurance-readiness',
+    ],
+    relatedArticles: [
+      'what-is-a-ghg-inventory-singapore',
+      'singapore-climate-reporting-what-applies-and-when',
+      'sgx-climate-reporting-assurance-readiness',
+      'iso-14064-1-vs-ghg-protocol',
+      'what-assurance-providers-actually-test',
+    ],
+    tags: [
+      'Singapore Emission Factors Registry',
+      'SEFR',
+      'Grid Emission Factor Singapore',
+      'Scope 2 Emissions',
+      'GHG Inventory',
+    ],
+    faqs: [
+      {
+        question: 'What is the grid emission factor for Singapore?',
+        answer: 'The grid emission factor for Singapore is published in the Singapore Emission Factors Registry by NEA and EMA. It is expressed in kgCO2e per kWh and is updated annually to reflect the changing electricity generation mix. Companies should use the factor for the specific reporting year, not a prior year value.',
+      },
+      {
+        question: 'Where can I find Singapore emission factors?',
+        answer: 'Singapore emission factors are published in the Singapore Emission Factors Registry (SEFR) on the NEA website. The registry covers the grid emission factor, fuels such as diesel and natural gas, and other activity data including water and waste. It is the default source for Scope 1 and Scope 2 calculations for Singapore operations.',
+      },
+      {
+        question: 'Does SEFR cover Scope 3 emissions?',
+        answer: 'No. SEFR covers the factors most relevant to Scope 1 and Scope 2, such as fuels and purchased electricity. Scope 3 categories such as purchased goods and services, business travel and upstream transport require supplier-specific data, industry averages or international databases. SEFR provides the Singapore baseline for Scope 1 and 2 only.',
+      },
+      {
+        question: 'Can I use DEFRA emission factors instead of SEFR for my Singapore report?',
+        answer: 'You can use DEFRA factors for sources SEFR does not cover, such as certain refrigerants or international travel. For Singapore purchased electricity, however, you should use the SEFR grid emission factor, because DEFRA and other international sets do not reflect Singapore\'s grid. Using a non-Singapore grid factor will produce a Scope 2 figure that assurance providers will question.',
+      },
+      {
+        question: 'How often is the Singapore Emission Factors Registry updated?',
+        answer: 'SEFR is updated periodically, with the grid emission factor revised as the electricity system changes. Companies should check the registry for the current publication at the start of each reporting cycle and record the version used. Do not assume the prior year\'s factor still applies.',
+      },
+    ],
+    seo: {
+      title: 'Singapore Emission Factors Registry: SEFR Guide for Companies',
+      description: 'How Singapore companies use the Emission Factors Registry (SEFR) for Scope 1 and Scope 2 reporting, including the grid emission factor and common errors.',
+      primaryKeyword: 'singapore emission factors registry',
+      secondaryKeywords: [
+        'grid emission factor singapore',
+        'emission factor singapore',
+        'singapore emission factors',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'what-do-esg-consultants-do-singapore',
     title: 'What do ESG consultants do? A Singapore guide to ESG consulting',
     excerpt: 'ESG consultants help Singapore companies meet SGX and ACRA reporting requirements, build carbon inventories and prepare for assurance. Here is what the work actually involves and when to engage one.',
