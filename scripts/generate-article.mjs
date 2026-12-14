@@ -370,6 +370,34 @@ function findOverlap(title, keyword) {
 }
 
 /**
+ * The pool decays. Every article written uses up one of its suggestions, and
+ * nothing puts anything back, so over time a category fills with ground that
+ * is already covered. Offering those anyway is how a run dies: the model takes
+ * the suggestion, the guard rejects it as a duplicate, and both repeat until
+ * the attempts are gone.
+ *
+ * So the pool is filtered through the same guard that will judge the result,
+ * and a category with nothing left says so instead of pretending otherwise.
+ * This keeps the day's article coming while the pool is refreshed by hand,
+ * which it still needs.
+ */
+function livePoolSection(category) {
+  const live = (TOPIC_POOL[category] ?? []).filter((topic) => !findOverlap(topic, ''));
+
+  if (live.length === 0) {
+    return `GROUND WITHIN THIS CATEGORY:
+Every suggestion held for this category is already covered by a published
+article, so there is no list to work from today. Find ground next to it:
+a narrower question inside the same subject, a group not yet written for, or
+an angle the harvested searches below point at. It must still belong to this
+category.`;
+  }
+
+  return `GROUND TO CONSIDER WITHIN THIS CATEGORY (pick one, or a better one in the same area):
+${live.map((t) => `- ${t}`).join('\n')}`;
+}
+
+/**
  * What to do about a rejection depends on what was wrong with it. Only an
  * overlap means the subject itself is taken. Telling the model to change
  * subject after a field failure throws away a topic that was fine and sends it
@@ -440,8 +468,7 @@ You MUST set categorySlug to exactly "${category}". This rotates daily so the bl
 covers CER's full range instead of returning to the same subject. Do not pick a
 different category even if another feels more newsworthy.
 
-GROUND TO CONSIDER WITHIN THIS CATEGORY (pick one, or a better one in the same area):
-${(TOPIC_POOL[category] ?? []).map((t) => `- ${t}`).join('\n')}
+${livePoolSection(category)}
 
 REAL SEARCHES PEOPLE MADE IN THIS AREA. Harvested today from Google and Bing
 autocomplete, so this is the exact wording searchers type, not a guess at it:
