@@ -326,8 +326,20 @@ for (const entry of [...existingTitles, ...existingKeywords]) {
   }
 }
 
-/** True for a term common enough to carry no subject signal on its own. */
+/**
+ * Words describing the shape of an article rather than its subject. Most are
+ * targets from the synonym map above, which folds modifier spellings together
+ * and so collects them by construction; `reporting` and `emissions` are left
+ * out because in this field they are subjects. Frequency alone does not catch
+ * these: `requirement` sits just under the threshold and `guide` well under
+ * it, yet a piece on Scope 1 to 3 and one on financed emissions share nothing
+ * but those two words.
+ */
+const MODIFIERS = new Set(['requirement', 'prepare', 'guide', 'companies', 'must']);
+
+/** True for a term that carries no subject signal on its own. */
 function isAmbient(word) {
+  if (MODIFIERS.has(word)) return true;
   if (entryCount === 0) return false;
   return (termFrequency.get(word) ?? 0) / entryCount >= 0.15;
 }
@@ -691,7 +703,12 @@ console.log(`Guarding against ${existingTitles.length} published titles.`);
 
 // A rejection is a near-duplicate, not a broken run: hand the reason back and
 // let the model pick different ground rather than losing the day's article.
-const MAX_ATTEMPTS = 3;
+//
+// Five rather than three because the archive is now large enough that the
+// obvious angle in a category is usually taken, and the harvest returns far
+// less from CI than from a home connection, so there is less to steer by. The
+// calls are cheap; a lost day is not.
+const MAX_ATTEMPTS = 5;
 let article;
 let rejection = '';
 
