@@ -185,7 +185,7 @@ export const articles: Article[] = [
     type: 'Article',
     categorySlug: 'esg',
     authorSlug: 'raymond-cheung',
-    publishedAt: '',
+    publishedAt: '2026-12-09',
     intro: [
       'An ESG consultant helps a company meet specific sustainability obligations: measuring emissions to ISO 14064 or the GHG Protocol, running a materiality assessment that will survive scrutiny, preparing disclosures under IFRS S1 and S2, and getting data ready for assurance. In Singapore the demand is driven less by marketing than by regulation. SGX-listed issuers must report on a comply or explain basis against the SGX Sustainability Reporting Guide, and from FY2025 larger listed companies face mandatory climate reporting aligned with IFRS S1 and S2, with ACRA phasing in requirements for large non-listed companies from FY2027.',
       'That regulatory timetable explains why the phrase ESG consulting covers a wide range of work. At one end it is technical: building a Scope 1 and 2 inventory, mapping Scope 3 categories, documenting emission factors and calculation methods so an assurance provider can test them. At the other it is strategic: deciding which sustainability matters are financially material, setting targets, and structuring a transition plan that a board can defend to investors and lenders.',
@@ -314,7 +314,7 @@ export const articles: Article[] = [
     type: 'Article',
     categorySlug: 'standards',
     authorSlug: 'raymond-cheung',
-    publishedAt: '',
+    publishedAt: '2026-12-08',
     intro: [
       'For a Singapore company, the two standards do not compete for the same slot. IFRS S1 and S2 are the mandatory baseline for SGX-listed issuers under the Singapore Exchange climate reporting rules, phased in from FY2025 for the largest issuers. GRI remains the framework of choice when the report must explain the company\'s impacts on the economy, environment and people, which is what most non-listed corporates and many listed groups still need for their broader stakeholder base.',
       'The confusion arises because both are called sustainability reporting standards, and many companies in Singapore have used GRI for a decade while the ISSB standards are new. The practical answer is that IFRS S1 and S2 govern the financial materiality lens: what sustainability risks and opportunities affect enterprise value. GRI governs the impact materiality lens: what the company does to the world. A single report can serve both, but only if the company maps the two lenses deliberately rather than bolting one onto the other.',
@@ -430,7 +430,7 @@ export const articles: Article[] = [
     type: 'Guide',
     categorySlug: 'sustainable-finance',
     authorSlug: 'raymond-cheung',
-    publishedAt: '',
+    publishedAt: '2026-12-07',
     intro: [
       'A sustainability linked loan in Singapore is a loan where the interest margin adjusts against pre-agreed sustainability performance targets (SPTs), and the proceeds are not restricted to green projects. That is the defining difference from a green loan: the borrower\'s performance determines the pricing, not the use of funds.',
       'The structure follows the Loan Market Association\'s Sustainability Linked Loan Principles, which were updated in 2023 and are used by Singapore banks alongside the Monetary Authority of Singapore\'s green finance agenda. A typical facility sets two to four SPTs, an external reviewer verifies them annually, and a margin ratchet of a few basis points applies up or down depending on whether targets are met.',
@@ -559,7 +559,7 @@ export const articles: Article[] = [
     type: 'Guide',
     categorySlug: 'carbon-climate',
     authorSlug: 'raymond-cheung',
-    publishedAt: '',
+    publishedAt: '2026-12-06',
     intro: [
       'A GHG inventory is a complete, itemised account of the greenhouse gases a company emits and removes over a defined reporting period, expressed in tonnes of carbon dioxide equivalent (tCO2e). It is built by multiplying activity data, such as litres of diesel or kWh of electricity, by an emission factor, and it must cover Scope 1, Scope 2 and the Scope 3 categories that are relevant and material to the business. In Singapore, a GHG inventory is the evidence base behind SGX climate reporting under IFRS S2, the ACRA filing regime for listed issuers, and the carbon tax returns filed with NEA.',
       'The word inventory matters. A carbon footprint is often a single headline number used for marketing or a product label. A GHG inventory is the underlying ledger: every source, every factor, every calculation, every assumption, documented so that an assurance provider can trace the number back to a meter reading or an invoice. That distinction is what separates a report that survives limited assurance from one that does not.',
@@ -680,7 +680,7 @@ export const articles: Article[] = [
     type: 'Guide',
     categorySlug: 'training',
     authorSlug: 'raymond-cheung',
-    publishedAt: '',
+    publishedAt: '2026-12-04',
     intro: [
       'A sustainability reporting training course in Singapore should teach you to produce a report that survives assurance, not one that reads well. That means coverage of the IFRS S1 and S2 standards adopted by SGX, the GHG Protocol Corporate Standard for emissions data, the ACRA and SGX filing timelines, and the evidence trail behind every disclosed figure. A course that stops at frameworks and case studies will leave your team unable to answer the first question an assurance provider asks.',
       'The demand is now structural. SGX introduced mandatory climate reporting for issuers on a comply or explain basis from financial year 2022, and ACRA and SGX have set out a phased timeline for ISSB-aligned reporting: larger issuers first, then the broader market. Companies in scope need named individuals who can run the process, not a single sustainability lead carrying the whole report.',
@@ -793,7 +793,7 @@ export const articles: Article[] = [
     type: 'Guide',
     categorySlug: 'esg',
     authorSlug: 'raymond-cheung',
-    publishedAt: '',
+    publishedAt: '2026-12-01',
     intro: [
       'Board ESG oversight means the board has formally assigned responsibility for sustainability matters, receives sustainability information on a defined cadence, and can show that it interrogated that information before approving the sustainability report. It is a governance arrangement with evidence behind it, not a statement in an annual report that the board \'takes sustainability seriously\'.',
       'The requirement is now explicit. SGX Listing Rule 711A requires issuers to prepare a sustainability report, and Practice Note 7.6 sets out the primary components, including the board statement and the governance structure that sits beneath it. IFRS S1, which SGX has aligned its climate reporting requirements with on a phased basis, requires disclosure of the governance body or bodies responsible for climate-related risks and opportunities, how responsibilities are reflected in mandates, role descriptions and policies, and how the board is informed.',
@@ -1002,7 +1002,7 @@ export const articles: Article[] = [
     type: 'Article',
     categorySlug: 'standards',
     authorSlug: 'raymond-cheung',
-    publishedAt: '',
+    publishedAt: '2026-11-30',
     intro: [
       'ISO 14064-3 is the international standard that specifies requirements for verifying greenhouse gas (GHG) statements and validating GHG projects. It is the rulebook the assurance provider follows: it sets out how the verifier plans the engagement, assesses materiality, evaluates the GHG data and controls, and concludes whether the statement is materially correct. If your company is preparing for third party assurance of a GHG inventory or a sustainability report that includes emissions data, ISO 14064-3 is the standard against which your evidence will be tested.',
       'The standard sits alongside ISO 14064-1, which covers quantification and reporting of GHG emissions at the organisation level, and ISO 14064-2, which covers GHG projects. ISO 14064-3 does not tell you how to measure emissions; it tells the verifier how to examine what you have measured. That distinction matters for companies in Singapore preparing for SGX climate reporting and for the assurance that large listed issuers must obtain under the SGX sustainability reporting rules.',
