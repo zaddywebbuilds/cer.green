@@ -58,6 +58,130 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'science-based-targets-sbti-validation-asia',
+    title: 'Science Based Targets SBTi Validation: What Asian Companies Must Submit',
+    excerpt: 'SBTi validation is a technical submission, not a pledge. This guide sets out the near term and net zero criteria, the Scope 3 threshold that decides whether a target can be validated, and the evidence Asian companies must assemble before they file.',
+    type: 'Guide',
+    categorySlug: 'carbon-climate',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-12-14',
+    intro: [
+      'SBTi validation requires a company to submit near term targets covering a minimum of 95 percent of Scope 1 and 2 emissions and, where Scope 3 is more than 40 percent of total emissions, at least 67 percent of Scope 3 emissions, all aligned to a 1.5C pathway, together with a completed self assessment and the supporting inventory the criteria depend on. The validation is a technical review of that submission, not an endorsement of intent.',
+      'For most companies in Singapore and ASEAN the binding constraint is not the target arithmetic. It is the Scope 3 inventory. The SBTi Corporate Net Zero Standard and the near term criteria both anchor the Scope 3 test in a complete screening of the fifteen GHG Protocol categories, and the 40 percent trigger is calculated on that screened total, not on the categories a company finds convenient to measure.',
+      'This guide sets out what the SBTi criteria actually ask for, how the submission is assembled, where Asian companies most often fail the review, and what to put in place before filing. It assumes the reader already has a GHG inventory and is deciding whether it is strong enough to support a validated target.',
+    ],
+    sections: [
+      {
+        heading: 'What SBTi validation actually requires',
+        id: 'what-sbti-validation-requires',
+        body: [
+          'The SBTi is a partnership between CDP, the UN Global Compact, the World Resources Institute and the World Wide Fund for Nature. It does not certify companies. It validates targets against published criteria, and the validation applies to the target, not to the company\'s overall performance or its disclosures.',
+          'Near term targets must cover a minimum of 95 percent of Scope 1 and 2 emissions and be aligned to 1.5C, which in practice means an absolute reduction of at least 42 percent by 2030 from a 2020 base year for companies using absolute contraction. Companies may instead use the SBTi\'s sector specific pathways where one exists for their sector.',
+          'Where Scope 3 emissions are more than 40 percent of total Scope 1, 2 and 3 emissions, a Scope 3 target is mandatory and must cover at least 67 percent of Scope 3 emissions. The target must be near term, meaning five to ten years from the submission date, and must be expressed in absolute terms or in intensity terms where the criteria permit it.',
+          'Net zero targets are validated separately. A company must set a near term target first, then a long term target reaching at least 90 percent absolute reduction by 2050, with the residual neutralised through permanent removals. The net zero target cannot be validated on its own.',
+        ],
+      },
+      {
+        heading: 'The Scope 3 threshold: why the screening decides everything',
+        id: 'scope-3-threshold-screening',
+        body: [
+          'The 40 percent trigger is calculated on total emissions including all fifteen Scope 3 categories. A company that screens only purchased goods and services and upstream transport will produce a Scope 3 total that is materially understated, and the resulting decision on whether a Scope 3 target is required will be wrong.',
+          'The SBTi expects a complete screening. Categories that are estimated as immaterial must still be documented, with the basis for the estimate stated. This is the single most common reason submissions are returned for revision: the screening is incomplete, or the exclusions are asserted rather than explained.',
+          'For a Singapore listed company the practical consequence is that the inventory used for SBTi validation should be the same inventory used for IFRS S2 reporting and for SGX climate disclosure. Running two inventories, one for the target submission and one for the annual report, creates reconciliation problems that assurance providers will find.',
+        ],
+      },
+      {
+        heading: 'How the submission is assembled',
+        id: 'how-submission-assembled',
+        body: [
+          'The submission is made through the SBTi\'s online portal and consists of the target submission form, the completed self assessment against the criteria, and the supporting inventory. The SBTi reviews the submission and either validates, returns it for revision, or rejects it.',
+          'The self assessment is not a formality. It requires the company to state, criterion by criterion, how the target meets each requirement, with a cross reference to the evidence. Reviewers use the self assessment to identify where the submission is thin, so a self assessment that asserts compliance without evidence will slow the review.',
+          'Targets are validated for five years. After that the company must resubmit or the target is removed from the SBTi database. This matters for planning: a target validated in 2026 will need to be revisited by 2031, and the resubmission will be assessed against whatever criteria are in force at that time.',
+        ],
+        list: [
+          'Completed target submission form with base year, target year and boundary',
+          'Self assessment against the current SBTi criteria, criterion by criterion',
+          'GHG inventory for the base year, covering Scope 1, 2 and the screened Scope 3 categories',
+          'Documentation of the Scope 3 screening method and any exclusions',
+          'Recalculation policy setting out how base year emissions will be adjusted for acquisitions, divestments and methodology changes',
+        ],
+      },
+      {
+        heading: 'Where Asian companies most often fail the review',
+        id: 'where-submissions-fail',
+        body: [
+          'The first failure point is base year selection. The SBTi requires the base year to be the most recent year for which data is available, and it must be no earlier than 2015. Companies that pick an unusually high or low base year to make the reduction look better will have the submission returned.',
+          'The second is boundary. The target boundary must cover at least 95 percent of company wide Scope 1 and 2 emissions. Subsidiaries, joint ventures and leased assets that are consolidated in the financial statements but excluded from the inventory will be identified, and the target will be rejected unless the exclusion is justified under the criteria.',
+          'The third is the treatment of Scope 2. Companies may use either a location based or market based approach, but the choice must be stated and applied consistently. A company claiming renewable energy certificates without the contractual instruments to support them will have the market based figure challenged.',
+          'The fourth is the absence of a recalculation policy. Targets are validated against a base year, and the base year will change as the company acquires, divests or restates. Without a documented policy the target cannot be maintained through those events.',
+        ],
+      },
+      {
+        heading: 'What to put in place before filing',
+        id: 'what-to-put-in-place',
+        body: [
+          'The work that precedes a submission is inventory work. A company should be able to produce a Scope 1, 2 and 3 inventory that has been through internal review, with emission factors sourced from the Singapore Emission Factors Registry or another published source, and with the calculation method documented for each category.',
+          'The second preparation step is the Scope 3 screening. This should be done once, thoroughly, and documented. The output is a table of all fifteen categories with estimated emissions and the basis for each estimate. That table becomes the evidence for the 40 percent test and for the 67 percent coverage requirement.',
+          'The third is the reduction pathway. A target is only credible if the company can describe how it will be met. For most Asian companies the pathway will combine grid decarbonisation, energy efficiency under ISO 50001, renewable electricity procurement and supplier engagement for the Scope 3 categories that dominate the inventory.',
+          'The fourth is governance. The SBTi expects the target to be approved at board or equivalent level. A target approved by a sustainability committee without board sign off will be returned. This is a straightforward fix if it is identified before submission rather than after.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'carbon-accounting',
+      'ghg-inventory',
+      'scope-1-2-3',
+      'decarbonisation',
+    ],
+    relatedArticles: [
+      'scope-3-where-to-start',
+      'what-is-a-ghg-inventory-singapore',
+      'singapore-emission-factors-registry-sefr-guide',
+      'iso-14064-1-vs-ghg-protocol',
+      'singapore-mandatory-climate-reporting-issb-ifrs-s1-s2-readiness',
+    ],
+    tags: [
+      'SBTi',
+      'Science Based Targets',
+      'Scope 3',
+      'Decarbonisation',
+      'Singapore',
+    ],
+    faqs: [
+      {
+        question: 'What is the SBTi validation process and how long does it take?',
+        answer: 'A company submits a target form, a completed self assessment against the SBTi criteria and the supporting GHG inventory through the SBTi portal. The SBTi reviews the submission and either validates it, returns it for revision or rejects it. Validation is granted for five years, after which the target must be resubmitted.',
+      },
+      {
+        question: 'When does a company need a Scope 3 target under SBTi criteria?',
+        answer: 'A Scope 3 target is mandatory when Scope 3 emissions are more than 40 percent of total Scope 1, 2 and 3 emissions. Where it is required, the target must cover at least 67 percent of Scope 3 emissions and be aligned to a 1.5C pathway. The 40 percent test is calculated on a complete screening of all fifteen GHG Protocol categories.',
+      },
+      {
+        question: 'Can a Singapore company set an SBTi target using market based Scope 2?',
+        answer: 'Yes. The SBTi permits either a location based or a market based approach to Scope 2, provided the choice is stated and applied consistently. A market based claim requires contractual instruments such as renewable energy certificates that meet the GHG Protocol Scope 2 Guidance quality criteria.',
+      },
+      {
+        question: 'What base year should an Asian company use for an SBTi target?',
+        answer: 'The base year must be the most recent year for which data is available and no earlier than 2015. It must be a year for which the company has a complete and reliable inventory. Choosing an unusually high or low base year to flatter the reduction will result in the submission being returned.',
+      },
+      {
+        question: 'Does SBTi validation replace IFRS S2 or SGX climate reporting?',
+        answer: 'No. SBTi validation applies to the target, not to the company\'s disclosures. A Singapore listed company still reports under IFRS S2 and the SGX climate reporting requirements. The inventory used for the SBTi submission should be the same inventory used for reporting, so the two are consistent.',
+      },
+    ],
+    seo: {
+      title: 'Science Based Targets SBTi Validation: Asian Company Guide',
+      description: 'What SBTi validation requires: 95 percent Scope 1 and 2 coverage, the 40 percent Scope 3 trigger, the self assessment and the evidence Asian companies must',
+      primaryKeyword: 'science based targets initiative sbti validation',
+      secondaryKeywords: [
+        'SBTi criteria',
+        'Scope 3 target requirement',
+        'SBTi net zero standard',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'renewable-energy-certificates-market-based-scope-2-singapore',
     title: 'Renewable Energy Certificates Singapore: Market Based Scope 2 Guide',
     excerpt: 'How Singapore companies use renewable energy certificates to report market based Scope 2 emissions, what the GHG Protocol requires, and where claims fail assurance.',
