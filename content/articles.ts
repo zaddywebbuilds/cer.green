@@ -64,7 +64,7 @@ export const articles: Article[] = [
     type: 'Guide',
     categorySlug: 'carbon-climate',
     authorSlug: 'raymond-cheung',
-    publishedAt: '',
+    publishedAt: '2026-12-14',
     intro: [
       'The Singapore Emission Factors Registry (SEFR) is the national database of emission factors published by the National Environment Agency (NEA) and the Energy Market Authority (EMA). Companies use it to convert activity data such as electricity consumed, diesel burned or town gas used into tonnes of carbon dioxide equivalent (tCO2e). For SGX-listed issuers preparing climate disclosures under the SGX Sustainability Reporting Rules, SEFR factors are the default basis for Scope 1 and Scope 2 calculations.',
       'The registry matters because Singapore\'s grid emission factor is not the same as regional or international defaults. Using a UK DEFRA factor or an IEA average for Singapore electricity will produce a different Scope 2 figure from the one your auditor or assurance provider expects. SEFR gives you the jurisdiction-specific numbers, and it is updated annually as the grid decarbonises and as fuel specifications change.',
