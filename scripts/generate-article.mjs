@@ -130,55 +130,55 @@ const TOPIC_POOL = {
   singapore: [
     'Singapore sustainability reporting requirements: SGX and ACRA timelines by company size',
     'Sustainability reporting grant Singapore: SME eligibility and how to apply',
-    'SME sustainability reporting programme: what it covers and who qualifies',
-    'Singapore carbon tax 2026: what businesses need to report and pay',
     'MAS sustainability guidelines for financial institutions in Singapore',
+    'Energy Conservation Act Singapore: who must register and submit energy data',
+    'BCA Green Mark: what building owners need to evidence for certification',
   ],
   'carbon-climate': [
-    'Scope 1, 2 and 3 emissions: what each means and how to measure them',
-    'Carbon accounting for Singapore businesses: a practical starting point',
-    'GHG inventory for first-time reporters: common mistakes and how to avoid them',
-    'Product carbon footprint methodology: PCF under ISO 14067 explained',
+    'Science based targets: what SBTi validation asks of Asian companies',
+    'Carbon credits and offsets: judging quality before you buy',
+    'Renewable energy certificates and market based Scope 2 in Singapore',
+    'Decarbonisation roadmaps: sequencing abatement by cost and feasibility',
   ],
   'sustainable-finance': [
-    'Green and sustainability-linked loan structuring for Singapore borrowers',
-    'Financed emissions and PCAF methodology for financial institutions',
     'Transition finance and what makes a credible transition plan',
     'Climate risk disclosure in lending and investment decisions',
+    'Climate stress testing: scenario design for a bank loan book',
+    'Blended finance for climate projects in Southeast Asia',
   ],
   standards: [
-    'GRI vs IFRS S1 and S2: which sustainability reporting standard applies to your organisation',
+    'ISO 14001 environmental management: implementation beyond the certificate',
     'What is sustainability reporting and why does it matter for Singapore companies',
     'How to do sustainability reporting: a practical guide for first-time reporters',
     'Sustainability reporting frameworks compared: GRI, ISSB, TCFD and ESRS',
     'Assurance readiness: what auditors look for when reviewing sustainability data',
   ],
   esg: [
-    'What does an ESG consulting firm actually do, and when do you need one',
-    'ESG consulting services in Singapore: what to expect and how to choose',
-    'How to get into ESG consulting: skills, qualifications and career paths',
-    'ESG reporting consulting: bridging data collection and regulatory disclosure',
-    'Top ESG consulting considerations for businesses operating across Asia',
+    'ESG ratings: how MSCI and Sustainalytics score you and what to fix',
+    'Stakeholder engagement for materiality: who to involve and how to record it',
+    'Modern slavery statements: what Singapore companies must evidence',
+    'Greenwashing exposure: substantiating environmental claims in marketing',
+    'Social metrics beyond carbon: what to measure and where the data sits',
   ],
   asean: [
-    'Sustainability reporting requirements across ASEAN: how Singapore, Malaysia and Indonesia compare',
-    'Bursa Malaysia sustainability reporting: what Singapore-listed groups with Malaysian operations must know',
     'Regional supply chain due diligence: managing ESG exposure across Southeast Asia',
-    'ASEAN taxonomy and green finance: implications for regional project finance',
+    'Indonesia OJK sustainability reporting: what listed issuers must file',
+    'Thailand SEC sustainability disclosure: the One Report form explained',
+    'Vietnam ESG expectations for exporters selling into the EU',
   ],
   regulation: [
-    'EU CSDDD supply chain due diligence: obligations for Asian suppliers',
-    'IFRS S1 and S2 adoption across Asian jurisdictions: a progress report',
+    'EU Deforestation Regulation: tracing palm oil and rubber to plot level',
+    'SEC climate disclosure rule: what US-listed Asian issuers must file',
     'Is sustainability reporting mandatory in Singapore? The current rules explained',
     'Corporate sustainability reporting directive CSRD: does it apply to Singapore entities',
     'Voluntary vs mandatory sustainability reporting: where the line now sits in Singapore',
   ],
   training: [
-    'Carbon accounting training: what a good course covers and who should attend',
-    'GHG Protocol carbon accounting training: the standard course explained',
-    'Carbon accounting and ESG analyst training: skills and certification options',
     'Sustainability reporting training: courses available in Singapore and online',
-    'Building internal capability: how to train your team for sustainability reporting',
+    'ISO 50001 training: what an energy auditor is qualified to do',
+    'Life cycle assessment training: what an LCA practitioner needs to learn',
+    'Climate risk training for boards: what directors need to understand',
+    'Running sustainability workshops in house: format, length and follow up',
   ],
 };
 
@@ -353,7 +353,18 @@ for (const entry of [...existingTitles, ...existingKeywords]) {
  * it, yet a piece on Scope 1 to 3 and one on financed emissions share nothing
  * but those two words.
  */
-const MODIFIERS = new Set(['requirement', 'prepare', 'guide', 'companies', 'must']);
+const MODIFIERS = new Set([
+  'requirement',
+  'prepare',
+  'guide',
+  'companies',
+  'must',
+  // A whole category here is training, so these name the category rather than
+  // the subject. Without them a piece on life cycle assessment collides with
+  // one on sustainability reporting purely for sharing the word course.
+  'training',
+  'course',
+]);
 
 /** True for a term that carries no subject signal on its own. */
 function isAmbient(word) {
