@@ -46,11 +46,19 @@ const QUERY_SEEDS = {
     'sustainability reporting grant singapore',
     'sme sustainability reporting programme',
   ],
+  // The first four are the December cluster. Everything they complete to is
+  // now written, so the harvest came back as scope 3 and nothing else and the
+  // category could not produce a new article. The rest widen it without
+  // dropping the cluster.
   'carbon-climate': [
     'scope 3 emissions measurement',
     'carbon accounting singapore',
     'ghg inventory singapore',
     'scope 1 2 3 emissions reporting',
+    'emission factors singapore',
+    'science based targets sbti',
+    'carbon credits singapore',
+    'renewable energy certificates singapore',
   ],
   'sustainable-finance': [
     'sustainability linked loan singapore',
@@ -64,11 +72,17 @@ const QUERY_SEEDS = {
     'sustainability reporting framework singapore',
     'gri vs ifrs s1 s2 standards',
   ],
+  // Same again: all four of the cluster seeds lead back to the one article on
+  // what ESG consultants do.
   esg: [
     'esg consulting singapore',
     'what is esg consulting',
     'esg consulting services',
     'esg reporting consulting firms',
+    'esg rating agencies',
+    'stakeholder engagement sustainability',
+    'human rights due diligence supply chain',
+    'esg controversies screening',
   ],
   asean: [
     'asean sustainability reporting',
