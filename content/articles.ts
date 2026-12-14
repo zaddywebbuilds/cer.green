@@ -58,6 +58,128 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'renewable-energy-certificates-market-based-scope-2-singapore',
+    title: 'Renewable Energy Certificates Singapore: Market Based Scope 2 Guide',
+    excerpt: 'How Singapore companies use renewable energy certificates to report market based Scope 2 emissions, what the GHG Protocol requires, and where claims fail assurance.',
+    type: 'Article',
+    categorySlug: 'carbon-climate',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-12-14',
+    intro: [
+      'Renewable energy certificates (RECs) let a Singapore company report lower market based Scope 2 emissions than its location based figure, but only if the instruments meet the GHG Protocol Scope 2 Guidance quality criteria and the company can evidence a contractual chain from generator to reporting entity. A REC is a tradable instrument representing the environmental attributes of one megawatt hour of renewable electricity. Buying one does not change the electricity physically delivered to your premises. It changes the emissions you are entitled to report under the market based method.',
+      'The distinction matters in Singapore because the grid emission factor is applied to purchased electricity under the location based method, while the market based method uses supplier specific rates or residual mix factors adjusted for instruments you hold. The Energy Market Authority publishes the grid emission factor used for location based reporting, and it is updated annually. A REC purchase does not alter that factor. It creates a separate, parallel calculation.',
+      'Most assurance findings on Scope 2 in Singapore arise not from the arithmetic but from the evidence file: certificates that were not retired in the reporting period, instruments sourced from a market without a residual mix, or claims made over electricity the company did not purchase. This article sets out what the GHG Protocol requires, how RECs are treated in Singapore\'s renewable energy certificate market, and the controls that make a market based claim defensible.',
+    ],
+    sections: [
+      {
+        heading: 'Location based versus market based Scope 2: the two numbers you report',
+        id: 'location-vs-market-based-scope-2',
+        body: [
+          'The GHG Protocol Scope 2 Guidance, published in 2015, requires dual reporting. A company reports Scope 2 under the location based method, which applies a grid average emission factor to electricity consumed, and under the market based method, which reflects the electricity products the company has chosen to purchase. Both figures appear in the inventory. Neither replaces the other.',
+          'In Singapore the location based calculation uses the grid emission factor published by the Energy Market Authority, expressed in kilograms of carbon dioxide equivalent per kilowatt hour. The market based calculation starts from the same consumption data but applies either a supplier specific emission rate, a residual mix factor, or the emissions rate of the instruments held, in the hierarchy set out in the Scope 2 Guidance.',
+          'For most Singapore companies without a residual mix published for the grid, the practical route to a lower market based figure is a contractual instrument: a REC, a power purchase agreement with attribute transfer, or a supplier green tariff with documented attributes. The instrument must be retired on the company\'s behalf and must not be sold or claimed by anyone else.',
+        ],
+      },
+      {
+        heading: 'What the GHG Protocol requires of a REC before you can claim it',
+        id: 'ghg-protocol-rec-quality-criteria',
+        body: [
+          'The Scope 2 Guidance sets out quality criteria for contractual instruments. A certificate must convey the environmental attributes of the electricity, be the only instrument carrying those attributes, be tracked and redeemed by the reporting company or its agent, be as close as possible to the reporting period in which the electricity is consumed, and be sourced from the same market in which the reporting company operates.',
+          'The market boundary criterion is the one that most often fails in Asia. A Singapore company cannot retire a certificate from a Malaysian or Indonesian grid and apply it against Singapore electricity consumption under the GHG Protocol, because the instrument must be sourced from the market where the electricity is consumed. Cross border certificate claims require a different treatment and typically fall outside the market based method.',
+          'Vintage is the second common failure. Certificates must be retired in or close to the reporting year. A certificate generated in 2023 and retired in 2025 for a 2025 claim will draw a query from an assurance provider unless the reporting company can show the instrument was banked and the banking is permitted under the scheme rules.',
+        ],
+        list: [
+          'Conveys the environmental attributes of one megawatt hour of renewable electricity',
+          'Is the only instrument carrying those attributes, with no double counting',
+          'Is tracked and redeemed, then retired, in a registry on the reporting company\'s behalf',
+          'Is generated and retired close to the reporting period',
+          'Is sourced from the same market as the electricity consumption it offsets',
+        ],
+      },
+      {
+        heading: 'The Singapore REC market: what is available and who issues it',
+        id: 'singapore-rec-market-structure',
+        body: [
+          'Singapore does not operate a government mandated renewable portfolio standard, so RECs here are voluntary instruments. They are issued and tracked by independent registries, most commonly the I-REC Standard for international certificates and the APX or TIGR registries for North American and Australian instruments. Some regional schemes also issue certificates tied to specific generation assets in Malaysia, Vietnam and Indonesia.',
+          'Because Singapore imports the large majority of its electricity implicitly through the grid and has limited domestic renewable generation, most certificates retired by Singapore companies originate from renewable assets elsewhere in Asia. The certificate\'s market of origin determines whether it can be applied to Singapore consumption under the GHG Protocol. Where the certificate is from a different grid, the company cannot use it in the market based Scope 2 calculation for Singapore electricity.',
+          'The practical consequence is that a Singapore company seeking a market based Scope 2 reduction has three routes: a supplier green tariff with documented attribute transfer from the Singapore grid, a REC scheme recognised as operating within the Singapore market, or a self generation arrangement with retained attributes. Each requires the same evidence: a registry retirement statement naming the reporting entity, the reporting period and the volume in megawatt hours.',
+        ],
+      },
+      {
+        heading: 'Where market based Scope 2 claims fail assurance in Singapore',
+        id: 'assurance-failures-market-based-scope-2',
+        body: [
+          'Assurance providers under ISAE 3410 and ISSA 5000 test the market based figure by tracing each certificate to a registry retirement record and reconciling the volume against metered consumption. The most frequent findings are retirement records that name a parent company rather than the reporting entity, volumes that exceed consumption in the period, and certificates that were purchased but never retired.',
+          'A second category of finding concerns the emission factor applied. Where a company uses a supplier specific factor, the provider will ask for the supplier\'s documented calculation methodology and the underlying generation mix. Where the company uses a residual mix, the provider will ask which published residual mix was used and whether it is the correct one for the market.',
+          'A third category is disclosure. The GHG Protocol requires companies to describe their market based method, the instruments used and any residual mix applied. A market based figure reported without that narrative, or with a narrative that does not match the retirement records, is a disclosure quality finding even where the number reconciles.',
+        ],
+      },
+      {
+        heading: 'Building a REC evidence file that survives verification',
+        id: 'rec-evidence-file-controls',
+        body: [
+          'A defensible market based Scope 2 claim rests on a small number of controls. The first is a certificate register that records, for each instrument, the registry, the serial number, the generation period, the volume, the market of origin, the retirement date and the entity on whose behalf it was retired. This register should reconcile to the electricity consumption data used in the inventory.',
+          'The second control is a retirement instruction that names the reporting entity precisely as it appears in the financial statements. Group structures in Singapore frequently involve a holding company purchasing certificates for subsidiaries. Unless the retirement record names the subsidiary, the subsidiary cannot claim the instrument.',
+          'The third control is timing. Certificates should be retired within the reporting period or within the short window the scheme permits after year end, and the retirement date should be captured in the register. A company that retires certificates in March for a December year end should document why the retirement falls within the permitted window and how the instrument relates to the consumption period.',
+          'The fourth control is disclosure. The inventory report should state the market based method used, the instruments applied, the volume in megawatt hours, the market of origin and any residual mix factor. This narrative is what an assurance provider reads first and what a reader of the sustainability report relies on to interpret the number.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'ghg-inventory',
+      'scope-1-2-3',
+      'carbon-accounting',
+      'assurance-readiness',
+    ],
+    relatedArticles: [
+      'singapore-emission-factors-registry-sefr-guide',
+      'what-is-a-ghg-inventory-singapore',
+      'scope-3-where-to-start',
+      'sgx-climate-reporting-assurance-readiness',
+      'what-assurance-providers-actually-test',
+    ],
+    tags: [
+      'Scope 2',
+      'Renewable Energy Certificates',
+      'GHG Protocol',
+      'Singapore',
+      'Carbon Accounting',
+    ],
+    faqs: [
+      {
+        question: 'Can a Singapore company use RECs to reduce its Scope 2 emissions?',
+        answer: 'Yes, but only under the market based method. The GHG Protocol requires dual reporting, so the location based figure using the Singapore grid emission factor is still reported. The REC must meet the Scope 2 Guidance quality criteria, including being sourced from the same market as the electricity consumed and retired on the reporting company\'s behalf.',
+      },
+      {
+        question: 'Can I buy a REC from Malaysia or Indonesia and apply it to my Singapore electricity?',
+        answer: 'No, not under the GHG Protocol market based method. The Scope 2 Guidance requires the instrument to be sourced from the same market in which the reporting company operates. A certificate from a different grid cannot be applied against Singapore consumption. Companies with regional operations should match certificates to the market where the electricity is consumed.',
+      },
+      {
+        question: 'What is the difference between a REC and a carbon credit?',
+        answer: 'A REC represents the environmental attributes of one megawatt hour of renewable electricity and is used in Scope 2 accounting. A carbon credit represents one tonne of carbon dioxide equivalent avoided or removed and is used to offset emissions outside the inventory boundary, typically reported separately. They are not interchangeable and a carbon credit cannot be used to lower a Scope 2 figure.',
+      },
+      {
+        question: 'How long after year end can I retire RECs for the reporting period?',
+        answer: 'The GHG Protocol does not set a fixed window. It requires the instrument to be as close as possible to the reporting period. In practice, assurance providers accept retirement within a short window after year end, commonly up to three months, provided the company documents the banking arrangement and the link to the consumption period. Scheme rules may impose their own limits.',
+      },
+      {
+        question: 'What evidence will an assurance provider ask for on market based Scope 2?',
+        answer: 'They will ask for registry retirement statements naming the reporting entity, the serial numbers, the generation period and the volume in megawatt hours. They will reconcile the volume against metered consumption and check the emission factor or residual mix applied. They will also read the disclosure narrative to confirm it matches the retirement records.',
+      },
+    ],
+    seo: {
+      title: 'Renewable Energy Certificates Singapore: Scope 2 Guide',
+      description: 'How Singapore companies use renewable energy certificates for market based Scope 2 reporting under the GHG Protocol, and where claims fail assurance.',
+      primaryKeyword: 'renewable energy certificates singapore',
+      secondaryKeywords: [
+        'market based scope 2',
+        'scope 2 emissions reporting',
+        'renewable energy certificate singapore price',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'singapore-emission-factors-registry-sefr-guide',
     title: 'Singapore Emission Factors Registry: What Companies Must Use',
     excerpt: 'The Singapore Emission Factors Registry (SEFR) provides the grid emission factor and fuel factors that SGX-listed companies need for Scope 1 and Scope 2 reporting. Here is what it contains and how to apply it.',
