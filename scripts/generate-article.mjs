@@ -307,6 +307,31 @@ function keywordCoverage(title, keyword) {
   return hit / wanted.size;
 }
 
+/**
+ * How often each term appears across everything already published.
+ *
+ * A term in many entries is this site's ambient vocabulary, not a subject.
+ * Singapore is in nearly half of them, and sustainability, reporting and
+ * companies in roughly a fifth each, so treating those as overlap lets one
+ * short generic keyword veto every later article in its area. That is what
+ * happened: an article targeting `sustainability reporting course singapore`
+ * blocked every proposal about sustainability reporting in Singapore, because
+ * three of its four words are vocabulary the whole site shares.
+ */
+const entryCount = existingTitles.length + existingKeywords.length;
+const termFrequency = new Map();
+for (const entry of [...existingTitles, ...existingKeywords]) {
+  for (const word of significantWords(entry)) {
+    termFrequency.set(word, (termFrequency.get(word) ?? 0) + 1);
+  }
+}
+
+/** True for a term common enough to carry no subject signal on its own. */
+function isAmbient(word) {
+  if (entryCount === 0) return false;
+  return (termFrequency.get(word) ?? 0) / entryCount >= 0.15;
+}
+
 /** Returns the clashing title when a proposal covers ground already taken. */
 function findOverlap(title, keyword) {
   const proposed = significantWords(`${title} ${keyword ?? ''}`);
@@ -317,16 +342,17 @@ function findOverlap(title, keyword) {
     if (taken.size === 0) continue;
 
     let shared = 0;
-    for (const word of proposed) if (taken.has(word)) shared += 1;
+    let subject = 0;
+    for (const word of proposed) {
+      if (!taken.has(word)) continue;
+      shared += 1;
+      if (!isAmbient(word)) subject += 1;
+    }
 
-    // Four shared terms is a duplicate however long the titles are.
-    if (shared >= 4) return existing;
-
-    // Otherwise the question is how much of the existing entry the proposal
-    // swallows. Measuring against the existing side keeps short target keywords
-    // enforceable without letting a two-word category name veto everything that
-    // happens to mention one of its words.
-    if (taken.size >= 3 && shared / taken.size >= 0.6) return existing;
+    // Two subject terms in common is the same article written twice. Sharing
+    // only ambient vocabulary is not, however much of it overlaps, unless
+    // nearly every term matches.
+    if (subject >= 2 || shared >= 5) return existing;
   }
   return null;
 }
