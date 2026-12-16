@@ -74,6 +74,31 @@ jobs:
         if: steps.target.outputs.custom_domain != ''
         run: echo "${{ steps.target.outputs.custom_domain }}" > out/CNAME
 
+      # GitHub Pages serves a directory at /path only by 301-redirecting /path
+      # to /path/. Legacy redirect pages (meta refresh) are served from
+      # directories, so each old URL gets an extra 301 hop added before the
+      # meta refresh, making /who-we-are -> /who-we-are/ -> /about/who-we-are/.
+      # Google reports both hops as separate "pages with redirect" entries, which
+      # doubles the count in Search Console.
+      #
+      # Copying each redirect page as page.html alongside its directory lets
+      # GitHub Pages serve it directly at /page, reducing the chain to one hop.
+      # Only pages with a meta refresh are copied; real content pages are left
+      # as directories with trailing-slash URLs, which is the intended behaviour.
+      - name: Flatten legacy redirect pages
+        run: |
+          find out -name "index.html" | while IFS= read -r f; do
+            dir="$(dirname "$f")"
+            rel="${dir#out/}"
+            if [ "$rel" = "." ] || [ -z "$rel" ]; then continue; fi
+            # Skip _next and real content directories
+            case "$rel" in _next*|_next) continue;; esac
+            # Only flatten if this page contains a meta refresh
+            if grep -q 'http-equiv="refresh"' "$f" 2>/dev/null; then
+              cp "$f" "${dir}.html"
+            fi
+          done
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out/
