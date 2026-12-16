@@ -58,6 +58,114 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'ifrs-s1-and-s2-what-they-require',
+    title: 'IFRS S1 and S2: what the two sustainability standards require',
+    excerpt: 'IFRS S1 sets the general requirements for sustainability disclosures and IFRS S2 sets the climate-specific requirements. This article explains what each standard covers, how they interact, and what Singapore companies must prepare before their first reporting year.',
+    type: 'Article',
+    categorySlug: 'standards',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-12-16',
+    intro: [
+      'IFRS S1 and IFRS S2 are the two sustainability disclosure standards issued by the International Sustainability Standards Board (ISSB) in June 2023. IFRS S1 sets the general requirements for disclosing sustainability-related financial information, and IFRS S2 sets the climate-specific disclosure requirements that sit on top of S1. A company reporting under ISSB applies both: S1 for the framework, S2 for the climate content.',
+      'The distinction matters because S1 is not a standalone reporting regime. It defines the objective, the materiality test, the connected-information principle, the core content areas, and the comparative and timing requirements. S2 then specifies what a company must disclose about climate: governance, strategy, risk management, and metrics and targets, including Scope 1, Scope 2, and Scope 3 greenhouse gas emissions and climate scenario analysis.',
+      'For Singapore companies, the practical question is timing and scope. SGX-listed issuers have been subject to climate reporting on a comply-or-explain basis since 2022, and the SGX Sustainability Reporting Advisory Committee recommended in 2024 that ISSB-aligned reporting be made mandatory for listed issuers from FY2025, with larger non-listed companies following from FY2027. This article sets out what each standard requires so that finance, sustainability, and risk teams can plan the work.',
+    ],
+    sections: [
+      {
+        heading: 'What IFRS S1 requires',
+        id: 'what-ifrs-s1-requires',
+        body: [
+          'IFRS S1 requires an entity to disclose sustainability-related risks and opportunities that could reasonably be expected to affect its prospects, meaning its cash flows, access to finance, or cost of capital over the short, medium, or long term. That is a financial materiality test, not an impact materiality test, and it is the single most important difference between ISSB and GRI.',
+          'The standard sets out four core content areas that apply to all sustainability topics: governance, strategy, risk management, and metrics and targets. It also requires that sustainability disclosures be connected to the financial statements, that assumptions and estimates be explained, and that comparative information be provided for the prior period.',
+          'S1 permits an entity to apply the TCFD recommendations, SASB Standards, and the CDSB Framework as source guidance where no IFRS Sustainability Disclosure Standard exists for a topic. It also provides transitional relief: in the first year, an entity may report only on climate-related risks and opportunities, and may delay disclosure of some Scope 3 emissions and comparative information.',
+        ],
+      },
+      {
+        heading: 'What IFRS S2 requires on climate',
+        id: 'what-ifrs-s2-requires',
+        body: [
+          'IFRS S2 requires disclosure of climate-related governance, strategy, risk management, and metrics and targets. On strategy, it requires disclosure of climate-related risks and opportunities, their effects on the entity\'s business model and financial position, and the entity\'s climate resilience, which must be assessed using scenario analysis.',
+          'On metrics, S2 requires disclosure of absolute gross Scope 1, Scope 2, and Scope 3 greenhouse gas emissions, measured in accordance with the GHG Protocol Corporate Standard. Scope 3 is required for the categories that are significant to the entity, and the entity must disclose which categories are included. S2 also requires disclosure of the entity\'s climate-related targets, if it has set them, and the use of carbon credits if applicable.',
+          'S2 is industry-aware: it requires disclosure of industry-based metrics, and the ISSB has published an industry-based guidance document that draws on the SASB Standards. An entity must disclose the industry-based metrics associated with the industries in which it operates, or explain why it has not.',
+        ],
+      },
+      {
+        heading: 'How S1 and S2 interact',
+        id: 'how-s1-and-s2-interact',
+        body: [
+          'S1 is the umbrella standard and S2 is the climate-specific standard. Where S2 specifies a requirement for climate, S2 prevails. Where S2 is silent, S1\'s general requirements apply: materiality, connected information, comparative information, timing, and the location of the disclosure.',
+          'In practice, a company reporting under ISSB produces one set of disclosures that covers both. The governance, strategy, and risk management disclosures are climate-specific under S2, but the principles for how they are presented, how they connect to the financial statements, and how they are assured come from S1.',
+          'This is why companies should not treat S1 and S2 as two separate projects. A single materiality assessment, a single data governance structure, and a single set of controls should serve both standards.',
+        ],
+      },
+      {
+        heading: 'What Singapore companies must do before their first reporting year',
+        id: 'what-singapore-companies-must-do',
+        body: [
+          'The first task is to confirm the reporting entity and the reporting boundary. ISSB reporting follows the financial reporting entity, which means subsidiaries, joint ventures, and associates need to be considered on the same basis as the financial statements.',
+          'The second task is to build the data foundation. Scope 1 and Scope 2 emissions must be measured in accordance with the GHG Protocol, and Scope 3 categories must be assessed for significance. Companies that have not yet completed a Scope 3 screening should do so before the first reporting year, because S2 requires disclosure of the categories included and the basis for their selection.',
+          'The third task is to run scenario analysis. S2 requires a climate resilience assessment, and the ISSB expects entities to use at least one scenario consistent with the latest international agreement on climate change, such as a 1.5 degree or well-below 2 degree pathway. This is a board-level exercise, not a technical modelling exercise, and it should be documented.',
+          'The fourth task is to prepare for assurance. SGX has signalled that assurance will be phased in, and the ISSB standards are designed to be assurable. Companies should build evidence trails, document assumptions, and test their controls before the first reporting year.',
+        ],
+      },
+      {
+        heading: 'Common mistakes to avoid',
+        id: 'common-mistakes',
+        body: [
+          'The most common mistake is to treat ISSB as a rebranding of GRI. ISSB uses financial materiality and GRI uses impact materiality; a company that applies GRI content to an ISSB report will not meet the S1 objective.',
+          'The second mistake is to leave Scope 3 to the last minute. Scope 3 is often the largest source of emissions and the hardest to measure, and S2 requires disclosure of the categories included. Companies should start with a screening assessment and then prioritise the categories that are significant.',
+          'The third mistake is to treat scenario analysis as a desk exercise. S2 requires disclosure of the entity\'s climate resilience, and the board must be able to explain the assumptions and the conclusions. Companies should document the scenarios used, the time horizons, and the key uncertainties.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'sustainability-reporting',
+      'assurance-readiness',
+      'carbon-accounting',
+    ],
+    relatedArticles: [
+      'gri-vs-ifrs-s1-s2-singapore',
+      'ifrs-s2-effective-date-asia-application',
+      'singapore-mandatory-climate-reporting-issb-ifrs-s1-s2-readiness',
+    ],
+    tags: [
+      'IFRS S1',
+      'IFRS S2',
+      'ISSB',
+      'Sustainability Reporting',
+      'Singapore',
+    ],
+    faqs: [
+      {
+        question: 'What is the difference between IFRS S1 and IFRS S2?',
+        answer: 'IFRS S1 sets the general requirements for sustainability-related financial disclosures, including materiality, governance, strategy, risk management, and metrics and targets. IFRS S2 sets the climate-specific requirements that sit on top of S1, including Scope 1, 2, and 3 emissions and climate scenario analysis. A company reporting under ISSB applies both standards together.',
+      },
+      {
+        question: 'Is IFRS S1 and S2 mandatory in Singapore?',
+        answer: 'SGX-listed issuers have been subject to climate reporting on a comply-or-explain basis since 2022. The SGX Sustainability Reporting Advisory Committee recommended in 2024 that ISSB-aligned reporting be made mandatory for listed issuers from FY2025, with larger non-listed companies following from FY2027. Companies should confirm their specific obligations with SGX and ACRA.',
+      },
+      {
+        question: 'Does IFRS S2 require Scope 3 emissions disclosure?',
+        answer: 'Yes. IFRS S2 requires disclosure of absolute gross Scope 3 emissions for the categories that are significant to the entity, and the entity must disclose which categories are included. Companies should complete a Scope 3 screening assessment to identify significant categories before their first reporting year.',
+      },
+      {
+        question: 'What is the effective date of IFRS S1 and S2?',
+        answer: 'The ISSB issued IFRS S1 and IFRS S2 in June 2023, and they are effective for annual reporting periods beginning on or after 1 January 2024. Jurisdictions adopt them on their own timelines, so companies should check the requirements in the jurisdiction where they report.',
+      },
+    ],
+    seo: {
+      title: 'IFRS S1 and S2: what the two sustainability standards require',
+      description: 'IFRS S1 sets general sustainability disclosure requirements and IFRS S2 sets climate requirements. What each standard covers and what Singapore companies must',
+      primaryKeyword: 'ifrs s1 and s2 standards',
+      secondaryKeywords: [
+        'ifrs s1 general requirements',
+        'ifrs s2 industry based guidance',
+        'ifrs s1 and s2 applicability',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'science-based-targets-sbti-validation-asia',
     title: 'Science Based Targets SBTi Validation: What Asian Companies Must Submit',
     excerpt: 'SBTi validation is a technical submission, not a pledge. This guide sets out the near term and net zero criteria, the Scope 3 threshold that decides whether a target can be validated, and the evidence Asian companies must assemble before they file.',
