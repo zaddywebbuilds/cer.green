@@ -58,6 +58,125 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'stakeholder-engagement-sustainability-reporting-singapore',
+    title: 'Stakeholder engagement for sustainability reporting: Singapore practice',
+    excerpt: 'Stakeholder engagement is the evidence base behind a materiality assessment. This article sets out who to involve, how to record it, and what SGX and IFRS S1 and S2 expect to see.',
+    type: 'Article',
+    categorySlug: 'esg',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-12-17',
+    intro: [
+      'Stakeholder engagement for sustainability reporting is the structured process by which a company identifies the parties affected by its activities, gathers their views on sustainability matters, and documents how those views shaped the topics it reports on. In Singapore, it is not a communications exercise: it is the evidence base that supports the materiality assessment disclosed under SGX Listing Rule 711A and Practice Note 7.6, and it is the first thing an assurance provider asks to see when testing whether a sustainability report is complete.',
+      'The requirement is deliberately outcome-focused. SGX does not prescribe a stakeholder list or a meeting format. It requires the board to describe how the company has determined its material ESG factors, and stakeholder engagement is the mechanism by which that determination is made defensible. Under IFRS S1, an entity must disclose how it identified and prioritised the sustainability-related risks and opportunities it could reasonably be expected to affect its prospects, and Paragraph 53 of IFRS S1 requires the reporting entity to describe how it engaged with stakeholders, including whether and how that engagement influenced its disclosures.',
+      'The practical failure mode is common: a list of six stakeholder groups, a sentence saying views were sought, and no record of who was asked, what they said, or what changed as a result. That is not engagement, and it will not survive assurance. This article sets out the design, the record, and the documentation that make engagement defensible for an SGX-listed issuer or a Singapore group reporting under IFRS S1 and S2.',
+    ],
+    sections: [
+      {
+        heading: 'Who to engage, and why the list must be justified',
+        id: 'who-to-engage',
+        body: [
+          'Start from the business model, not from a template. The stakeholder groups that matter are the ones whose interests are affected by the company\'s material ESG factors, or whose decisions affect the company\'s ability to create value. For an SGX-listed issuer, that typically means investors and lenders, customers, employees, suppliers, regulators, and the communities in which the company operates. For a manufacturer with EU customers, add the customer\'s own supply chain due diligence function, because their data requests are now a live reporting obligation for you.',
+          'Each group on the list should carry a one-line justification tied to a specific ESG factor. If the justification is generic, the group is probably not a priority stakeholder for the current reporting cycle. A short list that is well evidenced is stronger than a long list that is not: assurance providers test depth, not breadth.',
+          'SGX Practice Note 7.6 sets out that the board is responsible for the strategic direction of sustainability and for determining material ESG factors. That means the engagement design should be approved at board or board committee level, and the minutes should show it. This is the same governance chain tested under IFRS S1, where the governance disclosure requires the entity to describe the board\'s oversight of sustainability-related risks and opportunities.',
+        ],
+      },
+      {
+        heading: 'The engagement methods that produce usable evidence',
+        id: 'engagement-methods',
+        body: [
+          'Different groups require different methods, and the method determines the quality of the evidence. Investors and lenders are best engaged through targeted interviews or a written survey referenced to the company\'s existing disclosures. Employees are best engaged through a structured survey with a documented response rate, plus focus groups for the topics the survey flags. Suppliers are best engaged through a questionnaire that mirrors the data the company will need for Scope 3 and for any customer-driven human rights or due diligence request.',
+          'Customers warrant a distinct approach. For Singapore companies selling into the EU, customer engagement now doubles as a data collection exercise under the Corporate Sustainability Due Diligence Directive and the customer\'s own CSRD obligations. Recording the questions customers ask, and the year they first asked them, is useful evidence of stakeholder influence on the company\'s disclosure agenda.',
+          'Avoid treating a public feedback inbox or a general email address as engagement. It is a channel, not a process, and it produces no response rate, no sample, and no traceable link to the materiality outcome. Where a company does use a public channel, document the volume and nature of responses received and how they were reviewed.',
+        ],
+      },
+      {
+        heading: 'Recording engagement: what the working paper must contain',
+        id: 'recording-engagement',
+        body: [
+          'The evidence pack for each stakeholder group should be capable of standing alone if a single analyst pulled it from the file. At minimum, it should record the group, the individuals or functions engaged, the method, the date, the questions asked, the number invited and the number responding, the themes raised, and the company\'s response to each theme.',
+          'The most important column is the last one. Engagement is only meaningful if it is traceable to an outcome: a factor added to the materiality matrix, a target revised, a disclosure expanded, or a decision taken not to act with a reason recorded. This traceability is what IFRS S1 Paragraph 53 is asking for when it requires disclosure of whether and how stakeholder engagement influenced the entity\'s disclosures.',
+          'Keep the raw record, not just the summary. Survey exports, interview notes, questionnaire responses, and the scoring sheet used to prioritise topics should all be retained for the same period as the underlying sustainability report. If the report is later subject to limited or reasonable assurance, the assurance provider will sample from this file.',
+        ],
+      },
+      {
+        heading: 'From engagement to materiality: the link that must be visible',
+        id: 'engagement-to-materiality',
+        body: [
+          'Engagement inputs should feed a documented prioritisation method. Most Singapore issuers use a scoring approach that rates each topic on significance to stakeholders and significance to the business, with a defined threshold for what enters the report. The threshold and the scoring rules should be written down before the scoring begins, not reconstructed afterwards.',
+          'Where the company is also preparing for double materiality, the engagement record needs to distinguish impact evidence from financial evidence. A community grievance about water discharge is impact evidence. A customer\'s refusal to renew a contract over the same issue is financial evidence. Both belong in the file, and they should be labelled.',
+          'The output of this stage is a materiality matrix or topic list, a short narrative on the process, and a mapping from each stakeholder theme to the disclosure that responds to it. That mapping is the single most useful document in the whole exercise, because it is what allows a reviewer to test completeness in one pass.',
+        ],
+      },
+      {
+        heading: 'Common weaknesses that assurance providers test first',
+        id: 'common-weaknesses',
+        body: [
+          'The first test is whether the stakeholder list changed between reporting cycles. A list that is identical for three years, with no explanation, suggests the process is static. Where the list is unchanged, the report should say so and explain why.',
+          'The second test is whether the report describes the process or only the outcome. A statement that material topics were determined through stakeholder engagement, with no description of who was engaged and how, is a description of an outcome. IFRS S1 and SGX both expect the process to be described.',
+          'The third test is whether the board can evidence its involvement. Board minutes that record the approval of the materiality assessment, and the discussion of which topics were elevated or dropped, are the strongest single piece of evidence available. Where those minutes do not exist, the governance disclosure is exposed.',
+        ],
+        list: [
+          'Stakeholder list unchanged across cycles with no explanation',
+          'Engagement described as an outcome rather than a process',
+          'No recorded link between a stakeholder theme and a disclosure change',
+          'No response rate or sample size for surveys',
+          'Board approval of the materiality assessment not minuted',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'materiality-assessment',
+      'sustainability-reporting',
+      'esg-strategy',
+      'assurance-readiness',
+    ],
+    relatedArticles: [
+      'double-materiality-assessment-singapore-practice',
+      'ifrs-s1-and-s2-what-they-require',
+      'board-esg-oversight-singapore',
+      'what-assurance-providers-actually-test',
+    ],
+    tags: [
+      'Stakeholder engagement',
+      'Materiality assessment',
+      'SGX sustainability reporting',
+      'IFRS S1',
+    ],
+    faqs: [
+      {
+        question: 'Is stakeholder engagement mandatory for SGX-listed companies?',
+        answer: 'SGX Listing Rule 711A requires an issuer to prepare a sustainability report, and Practice Note 7.6 requires disclosure of how the board determines material ESG factors. Stakeholder engagement is the mechanism most issuers use to make that determination, and IFRS S1 Paragraph 53 requires disclosure of how stakeholders were engaged and whether that influenced disclosures. In practice it is treated as mandatory for any issuer claiming a defensible materiality process.',
+      },
+      {
+        question: 'Which stakeholder groups should a Singapore company engage for materiality?',
+        answer: 'There is no prescribed list. Start from the business model and include the groups whose interests are affected by your material ESG factors or whose decisions affect your ability to create value. For most SGX-listed issuers this means investors and lenders, customers, employees, suppliers, regulators and affected communities, with each group justified in one line against a specific ESG factor.',
+      },
+      {
+        question: 'How many stakeholders do you need to engage for a materiality assessment?',
+        answer: 'There is no minimum number, and a large sample is not the point. What matters is that each priority group is engaged through a method with a documented response rate, and that the themes raised are traceable to a disclosure decision. A well evidenced engagement with six groups is stronger than an unevidenced survey sent to hundreds.',
+      },
+      {
+        question: 'What records should we keep as evidence of stakeholder engagement?',
+        answer: 'Keep the group list with its justification, the method and date, the questions asked, the number invited and the number responding, the themes raised, and the company\'s response to each theme. Retain the raw survey exports and interview notes for the same period as the sustainability report, because assurance providers sample from this file.',
+      },
+      {
+        question: 'Does stakeholder engagement count towards double materiality?',
+        answer: 'Yes, but the evidence needs to be labelled. Impact evidence, such as a community grievance about water discharge, supports the impact side of the assessment. Financial evidence, such as a customer refusing to renew a contract over the same issue, supports the financial side. Both belong in the record and should be distinguished.',
+      },
+    ],
+    seo: {
+      title: 'Stakeholder engagement for sustainability reporting in Singapore',
+      description: 'Stakeholder engagement for sustainability reporting in Singapore: who to engage, how to record it, and what SGX and IFRS S1 expect to see.',
+      primaryKeyword: 'stakeholder engagement sustainability report',
+      secondaryKeywords: [
+        'stakeholder engagement in sustainability reporting',
+        'materiality assessment Singapore',
+        'SGX sustainability reporting requirements',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'ifrs-s1-and-s2-what-they-require',
     title: 'IFRS S1 and S2: what the two sustainability standards require',
     excerpt: 'IFRS S1 sets the general requirements for sustainability disclosures and IFRS S2 sets the climate-specific requirements. This article explains what each standard covers, how they interact, and what Singapore companies must prepare before their first reporting year.',
