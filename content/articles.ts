@@ -58,6 +58,119 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'indonesia-esg-regulation-ojk-sustainability-reporting',
+    title: 'Indonesia ESG Regulation: OJK Sustainability Reporting for Listed Issuers',
+    excerpt: 'OJK Regulation 51/2017 requires Indonesian listed issuers and financial institutions to publish a sustainability report. This guide sets out who must file, what the report must contain, and where POJK 18/2023 now sits alongside it.',
+    type: 'Regulatory Update',
+    categorySlug: 'asean',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-12-18',
+    intro: [
+      'Indonesia\'s core ESG disclosure rule is OJK Regulation No. 51/POJK.03/2017. It requires banks, insurance companies, finance companies, pension funds and listed issuers to publish a sustainability report, either as a standalone document or as a section inside the annual report, and to submit it to OJK alongside the annual report.',
+      'The first phase applied from financial year 2019 for banks and listed issuers with total assets above IDR 50 trillion. Financial year 2021 extended the obligation to banks and listed issuers with assets of at least IDR 25 trillion, and to non bank financial institutions with assets of at least IDR 10 trillion. Smaller institutions and full phase in followed from financial year 2022.',
+      'Since 2023, POJK 18/2023 has added a second track for listed issuers and financial institutions: a sustainability report aligned with international standards, filed with the annual report or separately. The two obligations run in parallel, and a Singapore group with Indonesian subsidiaries or a Jakarta listing needs to plan for both.',
+      'This article sets out who files what, the four content areas POJK 51 requires, the reporting calendar, and the practical gaps that OJK reviewers and external assurance providers find most often.',
+    ],
+    sections: [
+      {
+        heading: 'Who must publish an OJK sustainability report',
+        id: 'who-must-file',
+        body: [
+          'POJK 51/2017 applies to commercial banks, sharia banks, insurance and reinsurance companies, finance companies, sharia financing companies, pension funds, securities companies, and listed issuers. The obligation attaches to the Indonesian entity, so a Singapore listed parent with an Indonesian subsidiary that is itself a listed issuer or a regulated financial institution will have two reporting populations to manage.',
+          'Phase in is by total assets. Banks and listed issuers with assets above IDR 50 trillion reported from financial year 2019. Banks and listed issuers with assets of at least IDR 25 trillion, and non bank financial institutions with assets of at least IDR 10 trillion, reported from financial year 2021. All remaining banks, non bank financial institutions and listed issuers reported from financial year 2022.',
+        ],
+      },
+      {
+        heading: 'What POJK 51 requires the sustainability report to contain',
+        id: 'pojk-51-content-requirements',
+        body: [
+          'Article 4 of the regulation sets four mandatory content areas, and OJK Financial Services Authority Circular Letter No. 16/SEOJK.04/2021 provides the detailed format. A report that covers only the first area is the most common deficiency found on review.',
+          'The four areas are: a general description of the sustainability strategy, including the institution\'s approach to economic, social and environmental performance; a description of the governance framework and the board\'s role in sustainability; a description of the material risks and opportunities, including climate related risk; and a description of the material targets and performance in each of the economic, social and environmental pillars.',
+        ],
+        list: [
+          'Sustainability strategy and the institution\'s stated commitments',
+          'Governance: board and management responsibility, and any dedicated sustainability function',
+          'Material risks and opportunities, including physical and transition climate risk where material',
+          'Performance and targets on economic, social and environmental matters, with indicators and data',
+        ],
+      },
+      {
+        heading: 'The reporting calendar and filing mechanics',
+        id: 'filing-calendar',
+        body: [
+          'The sustainability report is filed with the annual report. For a listed issuer, that means the annual report submitted to the Indonesia Stock Exchange and to OJK within four months of the financial year end, so a 31 December year end produces a filing deadline of 30 April.',
+          'Banks and financial institutions file with OJK under the same annual report cycle. Where the sustainability report is published as a standalone document, it must still be submitted together with the annual report, not at a later date.',
+          'OJK does not currently require external assurance of the POJK 51 sustainability report. Many issuers obtain limited assurance voluntarily, and that is now the norm for the largest banks and for issuers whose parent reports under IFRS S1 and S2 or CSRD. Assurance readiness should be treated as a preparation step, not a compliance requirement.',
+        ],
+      },
+      {
+        heading: 'Where POJK 18/2023 sits alongside POJK 51',
+        id: 'pojk-18-2023-parallel-track',
+        body: [
+          'POJK 18/2023 on the implementation of sustainable finance adds a sustainability report requirement for listed issuers and financial institutions, with content aligned to international standards rather than the four area format of POJK 51. It also sets expectations on sustainable finance action plans and governance.',
+          'In practice, most Indonesian listed issuers now produce a single document that satisfies both regulations: a sustainability report structured to the POJK 51 four areas, with an appendix or cross reference table mapping to the POJK 18/2023 content and to the IFRS S1 and S2 disclosure topics where the issuer or its parent reports under those standards.',
+          'For Singapore groups, the practical question is consolidation. If the Indonesian subsidiary\'s report is the source of Scope 1 and Scope 2 data for the group\'s Scope 3 Category 1 or financed emissions calculation, the underlying data needs to be collected to the same standard and at the same boundary as the group\'s GHG inventory.',
+        ],
+      },
+      {
+        heading: 'Common gaps reviewers and assurance providers find',
+        id: 'common-gaps',
+        body: [
+          'The most frequent weakness is a report that describes commitments but does not present a baseline and a target with a date. OJK\'s format expects targets and performance data, and a narrative without numbers does not satisfy that expectation.',
+          'The second is a materiality process that is asserted rather than evidenced. Reviewers look for the stakeholder groups consulted, the topics assessed, and the criteria used to rank them. A one page description with no method behind it is a finding.',
+          'The third is boundary and data quality. Where a subsidiary reports under POJK 51 and its parent reports under IFRS S1 and S2 or the SGX climate reporting rules, the emission figures must reconcile. Differences in consolidation approach, emission factors, or reporting period are the usual cause of a mismatch.',
+          'The fourth is governance. A report that names a sustainability team but does not state what the board reviews, how often, and what it approved is weak on the governance content area.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'sustainability-reporting',
+      'esg-strategy',
+      'assurance-readiness',
+    ],
+    relatedArticles: [
+      'asean',
+      'malaysia-sustainability-reporting-requirements-bursa-malaysia',
+      'ifrs-s1-s2-adoption-asia-jurisdictions',
+    ],
+    tags: [
+      'Indonesia',
+      'OJK',
+      'Sustainability Reporting',
+      'ASEAN',
+      'ESG Regulation',
+    ],
+    faqs: [
+      {
+        question: 'is esg reporting mandatory in indonesia',
+        answer: 'Yes, for a defined population. OJK Regulation 51/2017 requires banks, insurance and finance companies, pension funds and listed issuers to publish a sustainability report with their annual report. Since 2023, POJK 18/2023 adds a sustainability report obligation for listed issuers and financial institutions aligned with international standards.',
+      },
+      {
+        question: 'what is the deadline for the OJK sustainability report',
+        answer: 'The sustainability report is filed with the annual report. For a listed issuer with a 31 December year end, that means submission to the Indonesia Stock Exchange and to OJK by 30 April of the following year, within the four month annual report window.',
+      },
+      {
+        question: 'does the OJK sustainability report need to be assured',
+        answer: 'No. OJK does not currently require external assurance of the POJK 51 sustainability report. Many large Indonesian banks and issuers obtain limited assurance voluntarily, particularly where a Singapore or European parent reports under IFRS S1 and S2 or CSRD.',
+      },
+      {
+        question: 'what is the difference between POJK 51 and POJK 18',
+        answer: 'POJK 51/2017 sets the sustainability report requirement and a four area content format for banks, financial institutions and listed issuers. POJK 18/2023 covers sustainable finance implementation more broadly and adds a sustainability report aligned to international standards. Most issuers now produce one document that satisfies both.',
+      },
+    ],
+    seo: {
+      title: 'Indonesia ESG Regulation: OJK Sustainability Reporting',
+      description: 'Indonesia ESG regulation: OJK POJK 51/2017 requires listed issuers and financial institutions to file a sustainability report. Who files, what it covers, and',
+      primaryKeyword: 'indonesia esg regulation',
+      secondaryKeywords: [
+        'ojk sustainability reporting',
+        'pojk 51 2017',
+        'indonesia sustainability report',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'stakeholder-engagement-sustainability-reporting-singapore',
     title: 'Stakeholder engagement for sustainability reporting: Singapore practice',
     excerpt: 'Stakeholder engagement is the evidence base behind a materiality assessment. This article sets out who to involve, how to record it, and what SGX and IFRS S1 and S2 expect to see.',
