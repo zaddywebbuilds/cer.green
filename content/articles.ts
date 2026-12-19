@@ -58,6 +58,122 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'singapore-mandatory-climate-reporting-thresholds',
+    title: 'Singapore Mandatory Climate Reporting Thresholds: Who Must Report',
+    excerpt: 'Mandatory climate reporting in Singapore is tied to listing status and market capitalisation, not to whether a company calls itself large. This article sets out the thresholds, the phased timeline and what each group must disclose under IFRS S1 and S2.',
+    type: 'Regulatory Update',
+    categorySlug: 'regulation',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-12-19',
+    intro: [
+      'Mandatory climate reporting in Singapore applies to SGX-listed issuers, and the threshold that matters is market capitalisation of S$1 billion or more. If your company is listed on SGX and sits at or above that line, climate disclosures aligned with IFRS S1 and IFRS S2 are required in your annual report from financial year 2025. If you are listed but below S$1 billion, the requirement starts from financial year 2027.',
+      'The thresholds are set by the Accounting and Corporate Regulatory Authority (ACRA) and Singapore Exchange Regulation (SGX RegCo), following the Sustainability Reporting Advisory Committee recommendations published in 2023. They are not voluntary guidance and they are not triggered by revenue, headcount or sector. A company with S$400 million of revenue but a S$700 million market capitalisation is not in the first tranche.',
+      'This article sets out the exact thresholds, the phased dates, what each tranche must disclose, and where the boundary sits for private companies and non-listed entities that supply or lend to listed groups.',
+      'Non-listed companies are not yet caught by the climate reporting requirement itself, but they are increasingly caught by the data requests that flow down from listed customers and lenders. That distinction matters when you are planning resources.',
+    ],
+    sections: [
+      {
+        heading: 'What are the mandatory climate reporting thresholds in Singapore?',
+        id: 'mandatory-climate-reporting-thresholds',
+        body: [
+          'The threshold is market capitalisation, measured at the end of the financial year, of S$1 billion or more, applied to issuers listed on SGX. This is the line that determines whether IFRS S1 and IFRS S2 climate disclosures are mandatory in your annual report from FY2025.',
+          'For issuers below S$1 billion market capitalisation, the same requirements apply from FY2027. There is no separate threshold based on revenue, total assets, employee numbers or industry sector. A shipping company and a software company of the same market capitalisation are treated identically.',
+          'The requirements are issued through the SGX-ST Listing Rules, with ACRA and SGX RegCo publishing the detailed scope and implementation guidance. Because the threshold is a listing rule obligation, it applies to the issuer\'s annual report, not to a standalone sustainability report published separately.',
+        ],
+      },
+      {
+        heading: 'What must companies in the first tranche disclose?',
+        id: 'first-tranche-disclosure-requirements',
+        body: [
+          'Issuers at or above S$1 billion market capitalisation must report climate-related disclosures aligned with IFRS S2, covering governance, strategy, risk management and metrics and targets. The core metrics are Scope 1, Scope 2 and Scope 3 greenhouse gas emissions, expressed in tonnes of carbon dioxide equivalent, with the measurement approach disclosed.',
+          'IFRS S2 requires disclosure of climate-related risks and opportunities, their effect on the entity\'s financial position and performance, and the entity\'s climate resilience assessment. Transition plans must be described where they exist, including targets and the assumptions behind them.',
+          'The first year of reporting is not a soft launch. SGX RegCo has signalled that it will review disclosures and engage with issuers whose reporting is materially incomplete, so the practical test is whether the disclosures would survive scrutiny by an assurance provider.',
+        ],
+      },
+      {
+        heading: 'When do the requirements take effect?',
+        id: 'effective-dates-by-tranche',
+        body: [
+          'The phased timeline is set out below.',
+          'These dates are the start of the reporting obligation, not the deadline for readiness. A company reporting for FY2025 needs its Scope 1 and Scope 2 data, its Scope 3 screening and its governance disclosures in place before the financial year closes, because the annual report is filed within months of year end.',
+          'For companies in the FY2027 tranche, the practical preparation window is shorter than it looks. Two full reporting cycles of data collection are usually needed before a first IFRS S2 report is defensible.',
+        ],
+        list: [
+          'FY2025: SGX-listed issuers with market capitalisation of S$1 billion or more, IFRS S1 and IFRS S2 aligned climate disclosures in the annual report',
+          'FY2027: SGX-listed issuers below S$1 billion market capitalisation, the same IFRS S1 and IFRS S2 aligned requirements',
+        ],
+      },
+      {
+        heading: 'Does this apply to private companies and non-listed entities?',
+        id: 'private-companies-and-non-listed-entities',
+        body: [
+          'No. The mandatory climate reporting requirement is a listing rule obligation and applies to SGX-listed issuers. A private company, a subsidiary of a listed group, or a non-listed entity is not directly required to publish IFRS S2 disclosures.',
+          'In practice, non-listed companies are pulled in through their commercial relationships. Listed customers subject to IFRS S2 need Scope 3 emissions data from their supply chain, and banks subject to their own disclosure obligations need financed emissions data from borrowers. The request arrives as a supplier questionnaire or a loan covenant, not as a regulation, but the commercial consequence is similar.',
+          'For subsidiaries of foreign groups, the parent\'s home jurisdiction may impose its own reporting requirement, such as the EU Corporate Sustainability Reporting Directive. In that case the Singapore entity may be asked to supply data even though Singapore law does not require it to report.',
+        ],
+      },
+      {
+        heading: 'What should companies below the threshold do now?',
+        id: 'preparing-below-the-threshold',
+        body: [
+          'Companies in the FY2027 tranche should use the intervening period to build the data infrastructure, not to draft a report. The binding constraint on IFRS S2 reporting is almost always Scope 3 data and the audit trail behind Scope 1 and Scope 2 figures.',
+          'A practical sequence is to establish a GHG inventory consistent with ISO 14064-1 or the GHG Protocol, define the organisational boundary, and run a Scope 3 screening across the fifteen categories to identify which are material. Governance should be settled early: board oversight, management responsibility and the reporting calendar.',
+          'Companies that wait until FY2026 to start will be collecting FY2027 data retrospectively, which is the single most common cause of restatement and assurance qualification.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'sustainability-reporting',
+      'carbon-accounting',
+      'assurance-readiness',
+    ],
+    relatedArticles: [
+      'singapore-mandatory-climate-reporting-issb-ifrs-s1-s2-readiness',
+      'ifrs-s2-effective-date-asia-application',
+      'sgx-climate-reporting-assurance-readiness',
+    ],
+    tags: [
+      'Singapore climate reporting',
+      'IFRS S2',
+      'SGX listing rules',
+      'Mandatory climate reporting',
+      'ACRA',
+    ],
+    faqs: [
+      {
+        question: 'Is climate reporting mandatory in Singapore?',
+        answer: 'Yes, for SGX-listed issuers. Companies with market capitalisation of S$1 billion or more must include IFRS S1 and IFRS S2 aligned climate disclosures in their annual report from financial year 2025, and listed issuers below that threshold from financial year 2027.',
+      },
+      {
+        question: 'What is the market capitalisation threshold for mandatory climate reporting in Singapore?',
+        answer: 'The threshold is S$1 billion market capitalisation, measured at the end of the financial year. Issuers at or above that level report from FY2025. Issuers below it report from FY2027.',
+      },
+      {
+        question: 'Do private companies in Singapore have to report climate disclosures?',
+        answer: 'No. The mandatory requirement is a listing rule obligation on SGX-listed issuers. Private companies are not directly caught, but they are frequently asked for emissions data by listed customers and by lenders who need financed emissions data.',
+      },
+      {
+        question: 'Does mandatory climate reporting apply to companies listed on SGX Catalist?',
+        answer: 'Yes. The requirement applies to SGX-listed issuers, which includes Catalist-listed companies. The threshold is market capitalisation, not the board on which the company is listed.',
+      },
+      {
+        question: 'What standards do Singapore climate disclosures have to follow?',
+        answer: 'The disclosures must be aligned with IFRS S1 and IFRS S2, issued by the International Sustainability Standards Board. IFRS S2 sets out the climate-specific requirements, including Scope 1, Scope 2 and Scope 3 emissions, climate risks and opportunities, and transition plans.',
+      },
+    ],
+    seo: {
+      title: 'Mandatory climate reporting Singapore: thresholds explained',
+      description: 'Mandatory climate reporting in Singapore applies to SGX-listed issuers at S$1 billion market cap from FY2025 and below that from FY2027. Thresholds and',
+      primaryKeyword: 'mandatory climate reporting singapore',
+      secondaryKeywords: [
+        'singapore sustainability reporting requirements',
+        'singapore mandatory climate reporting',
+        'mandatory climate reporting thresholds',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'indonesia-esg-regulation-ojk-sustainability-reporting',
     title: 'Indonesia ESG Regulation: OJK Sustainability Reporting for Listed Issuers',
     excerpt: 'OJK Regulation 51/2017 requires Indonesian listed issuers and financial institutions to publish a sustainability report. This guide sets out who must file, what the report must contain, and where POJK 18/2023 now sits alongside it.',
