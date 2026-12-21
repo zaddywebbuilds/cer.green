@@ -58,6 +58,104 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'energy-conservation-act-singapore-energy-data',
+    title: 'Energy Conservation Act Singapore: Who Must Register and Submit Energy Data',
+    excerpt: 'Registration under the Energy Conservation Act applies to large energy users above 54 terajoules per year. Here is who must register, what energy data to submit, and the deadlines.',
+    type: 'Guide',
+    categorySlug: 'singapore',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-12-21',
+    intro: [
+      'Under Singapore\'s Energy Conservation Act (ECA), a company must register with the National Environment Agency (NEA) as a registrable corporation if it is a large energy user: its business activity falls within a prescribed class and it consumed 54 terajoules or more of energy in the preceding calendar year, equivalent to about 15 gigawatt hours. Registered corporations must submit energy data to NEA annually and appoint an energy manager.',
+      'The ECA is administered by NEA and sits alongside the Carbon Pricing Act, which imposes a carbon tax on large emitters above 25,000 tonnes of CO2e per year. The two regimes are separate: a company can be a registrable corporation under the ECA without being a taxable facility under the Carbon Pricing Act, and vice versa. Both require measured, auditable energy and emissions data.',
+      'This guide sets out who must register, what the annual energy data submission covers, the energy manager requirement, and how the ECA data feeds into SGX climate reporting and ISO 50001 energy management.',
+    ],
+    sections: [
+      {
+        heading: 'Who must register under the Energy Conservation Act',
+        id: 'who-must-register',
+        body: [
+          'Registration is triggered by two conditions that must both be met. First, the company\'s business activity must fall within one of the prescribed classes in the Energy Conservation (Registrable Corporations) Order, which covers energy intensive sectors such as manufacturing, data centres, and certain commercial and transport activities. Second, the company must have consumed 54 terajoules or more of energy in the preceding calendar year.',
+          'The 54 terajoule threshold is measured across the whole corporation, including all subsidiaries and all energy sources: electricity, natural gas, diesel, fuel oil, and any other fuel consumed. A company that crosses the threshold must register with NEA by 31 March of the following year.',
+          'Companies that are unsure whether they meet the threshold should total their metered consumption across all sites and fuel types for the calendar year. If the total is close to 54 terajoules, registration is likely to be required in the next cycle even if the current year falls just below.',
+        ],
+      },
+      {
+        heading: 'What energy data must be submitted each year',
+        id: 'annual-energy-data',
+        body: [
+          'Registered corporations must submit an annual energy data report to NEA by 31 March, covering the preceding calendar year. The report must state energy consumption by fuel type and by business activity, and must include the energy consumption of all subsidiaries and associated companies within the corporation\'s boundary.',
+          'The data must be derived from measured sources: utility bills, fuel invoices, or calibrated meters. NEA expects the figures to be reconcilable to financial records, and companies should retain supporting documentation for audit. The report also requires the company to state its energy efficiency improvement plans and targets.',
+          'The energy data submitted under the ECA is the same data that feeds Scope 1 and Scope 2 emissions under the GHG Protocol and ISO 14064-1. Companies that maintain a single energy and emissions data set across ECA, carbon tax, and SGX reporting avoid the cost and inconsistency of reconciling separate submissions.',
+        ],
+      },
+      {
+        heading: 'The energy manager requirement',
+        id: 'energy-manager',
+        body: [
+          'Every registered corporation must appoint at least one energy manager. The energy manager is responsible for monitoring energy use, identifying efficiency opportunities, and preparing the annual energy data submission. The appointment must be notified to NEA.',
+          'NEA requires the energy manager to complete an approved training course, such as the Singapore Certified Energy Manager programme, or hold an equivalent qualification. The energy manager\'s role is not a nominal title: NEA can request the energy manager\'s records and improvement plans during an audit.',
+          'For companies with multiple sites, one energy manager can cover the whole corporation, but the manager must have access to energy data across all sites. In practice, most registrable corporations appoint a dedicated energy manager supported by site-level data owners.',
+        ],
+      },
+      {
+        heading: 'How the ECA connects to SGX climate reporting and ISO 50001',
+        id: 'eca-sgx-iso50001',
+        body: [
+          'SGX Listing Rule 711B requires issuers to report Scope 1 and Scope 2 emissions, and from FY2025 climate reporting aligned with IFRS S2 for the largest issuers. The ECA energy data is the primary source for Scope 1 and Scope 2 emissions, so a company that submits accurate ECA data is already most of the way to its SGX emissions disclosure.',
+          'ISO 50001 provides a management system framework for the energy data that the ECA requires. A company certified to ISO 50001 has the metering, baseline, and improvement plan documentation that NEA expects, and can use the same data for ECA submission, carbon tax, and SGX reporting.',
+          'CER advises registrable corporations on ECA registration, energy data systems, and ISO 50001 implementation, and on aligning ECA data with SGX climate reporting and carbon tax obligations.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'iso-advisory',
+      'carbon-accounting',
+      'ghg-inventory',
+    ],
+    relatedArticles: [
+      'singapore-carbon-tax-rate-2026',
+      'singapore-climate-reporting-what-applies-and-when',
+      'what-is-a-ghg-inventory-singapore',
+    ],
+    tags: [
+      'Energy Conservation Act',
+      'Singapore',
+      'Energy Data',
+      'ISO 50001',
+      'NEA',
+    ],
+    faqs: [
+      {
+        question: 'What is the energy threshold for registration under the Energy Conservation Act?',
+        answer: 'A company must register if it is in a prescribed business activity and consumed 54 terajoules or more of energy in the preceding calendar year. That is equivalent to about 15 gigawatt hours. Registration is with NEA by 31 March of the following year.',
+      },
+      {
+        question: 'What is the deadline for submitting energy data under the ECA?',
+        answer: 'Registered corporations must submit annual energy data to NEA by 31 March, covering the preceding calendar year. The submission must cover all subsidiaries and all fuel types. Companies should retain supporting utility bills and fuel invoices for audit.',
+      },
+      {
+        question: 'Does the Energy Conservation Act apply to data centres in Singapore?',
+        answer: 'Yes, data centres are among the prescribed classes of business activity under the ECA. A data centre operator that consumes 54 terajoules or more of energy per year must register with NEA and submit annual energy data. Many data centres also fall under the Carbon Pricing Act if emissions exceed 25,000 tonnes CO2e.',
+      },
+      {
+        question: 'Is the ECA the same as the carbon tax under the Carbon Pricing Act?',
+        answer: 'No. The ECA is an energy data and energy management regime administered by NEA, with a 54 terajoule threshold. The Carbon Pricing Act imposes a carbon tax on facilities emitting 25,000 tonnes CO2e or more per year. A company can be subject to one, both, or neither.',
+      },
+    ],
+    seo: {
+      title: 'Energy Conservation Act Singapore: Registration and Energy Data',
+      description: 'Who must register under Singapore\'s Energy Conservation Act, the 54 terajoule threshold, annual energy data deadlines, and the energy manager requirement.',
+      primaryKeyword: 'energy conservation act singapore',
+      secondaryKeywords: [
+        'NEA energy data submission',
+        'registrable corporation Singapore',
+        'energy manager Singapore',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'singapore-mandatory-climate-reporting-thresholds',
     title: 'Singapore Mandatory Climate Reporting Thresholds: Who Must Report',
     excerpt: 'Mandatory climate reporting in Singapore is tied to listing status and market capitalisation, not to whether a company calls itself large. This article sets out the thresholds, the phased timeline and what each group must disclose under IFRS S1 and S2.',
