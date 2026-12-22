@@ -58,6 +58,126 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'carbon-credits-quality-singapore-buyers-guide',
+    title: 'Carbon Credits Singapore: How to Judge Quality Before You Buy',
+    excerpt: 'Singapore\'s carbon tax allows companies to offset up to 5% of taxable emissions with eligible international carbon credits. Here is how to assess quality, eligibility and price before you commit.',
+    type: 'Guide',
+    categorySlug: 'carbon-climate',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-12-22',
+    intro: [
+      'A carbon credit is only worth what its underlying project can prove. Under Singapore\'s Carbon Pricing Act, companies liable for carbon tax may surrender eligible international carbon credits to offset up to 5% of their taxable emissions, and from 2024 the tax rate is S$25 per tonne of CO2e, rising to S$45 in 2026 and 2027. At those rates the offset is financially material, which is why quality assessment now sits inside the compliance workflow rather than outside it.',
+      'The National Environment Agency sets the eligibility criteria: credits must come from projects that meet Article 6 rules under the Paris Agreement, must be independently verified, and must be registered in a recognised registry. Beyond eligibility, buyers face a second question: whether the credit represents a real, additional and permanent tonne of abatement. That question is the same one assurance providers ask when they test a company\'s climate disclosures.',
+      'This guide sets out how to assess quality before purchase, how to document the decision for auditors, and where the common failures occur for Singapore buyers.',
+    ],
+    sections: [
+      {
+        heading: 'What makes a carbon credit eligible in Singapore',
+        id: 'eligibility-singapore',
+        body: [
+          'Eligibility is a regulatory test, not a quality judgement. NEA publishes the list of eligible carbon credits and the criteria they must satisfy: the project must be in a country that has signed a bilateral agreement with Singapore or otherwise meets Article 6 requirements, the credit must be verified by an accredited independent body, and it must be retired on behalf of the Singapore buyer so it cannot be sold twice.',
+          'Companies should confirm eligibility against the NEA list at the point of purchase, not at the point of surrender. A credit that was eligible in one vintage year is not automatically eligible in the next, because host-country agreements and authorisation letters change.',
+          'The 5% cap applies to taxable emissions after any carbon tax rebates. A company that emits 100,000 tonnes of CO2e and pays tax on the full amount can surrender credits covering up to 5,000 tonnes. Credits surrendered above the cap provide no tax benefit.',
+        ],
+      },
+      {
+        heading: 'The quality questions that eligibility does not answer',
+        id: 'quality-questions',
+        body: [
+          'Eligibility confirms the credit can be used. It does not confirm the credit is good. Buyers should test five things: additionality, permanence, baseline integrity, verification rigour and social safeguards.',
+          'Additionality asks whether the project would have happened without carbon revenue. A solar farm that was already economically viable, or a landfill gas project mandated by local regulation, fails this test. Permanence asks whether the stored carbon could be released later, which is the central risk for forestry and soil carbon projects. Baseline integrity asks whether the counterfactual emissions were set honestly, and verification rigour asks who checked the numbers and against what standard.',
+          'For Singapore buyers, the practical consequence is that two credits can both be eligible and both carry very different reputational risk. A credit from a project with a weak baseline may pass NEA\'s eligibility screen and still be challenged by an investor or an assurance provider reviewing the company\'s climate report.',
+        ],
+      },
+      {
+        heading: 'Registry, methodology and verification checks',
+        id: 'registry-methodology-checks',
+        body: [
+          'Before purchase, confirm the registry, the methodology and the verification body. The main registries used for Article 6 credits are Verra, Gold Standard and the Global Carbon Council. Each publishes project documentation, verification reports and retirement records.',
+          'Check the methodology version and the vintage year. A credit issued under an older methodology may not reflect current rules on baselines or monitoring. Check the verification report for the scope of the audit, the sampling approach and any qualifications raised by the verifier.',
+          'Confirm that the credit has been retired in the registry in the name of the Singapore entity or its nominated agent, and that the retirement record references the Singapore carbon tax surrender. This record is the evidence an assurance provider will ask for.',
+        ],
+        list: [
+          'Registry and project ID',
+          'Methodology and version',
+          'Vintage year and issuance date',
+          'Verification body and accreditation',
+          'Host country authorisation letter',
+          'Retirement record in the buyer\'s name',
+        ],
+      },
+      {
+        heading: 'How to document a purchase for assurance',
+        id: 'document-purchase-assurance',
+        body: [
+          'Assurance providers testing a company\'s climate report will ask how the company selected the credits, what due diligence was performed, and how the credits are treated in the accounts. Keep a short decision record for each purchase: the eligibility check against the NEA list, the quality assessment, the price paid and the retirement evidence.',
+          'Treatment in the accounts matters. Surrendered credits used to offset carbon tax are a compliance cost, not an offset against gross emissions in the GHG inventory. Under the GHG Protocol, offsets are reported separately from Scope 1, 2 and 3 emissions and should not be netted against them in the inventory.',
+          'Companies that report under IFRS S2 should also disclose the volume of credits used, the proportion of emissions offset and the quality criteria applied. This is where a weak purchase becomes visible to investors.',
+        ],
+      },
+      {
+        heading: 'Price, timing and the 2026 rate step',
+        id: 'price-timing-2026',
+        body: [
+          'Carbon credit prices in the voluntary market vary widely by project type and vintage. Nature-based credits typically trade above engineered removals, and Article 6 authorised credits carry a premium because of the additional host-country approvals required.',
+          'With the carbon tax at S$25 per tonne in 2024 and 2025 and S$45 per tonne in 2026 and 2027, the economics of offsetting improve as the tax rises. Companies should model the 5% offset alongside abatement options, because a credit that costs more than the tax it displaces is not worth buying.',
+          'Timing matters too. Credits must be retired before the surrender deadline for the relevant year. Buying late in the cycle narrows the pool of eligible credits and tends to raise the price.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'carbon-accounting',
+      'ghg-inventory',
+      'assurance-readiness',
+      'decarbonisation',
+    ],
+    relatedArticles: [
+      'singapore-carbon-tax-rate-2026',
+      'what-is-a-ghg-inventory-singapore',
+      'sgx-climate-reporting-assurance-readiness',
+      'carbon-accounting-team-training-singapore',
+    ],
+    tags: [
+      'Carbon Credits',
+      'Singapore Carbon Tax',
+      'Article 6',
+      'Assurance Readiness',
+    ],
+    faqs: [
+      {
+        question: 'How much of my Singapore carbon tax can I offset with carbon credits?',
+        answer: 'Up to 5% of your taxable emissions. A company liable for tax on 100,000 tonnes of CO2e can surrender eligible international carbon credits covering up to 5,000 tonnes. The cap applies to emissions after any carbon tax rebates.',
+      },
+      {
+        question: 'What makes a carbon credit eligible for Singapore\'s carbon tax?',
+        answer: 'The credit must come from a project that meets Article 6 rules under the Paris Agreement, be verified by an accredited independent body, and be registered in a recognised registry. It must also be retired on behalf of the Singapore buyer. NEA publishes the current list of eligible credits and criteria.',
+      },
+      {
+        question: 'Can I use carbon credits to reduce my reported Scope 1, 2 and 3 emissions?',
+        answer: 'No. Under the GHG Protocol, offsets are reported separately from the GHG inventory and should not be netted against Scope 1, 2 or 3 emissions. Companies reporting under IFRS S2 should disclose the volume of credits used and the quality criteria applied.',
+      },
+      {
+        question: 'What is the difference between an eligible credit and a high quality credit?',
+        answer: 'Eligibility is a regulatory test set by NEA. Quality is a separate judgement covering additionality, permanence, baseline integrity, verification rigour and social safeguards. A credit can be eligible and still carry reputational risk if the underlying project is weak.',
+      },
+      {
+        question: 'What is the Singapore carbon tax rate in 2026?',
+        answer: 'The carbon tax rate is S$25 per tonne of CO2e for 2024 and 2025, rising to S$45 per tonne for 2026 and 2027. The rate applies to taxable emissions above the threshold set in the Carbon Pricing Act.',
+      },
+    ],
+    seo: {
+      title: 'Carbon Credits Singapore: How to Judge Quality Before You Buy',
+      description: 'Singapore carbon tax offsets are capped at 5% of taxable emissions. Learn how to assess eligibility, quality and documentation before buying carbon credits.',
+      primaryKeyword: 'carbon credits singapore',
+      secondaryKeywords: [
+        'singapore carbon credit eligibility criteria',
+        'carbon credit price singapore',
+        'international carbon credits singapore',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'energy-conservation-act-singapore-energy-data',
     title: 'Energy Conservation Act Singapore: Who Must Register and Submit Energy Data',
     excerpt: 'Registration under the Energy Conservation Act applies to large energy users above 54 terajoules per year. Here is who must register, what energy data to submit, and the deadlines.',
