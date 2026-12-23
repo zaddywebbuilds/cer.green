@@ -58,6 +58,129 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'climate-stress-testing-bank-loan-book-scenario-design',
+    title: 'Climate Stress Testing for Banks: Scenario Design for a Loan Book',
+    excerpt: 'How Singapore banks and lenders design climate scenarios, map sector and geography exposures, and convert stress test outputs into capital, pricing and disclosure decisions.',
+    type: 'Guide',
+    categorySlug: 'sustainable-finance',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-12-23',
+    intro: [
+      'A climate stress test is only as good as the scenarios behind it. For a Singapore bank, that means choosing reference scenarios that map to its actual loan book, translating macro and technology pathways into sector-level shocks, and running them through credit models that already exist rather than building a parallel apparatus. The output should be a set of numbers a credit committee can act on: expected credit loss ranges, concentration hotspots, and the client conversations that need to start this quarter.',
+      'MAS Guidelines on Environmental Risk Management (EnRM) for banks, issued in December 2020, require governance, risk management, and disclosure of environmental risk, including climate. MAS Notice 1015 on environmental risk management for banks and the associated guidelines set expectations for scenario analysis as a risk management tool, not a one-off stress exercise. The Basel Committee\'s supervisory expectations and the NGFS scenario suite provide the reference architecture most Singapore banks now use.',
+      'This guide sets out how to design scenarios that survive scrutiny from internal audit, MAS supervisors, and external assurance, and how to use the results in credit decisions, capital planning, and Pillar 3 disclosure.',
+    ],
+    sections: [
+      {
+        heading: 'Start from the loan book, not the scenario library',
+        id: 'start-from-loan-book',
+        body: [
+          'The most common failure in climate stress testing is starting with a scenario narrative and then looking for exposures to fit it. The correct sequence is the reverse. Begin with a concentration analysis of the loan book by sector, geography, and tenor, then identify which portions of the book are plausibly sensitive to transition risk, physical risk, or both.',
+          'For a Singapore bank, the sensitive segments usually include real estate (both residential mortgages exposed to flood and heat, and commercial real estate exposed to energy performance standards), oil and gas services, shipping and aviation, semiconductors and electronics manufacturing with high Scope 2 exposure, and regional agribusiness. Each of these needs a different transmission channel and therefore a different scenario variable.',
+          'Do not attempt to stress the whole book with one scenario. A disorderly transition scenario tells you little about a mortgage portfolio in a flood zone, and a physical risk scenario tells you little about a corporate borrower\'s carbon cost exposure. Build two or three focused scenarios and accept that coverage is partial in year one.',
+        ],
+      },
+      {
+        heading: 'Choose reference scenarios and document the mapping',
+        id: 'reference-scenarios',
+        body: [
+          'The NGFS Phase V scenario suite is the accepted starting point for most banks in Singapore. The three commonly used scenarios are Net Zero 2050 (orderly transition), Delayed Transition (disorderly, with late and sharp policy action), and Current Policies (hot house world, high physical risk). Each produces country-level and sector-level output for GDP, carbon prices, energy prices, and physical hazard indicators.',
+          'The work is in the mapping. NGFS output is at a coarse sectoral and geographic resolution. A bank must translate it into the variables its credit models consume: probability of default drivers, loss given default, collateral values, and revenue and cost trajectories for borrowers. Document every mapping decision, including where judgement was applied, because internal audit and MAS will ask how a specific number was derived.',
+          'Where NGFS does not cover a relevant variable, for example Singapore-specific property values under a carbon price on commercial buildings, use a published local source or state the assumption explicitly. An explicit, documented assumption is defensible. A silent one is not.',
+        ],
+      },
+      {
+        heading: 'Translate scenarios into credit model inputs',
+        id: 'credit-model-inputs',
+        body: [
+          'Climate scenarios do not feed directly into a PD or LGD model. They must be converted into financial variables first. For transition risk, the main channels are carbon cost passed through to operating expenses, capital expenditure required for abatement, and demand shifts for high-carbon products. For physical risk, the main channels are damage to assets, insurance cost increases, and disruption to revenue.',
+          'A practical approach is to run the scenario through a borrower-level financial model for the largest exposures, and to use sector-level elasticities for the remainder. This produces a distribution of stressed financial metrics, from which PD and LGD can be recalculated using the bank\'s existing models.',
+          'Be explicit about time horizons. Transition scenarios typically run to 2050 with meaningful divergence from 2025 to 2035. Physical risk scenarios are often assessed at 2030 and 2050 horizons. Align the horizon to the tenor of the exposures being tested, since a 2050 physical risk scenario is of limited use for a two-year trade finance facility.',
+        ],
+      },
+      {
+        heading: 'Cover both transition and physical risk without double counting',
+        id: 'transition-and-physical',
+        body: [
+          'A common mistake is to add transition and physical risk impacts together for the same exposure. In practice they are correlated but not additive, and in some scenarios they offset. A delayed transition scenario has both high transition risk and elevated physical risk, but the timing and transmission channels differ.',
+          'Run transition and physical risk as separate scenario runs, then report the results side by side rather than summed. Where a combined view is required, use a stated aggregation rule and disclose it. Supervisors will accept a conservative aggregation if the method is transparent.',
+          'For Singapore banks with regional exposure, physical risk is concentrated in Indonesia, Vietnam, Thailand, and the Philippines, particularly for agribusiness, real estate, and infrastructure lending. Transition risk is concentrated in export manufacturing, shipping, and energy services. The two sets of exposures often sit in different parts of the book, which simplifies the aggregation.',
+        ],
+      },
+      {
+        heading: 'Use the results in decisions, not just disclosure',
+        id: 'use-results',
+        body: [
+          'A stress test that produces a report and nothing else has failed. The results should feed at least four processes: credit policy and sector appetite, pricing and capital allocation, client engagement and transition planning support, and Pillar 3 and annual report disclosure.',
+          'For credit policy, use the results to set sector concentration limits and to identify where enhanced due diligence is required. For pricing, use the stressed PD and LGD to inform risk-adjusted pricing on new facilities, particularly for high-carbon sectors. For client engagement, use the borrower-level results to start transition planning conversations before refinancing dates.',
+          'For disclosure, MAS Notice 1015 and the Guidelines on Environmental Risk Management require banks to disclose their approach to environmental risk management, including scenario analysis where used. The Bank for International Settlements and the Task Force on Climate-related Financial Disclosures (now the ISSB standards) provide the reporting architecture. Keep the disclosure aligned to the actual methodology used, not to a generic template.',
+        ],
+      },
+      {
+        heading: 'Governance and assurance readiness',
+        id: 'governance-assurance',
+        body: [
+          'Climate stress testing sits across risk, finance, and sustainability functions. Assign clear ownership: typically the Chief Risk Officer owns the methodology and results, with input from Group Sustainability on scenario selection and from Finance on capital implications. The Board Risk Committee should review results at least annually.',
+          'Prepare for assurance by documenting the full chain from scenario selection through data sources, mapping decisions, model changes, and results. Internal audit should review the process in the first cycle. External assurance of climate disclosures, which is being phased in under SGX and ISSB requirements, will test the consistency between the stress test results and the disclosed risk narrative.',
+          'Where a bank uses external data providers for physical hazard data or borrower emissions, document the provider, version, and coverage gaps. Assurance providers will test these inputs, and a clear data lineage record is the difference between a clean opinion and a qualification.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'climate-risk',
+      'financed-emissions',
+      'green-finance',
+      'esg-risk-management',
+    ],
+    relatedArticles: [
+      'sustainable-finance',
+      'financed-emissions-pcaf-measurement-singapore',
+      'sustainability-linked-loans-vs-green-loans',
+      'green-bond-framework-singapore-issuers',
+    ],
+    tags: [
+      'Climate stress testing',
+      'Scenario analysis',
+      'MAS EnRM',
+      'Transition risk',
+      'Physical risk',
+      'Sustainable finance',
+    ],
+    faqs: [
+      {
+        question: 'What scenarios should a Singapore bank use for climate stress testing?',
+        answer: 'Most Singapore banks use the NGFS Phase V scenario suite, typically Net Zero 2050, Delayed Transition, and Current Policies. These provide country and sector level output for carbon prices, energy prices, GDP, and physical hazard indicators. Banks then map these to their own credit model variables and document the mapping.',
+      },
+      {
+        question: 'Does MAS require banks to run climate stress tests?',
+        answer: 'MAS Guidelines on Environmental Risk Management for banks, issued in December 2020, set expectations for scenario analysis as part of environmental risk management. MAS Notice 1015 requires banks to manage environmental risk, including climate. Scenario analysis is expected as a risk management tool, though the specific methodology is not prescribed.',
+      },
+      {
+        question: 'How do banks avoid double counting transition and physical risk?',
+        answer: 'Run transition and physical risk as separate scenario runs and report the results side by side rather than adding them. Where a combined view is needed, state the aggregation rule and disclose it. Supervisors accept conservative aggregation if the method is transparent.',
+      },
+      {
+        question: 'What horizon should a climate stress test cover?',
+        answer: 'Align the horizon to the tenor of the exposures being tested. Transition scenarios typically run to 2050 with meaningful divergence from 2025 to 2035. Physical risk is often assessed at 2030 and 2050. A 2050 scenario is of limited use for short-tenor trade finance.',
+      },
+      {
+        question: 'How do climate stress test results feed into Pillar 3 disclosure?',
+        answer: 'MAS Notice 1015 and the EnRM Guidelines require disclosure of the approach to environmental risk management, including scenario analysis where used. Results should be disclosed consistently with the methodology actually applied, not a generic template. External assurance will test consistency between results and the disclosed risk narrative.',
+      },
+    ],
+    seo: {
+      title: 'Climate Stress Testing for Banks: Scenario Design Guide',
+      description: 'How Singapore banks design climate stress test scenarios for a loan book, map NGFS outputs to credit models, and use results in capital and disclosure.',
+      primaryKeyword: 'climate stress testing scenario design bank loan book',
+      secondaryKeywords: [
+        'NGFS scenarios Singapore banks',
+        'MAS EnRM scenario analysis',
+        'transition risk credit modelling',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'carbon-credits-quality-singapore-buyers-guide',
     title: 'Carbon Credits Singapore: How to Judge Quality Before You Buy',
     excerpt: 'Singapore\'s carbon tax allows companies to offset up to 5% of taxable emissions with eligible international carbon credits. Here is how to assess quality, eligibility and price before you commit.',
