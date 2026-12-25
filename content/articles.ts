@@ -58,6 +58,128 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'esg-rating-agencies-what-they-score-singapore',
+    title: 'ESG rating agencies: what they score and how Singapore companies can improve',
+    excerpt: 'MSCI, Sustainalytics, S&P Global and CDP score different things from different data. This article explains how each builds its rating and the specific actions that move a Singapore company\'s score.',
+    type: 'Article',
+    categorySlug: 'esg',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-12-25',
+    intro: [
+      'ESG rating agencies score a company on the basis of publicly available information, not on the quality of its internal systems. MSCI scores industry-relative resilience to ESG risks, Sustainalytics measures unmanaged ESG risk on an absolute scale, S&P Global assesses disclosure across a standardised questionnaire, and CDP scores environmental disclosure and performance. A Singapore company with strong controls but thin public disclosure will score poorly with all four, and the fix is disclosure and evidence, not a new sustainability strategy.',
+      'The confusion is understandable. Each agency uses a different methodology, a different peer group and a different scale, so the same company can sit in the top quartile with one agency and the second quartile with another. What they share is a reliance on the annual report, the sustainability report, the website and a small number of direct data requests. That makes the rating a downstream consequence of reporting quality, and it explains why companies that invest in assurance readiness and structured disclosure tend to move up across the board.',
+      'This article sets out how the major agencies construct their scores, what they typically ask Singapore listed companies for, and the specific actions that lift a score within one reporting cycle. It is written for SGX-listed issuers and large corporates in Singapore and ASEAN that receive rating questionnaires but have no internal owner for them.',
+    ],
+    sections: [
+      {
+        heading: 'How the major ESG rating agencies actually score a company',
+        id: 'how-rating-agencies-score',
+        body: [
+          'MSCI uses an industry-relative approach. It identifies the key issues for each GICS sub-industry, weights them by impact and time horizon, and scores the company on a scale from AAA to CCC against its industry peers. The score reflects how well a company manages the ESG risks and opportunities that are material to its business model, not how sustainable the business is in absolute terms. A Singapore bank and a Singapore palm oil processor are assessed on entirely different issue sets.',
+          'Sustainalytics measures unmanaged ESG risk on an absolute scale from 0 to 100, where a lower score means less unmanaged risk. It separates manageable risk from non-manageable risk, then assesses management through policies, programmes, certifications and quantitative performance. Its controversy screening sits alongside the score and can override a strong management assessment. A company that discloses a robust human rights due diligence process but has an active supply chain controversy will see its rating penalised.',
+          'S&P Global uses the Corporate Sustainability Assessment, a questionnaire of roughly 100 questions weighted by industry. Answers are scored on disclosure, and companies that do not respond are scored on public information alone, which almost always produces a lower result. CDP uses a separate questionnaire covering climate, water and forests, with scores from A to D minus, and requires third-party verification for the higher bands. Both reward participation and evidence.',
+        ],
+      },
+      {
+        heading: 'What the agencies look for from Singapore companies',
+        id: 'what-agencies-look-for-singapore',
+        body: [
+          'The data requests are predictable. Agencies want board-level oversight of ESG, a named accountable executive, a materiality assessment that explains how issues were prioritised, targets with a base year and a date, and performance data with a stated methodology. For Singapore issuers, the SGX sustainability reporting requirements under Listing Rule 711A and 711B provide much of this in the annual sustainability report, but only if the report is specific enough to be scored.',
+          'The most common gap is traceability. A company states a Scope 1 and 2 figure but does not say which standard was used, which emission factors were applied or whether the number has been verified. Agencies score this lower than an equivalent figure supported by a methodology note and an assurance statement. The Singapore Emission Factors Registry and the GHG Protocol Corporate Standard are the references agencies expect to see cited.',
+          'The second gap is controversy management. Sustainalytics and MSCI both screen news, regulatory actions and NGO reports. A company with a labour dispute at a Malaysian subsidiary or a pollution incident at an Indonesian plant will be scored on how it responded, not only on whether the incident occurred. Having a documented incident response process and a public position on the issue is worth more than a clean record with no disclosure.',
+        ],
+      },
+      {
+        heading: 'The specific actions that move a score',
+        id: 'actions-that-move-a-score',
+        body: [
+          'Start with the questionnaire response, not the strategy. S&P Global and CDP both allow companies to submit a response, and a well-prepared submission typically lifts the score by a full band or more compared with an assessment based on public information alone. Assign a single owner, build a response calendar around the submission window, and reuse the evidence pack across agencies.',
+          'Then close the evidence gaps that appear across all methodologies. The following items are scored by every major agency and are usually the fastest points to recover:',
+        ],
+        list: [
+          'A board committee with a written ESG mandate and minutes showing it met.',
+          'A materiality assessment with a documented method, stakeholder input and a refresh date.',
+          'Quantified targets with a base year, a target year and progress reported annually.',
+          'Scope 1, 2 and material Scope 3 figures with a stated methodology and, where available, assurance.',
+          'A named executive accountable for ESG and a description of how remuneration links to targets.',
+          'A published human rights or supplier code with evidence of due diligence, not just a policy PDF.',
+          'A controversy log showing how incidents were identified, escalated and resolved.',
+        ],
+      },
+      {
+        heading: 'Where the data sits and who should own it',
+        id: 'where-the-data-sits',
+        body: [
+          'Rating data is scattered across the annual report, the sustainability report, the investor relations page, the HR system, the procurement system and the environment team\'s spreadsheets. Agencies do not have access to internal systems, so anything not published is treated as not managed. The practical implication is that the disclosure calendar, not the sustainability team, should drive the data collection timetable.',
+          'A workable structure assigns the investor relations or sustainability lead as the single point of contact for agencies, with a response log that tracks every request, the data source used and the date submitted. Finance owns the quantitative figures that appear in the annual report, and the sustainability team owns the narrative and the methodology notes. This mirrors the control environment that assurance providers test under the SGX assurance requirements, so the effort is not duplicated.',
+          'For groups with regional operations, the parent company\'s rating depends on subsidiary data. A Singapore-listed group with plants in Indonesia, Vietnam and Malaysia needs a consolidation process that captures subsidiary level data on the same timeline as the group report. Otherwise the group discloses a number it cannot support, which is a bigger risk than a lower score.',
+        ],
+      },
+      {
+        heading: 'How to use ratings without overreacting to them',
+        id: 'using-ratings-without-overreacting',
+        body: [
+          'Ratings are a disclosure quality signal, not a verdict on the business. A company can be operationally strong and score poorly because its reporting is thin, and the reverse is also true. The useful question is not what the score is but which indicators drove it, and agencies publish enough of the breakdown for companies to see where points were lost.',
+          'Track the score against a small number of internal metrics: disclosure completeness, assurance coverage, target coverage and controversy count. If the score falls while those metrics improve, the issue is usually a methodology change or a peer group shift, not a deterioration in performance. Reviewing the score annually against the previous year\'s breakdown is more useful than reacting to the headline number.',
+          'Finally, do not chase a rating at the expense of accuracy. Overstating a target or disclosing a figure that cannot be supported creates greenwashing exposure under the Singapore advertising code and, for financial institutions, under MAS expectations on environmental risk disclosure. A defensible score built on assured data is worth more than a higher score built on claims that will not survive scrutiny.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'esg-strategy',
+      'esg-data-kpis',
+      'assurance-readiness',
+      'materiality-assessment',
+    ],
+    relatedArticles: [
+      'what-do-esg-consultants-do-singapore',
+      'esg-data-governance-framework-singapore',
+      'double-materiality-assessment-singapore-practice',
+      'sgx-climate-reporting-assurance-readiness',
+    ],
+    tags: [
+      'ESG ratings',
+      'MSCI',
+      'Sustainalytics',
+      'CDP',
+      'SGX listed companies',
+      'ESG disclosure',
+    ],
+    faqs: [
+      {
+        question: 'What do ESG rating agencies do?',
+        answer: 'ESG rating agencies assess a company\'s exposure to environmental, social and governance risks and how well it manages them, using public disclosure and voluntary questionnaire responses. MSCI, Sustainalytics, S&P Global and CDP are the most commonly referenced by Singapore investors. They do not audit the company; they score the information the company makes available.',
+      },
+      {
+        question: 'How do I find my company\'s ESG rating?',
+        answer: 'MSCI publishes company scores on its ESG Ratings and Climate Search tool, and Sustainalytics publishes ESG Risk Ratings on its website. S&P Global and CDP scores are usually shared directly with the company and, for CDP, published with consent. If your company does not appear, it is usually because it has not been assessed or has not responded to the questionnaire.',
+      },
+      {
+        question: 'Does responding to a rating agency questionnaire improve the score?',
+        answer: 'Yes. S&P Global and CDP both score companies on their submitted responses, and a company that does not respond is scored on public information alone, which almost always produces a lower result. A complete, evidence-backed submission typically lifts the score by a full band or more compared with a public-information-only assessment.',
+      },
+      {
+        question: 'What is the difference between an ESG rating and an ESG ranking?',
+        answer: 'A rating expresses a company\'s ESG risk or management quality on a defined scale, such as MSCI\'s AAA to CCC or Sustainalytics\' 0 to 100 risk score. A ranking places companies in order against peers. The two are related but not interchangeable, and a company can hold a strong rating while sitting mid-table in a ranking because of peer group differences.',
+      },
+      {
+        question: 'Are ESG rating agencies regulated?',
+        answer: 'In the European Union, ESG rating providers will be regulated under the ESG Ratings Regulation, which was adopted in 2024 and requires authorisation and supervision by ESMA. Singapore has not introduced an equivalent regime, and MAS has focused on disclosure and greenwashing expectations rather than on regulating rating providers directly. Companies should still expect methodology changes and should track them.',
+      },
+    ],
+    seo: {
+      title: 'ESG rating agencies: what they score and how to improve',
+      description: 'How MSCI, Sustainalytics, S&P Global and CDP score Singapore companies, what data they request, and the specific actions that lift a score within one reporting',
+      primaryKeyword: 'esg rating agencies',
+      secondaryKeywords: [
+        'esg rating companies',
+        'sustainalytics material esg issues',
+        'esg controversy screening',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'iso-14001-certification-singapore-implementation',
     title: 'ISO 14001 certification Singapore: implementation beyond the certificate',
     excerpt: 'ISO 14001 certification is the starting point, not the outcome. This guide sets out what Singapore organisations must build after the audit to keep the environmental management system credible, auditable and useful to the business.',
