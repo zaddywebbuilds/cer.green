@@ -58,6 +58,112 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'what-is-ifrs-s2-climate-related-disclosures',
+    title: 'What is IFRS S2 Climate Related Disclosures? A Singapore Guide',
+    excerpt: 'IFRS S2 is the ISSB standard on climate-related disclosures. This guide explains what it requires, how it maps to SGX rules, and what Singapore companies must prepare before their first reporting cycle.',
+    type: 'Article',
+    categorySlug: 'regulation',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-12-27',
+    intro: [
+      'IFRS S2 Climate-related Disclosures is the International Sustainability Standards Board standard that sets out how a company reports its climate-related risks and opportunities. It requires four core disclosures: governance, strategy, risk management, and metrics and targets, with the metrics built on the GHG Protocol and the TCFD structure. For a Singapore company, IFRS S2 is the standard that SGX-listed issuers are being directed toward under the SGX climate reporting rules, which reference the ISSB standards for mandatory reporting from financial year 2025 for mainboard issuers above the S$1 billion market capitalisation threshold.',
+      'The standard is not a reporting template. It is a test of whether a company can connect climate risk to its financial statements, its capital allocation, and its transition plan. IFRS S2 asks for Scope 1, Scope 2 and Scope 3 greenhouse gas emissions, climate scenario analysis, and disclosure of the financial effects of climate risk on the balance sheet and income statement. Companies that treat it as a narrative exercise will fail assurance.',
+      'This guide sets out what IFRS S2 actually requires, how it differs from TCFD and GRI, and what Singapore companies should do in the twelve months before their first mandatory report.',
+    ],
+    sections: [
+      {
+        heading: 'What IFRS S2 requires: the four pillars',
+        id: 'ifrs-s2-four-pillars',
+        body: [
+          'IFRS S2 is structured around four disclosure areas. Governance covers the board and management oversight of climate-related risks and opportunities, including how responsibilities are assigned and how the board is informed. Strategy covers the climate-related risks and opportunities that could affect the entity\'s business model, its strategy, and its financial planning, including the effects over the short, medium and long term and the entity\'s climate resilience.',
+          'Risk management covers the processes the entity uses to identify, assess, prioritise and monitor climate-related risks, and how those processes are integrated into the entity\'s overall risk management. Metrics and targets cover the cross-industry metrics, the industry-based metrics where relevant, and the targets the entity has set to manage climate-related risks and opportunities, including progress against those targets.',
+        ],
+      },
+      {
+        heading: 'The metrics that trip companies up: Scope 3, scenario analysis and financial effects',
+        id: 'ifrs-s2-metrics',
+        body: [
+          'IFRS S2 requires disclosure of Scope 1, Scope 2 and Scope 3 greenhouse gas emissions, measured in accordance with the GHG Protocol Corporate Standard. Scope 3 is the category that most Singapore companies underestimate. IFRS S2 does not require all fifteen Scope 3 categories to be reported, but it does require disclosure of the categories that are relevant to the entity\'s business model, and it requires the entity to explain how it has estimated emissions where primary data is not available.',
+          'The standard also requires climate scenario analysis. The entity must disclose the climate-related scenarios it has used, the assumptions behind them, and the results, including the effects on the entity\'s strategy and financial position. IFRS S2 does not mandate a single scenario or a single temperature pathway, but it does require the analysis to be sufficiently rigorous to support the disclosures. A qualitative narrative without a modelled outcome will not satisfy an assurance provider.',
+          'Finally, IFRS S2 requires disclosure of the financial effects of climate-related risks and opportunities on the entity\'s financial position, financial performance and cash flows. This is where climate reporting connects to the financial statements. Companies should expect their auditors to test whether the climate disclosures are consistent with the assumptions used in impairment testing, provisioning and asset valuation.',
+        ],
+      },
+      {
+        heading: 'How IFRS S2 differs from TCFD and GRI',
+        id: 'ifrs-s2-vs-tcfd-gri',
+        body: [
+          'IFRS S2 builds on the TCFD recommendations, and the four pillars are the same. The difference is that IFRS S2 is a standard with specific metric requirements, a defined Scope 3 disclosure obligation, and a requirement to disclose financial effects. TCFD was a framework of recommendations; IFRS S2 is a reporting standard that can be assured.',
+          'GRI is a broader multi-stakeholder standard covering impacts on the economy, environment and people. It is not a substitute for IFRS S2, and a GRI report does not satisfy the SGX climate reporting requirements. Companies that already report under GRI will find that IFRS S2 requires additional climate-specific metrics, scenario analysis and financial effects disclosure that GRI does not require.',
+        ],
+      },
+      {
+        heading: 'What Singapore companies must do before their first IFRS S2 report',
+        id: 'ifrs-s2-singapore-readiness',
+        body: [
+          'The first step is to confirm whether the company is in scope. SGX requires climate reporting aligned with the ISSB standards for mainboard issuers with a market capitalisation of S$1 billion or more from financial year 2025, with the scope widening to all mainboard issuers from financial year 2027. Companies outside these thresholds should still prepare, because lenders, customers and investors are increasingly asking for the same data.',
+          'The second step is to build the data infrastructure. IFRS S2 requires emissions data at the entity level, with Scope 3 estimates where primary data is unavailable. Companies should establish a GHG inventory that meets ISO 14064-1 or the GHG Protocol Corporate Standard, and should document the methodology, emission factors and estimation approach so that the numbers can be assured.',
+          'The third step is to run a climate scenario analysis. This is not a one-off exercise. The analysis should be repeated as the company\'s strategy and the external scenarios evolve, and the results should feed into the transition plan and the financial planning process.',
+          'The fourth step is to prepare for assurance. SGX requires assurance on the climate reporting, and assurance providers will test the completeness of the emissions inventory, the reasonableness of the scenario assumptions, and the consistency of the climate disclosures with the financial statements. Companies should run a readiness assessment at least twelve months before the first report.',
+        ],
+      },
+      {
+        heading: 'Common mistakes Singapore companies make with IFRS S2',
+        id: 'ifrs-s2-common-mistakes',
+        body: [
+          'The most common mistake is treating IFRS S2 as a communications exercise. The standard requires specific metrics, a defined methodology and a clear link to the financial statements. Companies that produce a narrative report without the underlying data will not pass assurance.',
+          'The second mistake is underestimating Scope 3. For most Singapore companies, Scope 3 emissions are the largest part of the footprint, and the data is held by suppliers who are not yet measuring. Companies should start with the categories that are most material and build a supplier engagement programme rather than waiting for perfect data.',
+          'The third mistake is running scenario analysis as a desktop exercise without board involvement. IFRS S2 requires disclosure of how the board oversees climate risk, and the scenario analysis should be discussed at board level. A scenario analysis that the board has never seen will not satisfy the governance disclosure.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'sustainability-reporting',
+      'carbon-accounting',
+      'assurance-readiness',
+    ],
+    relatedArticles: [
+      'singapore-mandatory-climate-reporting-thresholds',
+      'ifrs-s1-and-s2-what-they-require',
+      'singapore-climate-reporting-what-applies-and-when',
+    ],
+    tags: [
+      'IFRS S2',
+      'Climate Reporting',
+      'Singapore',
+      'ISSB',
+      'SGX',
+    ],
+    faqs: [
+      {
+        question: 'Is IFRS S2 mandatory in Singapore?',
+        answer: 'IFRS S2 is not directly mandatory as a standalone standard, but SGX requires climate reporting aligned with the ISSB standards, which include IFRS S2, for mainboard issuers with a market capitalisation of S$1 billion or more from financial year 2025. The scope widens to all mainboard issuers from financial year 2027. Companies should confirm their in-scope status with their listing rules.',
+      },
+      {
+        question: 'What is the difference between IFRS S2 and TCFD?',
+        answer: 'IFRS S2 builds on the TCFD recommendations and uses the same four pillars: governance, strategy, risk management, and metrics and targets. The difference is that IFRS S2 is a reporting standard with specific metric requirements, a defined Scope 3 disclosure obligation, and a requirement to disclose financial effects, whereas TCFD is a framework of recommendations.',
+      },
+      {
+        question: 'Does IFRS S2 require Scope 3 emissions?',
+        answer: 'Yes. IFRS S2 requires disclosure of Scope 1, Scope 2 and Scope 3 greenhouse gas emissions measured in accordance with the GHG Protocol Corporate Standard. Companies must disclose the Scope 3 categories that are relevant to their business model and explain how emissions have been estimated where primary data is not available.',
+      },
+      {
+        question: 'When does IFRS S2 apply to Singapore companies?',
+        answer: 'SGX requires climate reporting aligned with the ISSB standards for mainboard issuers with a market capitalisation of S$1 billion or more from financial year 2025. The requirement widens to all mainboard issuers from financial year 2027. Companies outside these thresholds should still prepare because lenders and customers are increasingly asking for the same data.',
+      },
+    ],
+    seo: {
+      title: 'What is IFRS S2 Climate Related Disclosures? Singapore Guide',
+      description: 'IFRS S2 climate related disclosures explained for Singapore companies: the four pillars, Scope 3, scenario analysis and what SGX requires before your first',
+      primaryKeyword: 'what is ifrs s2 climate related disclosures',
+      secondaryKeywords: [
+        'ifrs s2 climate disclosure standard',
+        'singapore mandatory climate reporting',
+        'ifrs s2 climate related disclosures example',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'esg-rating-agencies-what-they-score-singapore',
     title: 'ESG rating agencies: what they score and how Singapore companies can improve',
     excerpt: 'MSCI, Sustainalytics, S&P Global and CDP score different things from different data. This article explains how each builds its rating and the specific actions that move a Singapore company\'s score.',
