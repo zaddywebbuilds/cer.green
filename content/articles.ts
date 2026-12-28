@@ -58,6 +58,120 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'esg-analyst-qualifications-singapore',
+    title: 'ESG analyst qualifications: what Singapore employers look for',
+    excerpt: 'What ESG analyst qualifications actually matter in Singapore, from the academic and professional credentials employers list to the technical skills that survive an interview and a reporting cycle.',
+    type: 'Article',
+    categorySlug: 'training',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-12-28',
+    intro: [
+      'There is no single licence that makes someone an ESG analyst in Singapore. Employers hiring into ESG analyst roles weigh three things: a relevant degree or professional qualification, demonstrable technical competence in carbon accounting and reporting standards, and evidence that you have produced something a reviewer could check. A certificate on its own rarely clears the bar.',
+      'The role itself has bifurcated. One track is disclosure and assurance readiness, driven by SGX climate reporting, IFRS S1 and S2, and the ACRA filing timeline. The other is quantitative analysis, covering emissions inventory, financed emissions, scenario modelling and data quality. Job descriptions in Singapore increasingly name both, which is why the strongest candidates combine a standards credential with spreadsheet or modelling fluency.',
+      'This article sets out what the qualifications actually are, which ones Singapore employers recognise, what they cost in time and money, and how to sequence them if you are moving into the field from finance, engineering, HSE or consulting.',
+    ],
+    sections: [
+      {
+        heading: 'What ESG analyst qualifications do Singapore employers actually ask for',
+        id: 'what-qualifications-employers-ask-for',
+        body: [
+          'Listings for ESG analyst positions in Singapore typically specify a degree in environmental science, engineering, finance, accounting or economics, plus one or more named credentials. The most frequently named are the GRI Certified Sustainability Professional, the CFA Institute Certificate in ESG Investing, the GHG Protocol training and certification, and ISO 14064 lead verifier or internal auditor courses. Accounting bodies also appear: ACCA, ISCA and CPA Australia have all added sustainability modules that employers accept as evidence of reporting literacy.',
+          'The pattern in the job descriptions is consistent. Employers use qualifications as a filter for baseline knowledge, then test for applied capability. A candidate who has completed a carbon accounting course but cannot explain how to handle Scope 2 market based accounting under the Singapore Emission Factors Registry will not progress. A candidate who has run a Scope 3 screening exercise, even a small one, will.',
+          'Salary bands reflect this. Junior ESG analyst roles in Singapore sit in the mid four figures monthly, with senior analyst and manager roles moving into five figures. The premium attaches to people who can own a workstream, not to people who hold certificates.',
+        ],
+      },
+      {
+        heading: 'The core credentials and what each one actually covers',
+        id: 'core-credentials-explained',
+        body: [
+          'The GHG Protocol training and certification covers the Corporate Standard, Scope 3 calculation guidance and the Corporate Value Chain Standard. It is the foundation for anyone touching emissions data. It does not cover IFRS S2, assurance or Singapore specific requirements, so it needs to be paired with something else.',
+          'The GRI Certified Sustainability Professional covers the GRI Standards, materiality and reporting process. It is useful for disclosure roles but does not teach carbon accounting. The CFA Institute Certificate in ESG Investing is broader and more market facing, covering ESG integration, stewardship and product labelling. It suits people moving from asset management or banking into sustainable finance roles.',
+          'ISO 14064 lead verifier and internal auditor courses teach the verification side. These are the credentials that matter if you want to move into assurance readiness work or join a verification body. They are technical, exam based, and require you to understand evidence and sampling, not just reporting.',
+        ],
+        list: [
+          'GHG Protocol training and certification: emissions inventory and Scope 3',
+          'GRI Certified Sustainability Professional: disclosure and materiality',
+          'CFA Institute Certificate in ESG Investing: market facing ESG integration',
+          'ISO 14064 lead verifier or internal auditor: verification and assurance',
+          'ISCA and ACCA sustainability modules: reporting literacy for finance professionals',
+        ],
+      },
+      {
+        heading: 'What a course will not teach you, and how to fill the gap',
+        id: 'what-courses-do-not-teach',
+        body: [
+          'No course teaches you to read a Singapore company\'s operational data and turn it into a defensible inventory. That comes from doing it. The practical gap is data handling: reconciling utility bills, fuel records, fleet logs and purchase ledgers, documenting assumptions, and building a calculation workbook that an assurance provider can trace.',
+          'The second gap is regulatory context. SGX climate reporting requirements, the ACRA timeline for sustainability reporting, and the Singapore Emission Factors Registry are local specifics that international courses do not cover. You need to read the SGX Sustainability Reporting Guide and the ACRA guidance directly, not rely on a slide deck.',
+          'The third gap is communication. ESG analysts spend a large share of their time explaining numbers to people who do not want them. Writing a clear memo on why a Scope 3 category is estimated rather than measured is a skill that is assessed in interviews and in probation.',
+        ],
+      },
+      {
+        heading: 'How to sequence your training if you are moving into the field',
+        id: 'sequencing-your-training',
+        body: [
+          'Start with the GHG Protocol training and certification. It gives you the vocabulary and the calculation logic that every other course assumes. In parallel, read the SGX Sustainability Reporting Guide and the IFRS S1 and S2 standards so you understand what the numbers feed into.',
+          'Second, add a reporting credential, either GRI or a Singapore specific sustainability reporting course. This is where you learn materiality, boundary setting and disclosure structure. Third, choose a specialism: ISO 14064 verification if you want assurance work, CFA ESG if you want finance facing roles, or life cycle assessment if you want product and supply chain work.',
+          'Do not stack certificates without applying them. A single completed inventory, even for a small entity, is worth more in an interview than three certificates and no evidence. Build a portfolio piece: a mock inventory with documented sources and assumptions.',
+        ],
+      },
+      {
+        heading: 'Free courses, online options and what they are worth',
+        id: 'free-and-online-options',
+        body: [
+          'Free ESG analyst courses exist, mostly from universities and platforms offering introductory modules on ESG concepts, sustainable finance and climate basics. They are useful for orientation and for confirming interest before you spend money. They are not recognised by Singapore employers as qualifications.',
+          'Paid online courses vary widely in quality. The ones worth taking are those with an assessment, a named syllabus tied to a standard, and a certificate that states what was covered. Courses that issue a certificate for attendance only carry little weight.',
+          'For Singapore based candidates, in person or live online training has an advantage: you can ask an instructor how a standard applies to a specific SGX listed company or a specific supply chain. That practical Q&A is often the part that sticks.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'carbon-accounting',
+      'ghg-inventory',
+      'assurance-readiness',
+    ],
+    relatedArticles: [
+      'carbon-accounting-team-training-singapore',
+      'ghg-protocol-training-certification-what-it-covers',
+      'sustainability-reporting-training-course-singapore',
+    ],
+    tags: [
+      'ESG analyst',
+      'Training',
+      'Singapore',
+      'Qualifications',
+      'Carbon accounting',
+    ],
+    faqs: [
+      {
+        question: 'What qualifications do you need to be an ESG analyst in Singapore?',
+        answer: 'There is no mandatory licence. Employers typically expect a relevant degree plus one or more recognised credentials such as the GHG Protocol training and certification, the GRI Certified Sustainability Professional, the CFA Institute Certificate in ESG Investing, or an ISO 14064 course. Practical experience producing an emissions inventory or a disclosure section matters more than the certificate alone.',
+      },
+      {
+        question: 'Are free ESG analyst courses worth it?',
+        answer: 'Free courses are useful for orientation and for confirming your interest in the field, but Singapore employers do not treat them as qualifications. They carry weight only when paired with a paid, assessed credential and evidence of applied work. Use them to decide whether to invest in a recognised course.',
+      },
+      {
+        question: 'How long does it take to qualify as an ESG analyst?',
+        answer: 'Most recognised credentials take between 20 and 60 hours of study, so a single course can be completed in a few weeks. Building the applied experience that employers actually hire for takes longer, typically six to twelve months of working on real inventories or reporting cycles. The qualification is fast, the competence is not.',
+      },
+      {
+        question: 'Is the CFA ESG certificate recognised in Singapore?',
+        answer: 'Yes. The CFA Institute Certificate in ESG Investing is recognised by banks, asset managers and consultancies in Singapore, particularly for roles that touch sustainable finance, stewardship and ESG integration. It is less relevant for pure carbon accounting or assurance roles, where GHG Protocol and ISO 14064 credentials carry more weight.',
+      },
+    ],
+    seo: {
+      title: 'ESG analyst qualifications: what Singapore employers want',
+      description: 'What ESG analyst qualifications matter in Singapore: GHG Protocol, GRI, CFA ESG and ISO 14064, plus the practical experience employers actually hire for.',
+      primaryKeyword: 'esg analyst qualifications',
+      secondaryKeywords: [
+        'esg analyst course',
+        'esg analyst training',
+        'carbon accounting training course',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'what-is-ifrs-s2-climate-related-disclosures',
     title: 'What is IFRS S2 Climate Related Disclosures? A Singapore Guide',
     excerpt: 'IFRS S2 is the ISSB standard on climate-related disclosures. This guide explains what it requires, how it maps to SGX rules, and what Singapore companies must prepare before their first reporting cycle.',
