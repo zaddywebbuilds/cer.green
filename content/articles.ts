@@ -58,6 +58,124 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'sme-sustainability-reporting-programme-singapore',
+    title: 'SME Sustainability Reporting Programme: Singapore Eligibility and Access',
+    excerpt: 'Enterprise Singapore\'s SME Sustainability Reporting Programme funds first time sustainability reports for eligible local companies. This guide covers eligibility, the reporting standards required, the support available and how to apply.',
+    type: 'Guide',
+    categorySlug: 'singapore',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-12-29',
+    intro: [
+      'The SME Sustainability Reporting Programme (SME SRP) is an Enterprise Singapore initiative that helps eligible local small and medium enterprises produce their first sustainability report, with support covering both the cost of external consultancy and the capability building needed to repeat the exercise in house. It is aimed at SMEs that are not yet caught by SGX or ACRA mandatory reporting but face sustainability questionnaires from customers, lenders and supply chain partners.',
+      'Eligibility follows Enterprise Singapore\'s standard SME definition: the company must be registered and operating in Singapore, have at least 30 per cent local shareholding, and meet the size thresholds of group employment of no more than 200 or group annual turnover of no more than S$100 million. Support is provided on a co funding basis, so the company pays a share of the qualifying costs and Enterprise Singapore funds the remainder.',
+      'This guide sets out who qualifies, what the programme funds, which reporting standards the output should follow, and how a Singapore SME should approach the application so the first report is useful to the customers and banks asking for it.',
+    ],
+    sections: [
+      {
+        heading: 'What the SME Sustainability Reporting Programme funds',
+        id: 'what-the-programme-funds',
+        body: [
+          'The programme supports the production of a sustainability report aligned to internationally recognised standards, typically GRI Standards, the SGX sustainability reporting framework or the simplified disclosures requested by supply chain customers. Qualifying costs generally include consultancy fees for materiality assessment, data collection and report drafting, and may extend to training that equips internal staff to run the process again.',
+          'Support is co funded. Enterprise Singapore typically covers a percentage of qualifying costs up to a capped amount per company, with the SME paying the balance. Exact support levels and caps are set by Enterprise Singapore and should be confirmed against the current programme page before a proposal is signed, because the terms are revised periodically.',
+          'The programme is not a general ESG grant. It funds the reporting exercise and the capability to repeat it, not capital equipment, certification fees for management systems or carbon offset purchases.',
+        ],
+      },
+      {
+        heading: 'Who is eligible',
+        id: 'who-is-eligible',
+        body: [
+          'Applicants must be business entities registered in Singapore and meet Enterprise Singapore\'s SME criteria. The standard test is group employment of no more than 200 employees or group annual turnover of no more than S$100 million, with at least 30 per cent local shareholding.',
+          'The programme is designed for companies producing a sustainability report for the first time or formalising an informal one. Companies already subject to SGX Listing Rule 711A and 711B sustainability reporting obligations are not the target audience, since their reporting is mandatory and separately regulated.',
+          'Priority is generally given to SMEs with a clear commercial reason to report: a customer or tender requirement, a bank sustainability linked loan condition, or a supply chain request from a multinational buyer.',
+        ],
+      },
+      {
+        heading: 'Which reporting standards to use',
+        id: 'reporting-standards',
+        body: [
+          'The report should follow a recognised framework so that it is comparable and defensible. For most Singapore SMEs the practical choice is GRI Standards for general sustainability disclosure, supplemented by the SGX seven primary components if the company is listed or plans to be, and by the GHG Protocol Corporate Standard for any emissions figures.',
+          'Where a customer in the EU or a listed buyer has asked for specific data, the report should be scoped to those requests. Common asks are Scope 1 and Scope 2 emissions, energy consumption, water withdrawal, waste generated and any human rights or labour practice disclosures under the buyer\'s supplier code.',
+          'Avoid producing a report that claims alignment with IFRS S1 and S2 unless the company has the governance, scenario analysis and value chain data to support it. For most SMEs, a GRI based report with a clear boundary and a stated methodology is more credible than an overstated ISSB claim.',
+        ],
+      },
+      {
+        heading: 'How to apply',
+        id: 'how-to-apply',
+        body: [
+          'Applications are submitted to Enterprise Singapore through the Business Grants Portal. The company needs a Corppass account with the appropriate role assigned, and the application should be filed before the consultancy engagement begins, since costs incurred before approval are generally not claimable.',
+          'Prepare three things before applying: a short scope document describing the report boundary and the standards to be used, a quotation from a consultancy with a breakdown of qualifying costs, and an internal owner who will be accountable for data collection and sign off.',
+        ],
+        list: [
+          'Confirm SME eligibility against the current Enterprise Singapore definition',
+          'Agree the report scope, boundary and standards with the appointed consultancy',
+          'Obtain a cost breakdown that separates qualifying from non qualifying items',
+          'Submit the application on the Business Grants Portal before work starts',
+          'Keep records of all invoices and deliverables for claim submission',
+        ],
+      },
+      {
+        heading: 'What to prepare before the report starts',
+        id: 'prepare-before-reporting',
+        body: [
+          'The most common reason a first sustainability report stalls is missing data. Before engaging a consultancy, the SME should identify which sites, vehicles and utility accounts fall inside the boundary, and gather twelve months of electricity, fuel, water and waste records.',
+          'Assign a named internal owner, usually in finance or operations, who can sign off on data. The report will be used externally and any figure in it should be traceable to a source document.',
+          'Decide early whether the report will be assured. Most SME reports are not externally assured, but the data collection should be organised so that assurance is possible later without rework.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'sustainability-reporting',
+      'carbon-accounting',
+      'materiality-assessment',
+    ],
+    relatedArticles: [
+      'singapore',
+      'sustainability-reporting-training-course-singapore',
+      'what-is-a-ghg-inventory-singapore',
+      'singapore-climate-reporting-what-applies-and-when',
+    ],
+    tags: [
+      'SME Sustainability Reporting Programme',
+      'Enterprise Singapore',
+      'Sustainability Reporting',
+      'SME',
+      'Singapore',
+    ],
+    faqs: [
+      {
+        question: 'What is the SME Sustainability Reporting Programme in Singapore?',
+        answer: 'It is an Enterprise Singapore initiative that co funds the cost of producing a first sustainability report for eligible local SMEs. Support covers consultancy for materiality assessment, data collection and report drafting, and can include training so the company can repeat the process internally.',
+      },
+      {
+        question: 'Who is eligible for the SME Sustainability Reporting Programme?',
+        answer: 'Eligible companies must be registered and operating in Singapore, have at least 30 per cent local shareholding, and meet Enterprise Singapore\'s SME thresholds of no more than 200 employees or no more than S$100 million in group annual turnover. Companies already subject to SGX mandatory sustainability reporting are not the target audience.',
+      },
+      {
+        question: 'How much does the SME Sustainability Reporting Programme cover?',
+        answer: 'Enterprise Singapore co funds a percentage of qualifying costs up to a capped amount per company, with the SME paying the balance. The exact percentage and cap are set by Enterprise Singapore and revised periodically, so confirm the current terms on the programme page before signing a consultancy proposal.',
+      },
+      {
+        question: 'Can I apply for the grant after starting the consultancy work?',
+        answer: 'No. Applications are submitted through the Business Grants Portal and should be approved before the engagement begins, because costs incurred before approval are generally not claimable. Prepare the scope document, quotation and internal owner first, then apply.',
+      },
+      {
+        question: 'Which reporting standard should an SME use for its first sustainability report?',
+        answer: 'Most Singapore SMEs use GRI Standards, supplemented by the GHG Protocol Corporate Standard for emissions figures, and by the SGX seven primary components if they are listed or plan to list. Where a customer or bank has asked for specific data, scope the report to those requests rather than claiming alignment with IFRS S1 and S2 without the supporting governance and value chain data.',
+      },
+    ],
+    seo: {
+      title: 'SME Sustainability Reporting Programme Singapore Guide',
+      description: 'Eligibility, funding and how to apply for the SME Sustainability Reporting Programme, Enterprise Singapore\'s grant for first time SME sustainability reports.',
+      primaryKeyword: 'sme sustainability reporting programme',
+      secondaryKeywords: [
+        'sustainability reporting grant singapore',
+        'enterprise singapore sustainability grant',
+        'sustainability reporting for smes',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'esg-analyst-qualifications-singapore',
     title: 'ESG analyst qualifications: what Singapore employers look for',
     excerpt: 'What ESG analyst qualifications actually matter in Singapore, from the academic and professional credentials employers list to the technical skills that survive an interview and a reporting cycle.',
