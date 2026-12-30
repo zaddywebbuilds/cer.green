@@ -58,6 +58,128 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'decarbonisation-roadmap-sequencing-abatement-cost-feasibility',
+    title: 'Decarbonisation roadmap: sequencing abatement by cost and feasibility',
+    excerpt: 'A practical method for sequencing abatement measures in a decarbonisation roadmap, using marginal abatement cost and feasibility screening to decide what to do first, and how this fits SGX climate reporting and IFRS S2 transition planning.',
+    type: 'Guide',
+    categorySlug: 'carbon-climate',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-12-30',
+    intro: [
+      'Sequence abatement by ranking every measure on two axes, cost per tonne of CO2e abated and feasibility within your control, then commit the cheapest feasible measures in the near term, run feasibility work on the mid-cost options, and treat expensive or externally constrained measures as long-horizon options. The output is a dated roadmap with owners, capital estimates and expected tonnes, not a list of aspirations.',
+      'Most Singapore companies already have an emissions inventory and a long list of possible actions. The gap is prioritisation. A measure that costs SGD 15 per tonne but requires a landlord\'s consent is not the same as a measure that costs SGD 15 per tonne and sits inside your own plant. Sequencing has to reflect both economics and the practical ability to deliver.',
+      'This guide sets out the screening method, the data you need, how to handle measures that are hard to cost, and how the resulting roadmap maps onto IFRS S2 transition plan disclosure and the SGX climate reporting requirements that apply to listed issuers.',
+    ],
+    sections: [
+      {
+        heading: 'What a decarbonisation roadmap must contain',
+        id: 'what-a-decarbonisation-roadmap-contains',
+        body: [
+          'A defensible roadmap has five elements: a baseline emissions inventory by scope and source, a target with a base year and boundary, a set of abatement measures each with an estimated cost and tonnes, a sequencing logic that says what happens in which year, and an owner and funding route for each measure. Without the sequencing logic, the document is a wish list.',
+          'The baseline must be consistent with your GHG inventory prepared under ISO 14064-1 or the GHG Protocol Corporate Standard. If the baseline is not assured or not complete, the roadmap will not survive assurance review. Fix the inventory first, then build the roadmap on it.',
+          'Targets should be expressed in absolute tonnes and intensity terms, with a stated scope coverage. For Singapore listed companies, IFRS S2 requires disclosure of targets including the boundary, base year and whether the target is absolute or intensity based, so the roadmap should be built to feed that disclosure directly.',
+        ],
+      },
+      {
+        heading: 'Building the abatement cost curve',
+        id: 'building-the-abatement-cost-curve',
+        body: [
+          'The marginal abatement cost curve is the core analytical tool. For each measure, calculate the annualised cost (capital expenditure annualised over asset life plus change in operating cost) divided by annual tonnes of CO2e abated. The result is a cost per tonne, which allows measures to be sorted from cheapest to most expensive.',
+          'Cost per tonne is not the only input. You also need the abatement potential in tonnes per year, the lifetime of the measure, and the confidence in both figures. A measure with a wide cost range and low confidence should be shown as a range, not a point estimate.',
+          'Sorting by cost alone produces a curve that ignores reality. A measure at SGD 20 per tonne that requires replacing a chiller in a leased building may be undeliverable in the near term. The curve is a starting point for the feasibility screen, not the answer.',
+        ],
+      },
+      {
+        heading: 'Screening for feasibility',
+        id: 'screening-for-feasibility',
+        body: [
+          'Feasibility screening asks four questions of every measure: is the technology commercially available today, is the decision within our control, is the capital available, and is the timing compatible with asset lifecycles and lease terms. Each answer moves the measure into a near, mid or long term bucket.',
+          'Measures inside your operational control with proven technology and positive or neutral payback belong in the near term, typically years one to three. Measures requiring capital approval above a threshold, landlord consent, or a supplier change belong in the mid term, years three to seven. Measures dependent on grid decarbonisation, new technology or regulatory change belong in the long term.',
+          'For Singapore companies, two constraints recur. Leased premises limit what tenants can change, so landlord engagement should be treated as a workstream with its own timeline. And grid emission factor improvements reduce Scope 2 emissions without any action by the company, which affects the arithmetic of the roadmap but not the credibility of it. The Singapore Emission Factors Registry publishes the grid emission factor, and the roadmap should state which factor vintages it assumes.',
+        ],
+      },
+      {
+        heading: 'Handling hard to cost measures',
+        id: 'handling-hard-to-cost-measures',
+        body: [
+          'Some measures cannot be costed with confidence: supplier engagement for Scope 3, renewable energy procurement through certificates, and behaviour change programmes. These should still appear in the roadmap, with an explicit note on the assumption used and a plan to firm up the number.',
+          'For Scope 3 measures, use activity data and supplier-specific factors where available, and state the estimation method. The GHG Protocol Corporate Value Chain Standard is the reference. Where a supplier cannot provide data, an industry average factor with a stated uncertainty is acceptable, provided the roadmap flags it.',
+          'Renewable energy certificates are a market based instrument and should be shown separately from physical abatement. The roadmap should distinguish measures that reduce actual emissions from those that change the attribution of emissions under the market based method.',
+        ],
+      },
+      {
+        heading: 'Turning the sequence into a disclosed transition plan',
+        id: 'transition-plan-disclosure',
+        body: [
+          'IFRS S2 requires disclosure of the entity\'s transition plan, including the assumptions and dependencies, the actions planned, and the resources committed. A roadmap built on the method above produces exactly these inputs: dated measures, capital estimates, expected tonnes and named owners.',
+          'SGX listed issuers are subject to climate reporting requirements aligned with the recommendations of the Task Force on Climate related Financial Disclosures, and the Singapore Exchange has set out a roadmap for alignment with IFRS S2. The transition plan disclosure is where the roadmap becomes visible to investors and lenders.',
+          'Assurance readiness matters here. If the roadmap tonnes feed a disclosed target or a transition plan metric, the underlying calculations will be tested. Keep the abatement model, the cost assumptions and the feasibility judgements in a documented file that an assurance provider can inspect.',
+        ],
+      },
+      {
+        heading: 'Common sequencing mistakes',
+        id: 'common-sequencing-mistakes',
+        body: [
+          'The most common error is to sequence by ease rather than by cost and impact, producing a roadmap that delivers small tonnages while the large sources remain untouched. The second is to ignore the interaction between measures, for example counting both a chiller replacement and an energy management system at full abatement potential.',
+          'A third mistake is to treat the roadmap as static. Grid factors change, technology costs fall and asset plans move. Review the roadmap annually and restate the curve. The review should be documented, because a restated roadmap is itself evidence of a functioning transition plan.',
+        ],
+        list: [
+          'Sequencing by ease instead of cost and impact',
+          'Double counting interacting measures',
+          'Ignoring lease and landlord constraints',
+          'Using stale grid emission factors',
+          'Not documenting assumptions for assurance',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'decarbonisation',
+      'carbon-accounting',
+      'ghg-inventory',
+    ],
+    relatedArticles: [
+      'carbon-climate',
+      'scope-3-where-to-start',
+      'singapore-climate-reporting-what-applies-and-when',
+      'internal-carbon-pricing-singapore',
+    ],
+    tags: [
+      'Decarbonisation roadmap',
+      'Marginal abatement cost',
+      'IFRS S2 transition plan',
+      'SGX climate reporting',
+    ],
+    faqs: [
+      {
+        question: 'How do I sequence abatement measures in a decarbonisation roadmap?',
+        answer: 'Rank each measure by cost per tonne of CO2e abated and by feasibility within your control, then commit the cheapest feasible measures in years one to three, run feasibility work on mid cost options, and treat expensive or externally constrained measures as long term options. The sequence should be dated, owned and costed.',
+      },
+      {
+        question: 'What is a marginal abatement cost curve?',
+        answer: 'It is a chart that sorts abatement measures from cheapest to most expensive per tonne of CO2e, with the width of each bar showing the tonnes abated. It is a prioritisation tool, not a decision on its own, because it does not capture feasibility constraints such as leases or capital availability.',
+      },
+      {
+        question: 'Does IFRS S2 require a transition plan?',
+        answer: 'IFRS S2 requires disclosure of the entity\'s transition plan if it has one, including the assumptions, dependencies, actions and resources committed. Companies without a plan must still disclose their climate related targets and the progress against them.',
+      },
+      {
+        question: 'How often should a decarbonisation roadmap be reviewed?',
+        answer: 'Annually at minimum, and whenever the grid emission factor, asset plan or capital budget changes materially. The review should be documented, because a restated roadmap is evidence of a functioning transition plan for assurance and investor review.',
+      },
+    ],
+    seo: {
+      title: 'Decarbonisation roadmap: sequencing abatement by cost',
+      description: 'How to sequence abatement measures in a decarbonisation roadmap using cost per tonne and feasibility screening, aligned with IFRS S2 and SGX climate reporting.',
+      primaryKeyword: 'decarbonisation roadmap',
+      secondaryKeywords: [
+        'marginal abatement cost curve',
+        'abatement sequencing',
+        'IFRS S2 transition plan',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'sme-sustainability-reporting-programme-singapore',
     title: 'SME Sustainability Reporting Programme: Singapore Eligibility and Access',
     excerpt: 'Enterprise Singapore\'s SME Sustainability Reporting Programme funds first time sustainability reports for eligible local companies. This guide covers eligibility, the reporting standards required, the support available and how to apply.',
