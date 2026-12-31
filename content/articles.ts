@@ -58,6 +58,127 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'climate-transition-plan-finance-singapore',
+    title: 'Climate Transition Plan: What Singapore Lenders and Investors Now Ask For',
+    excerpt: 'A climate transition plan is no longer a voluntary statement. Singapore lenders and investors increasingly require a costed, governed plan before extending transition finance. This guide sets out what a credible plan must contain and how to evidence it.',
+    type: 'Guide',
+    categorySlug: 'sustainable-finance',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2026-12-31',
+    intro: [
+      'A climate transition plan is a time bound, costed and governed commitment to move a business to a low carbon operating model, and in Singapore it is now a condition of access to transition finance rather than a communications exercise. Lenders and investors ask for it because they must evidence their own financed emissions pathways and because the Monetary Authority of Singapore has signalled that transition planning is a core supervisory expectation for financial institutions. If you are being asked for a plan, the answer is not a PDF of ambitions: it is an abatement schedule with capital costs, governance accountability and annual reporting against milestones.',
+      'The demand is arriving through three channels at once. Banks applying the MAS Environmental Risk Management Guidelines are assessing whether a borrower\'s business model survives the transition, and they increasingly use the plan as the evidence. Investors applying the Singapore Stewardship Principles are escalating transition planning through engagement. And from FY2025, SGX listed issuers reporting under IFRS S2 must disclose transition plans where one exists, or state that none exists, which converts the plan from a private document into a disclosure item.',
+      'This article sets out what a credible transition plan contains, how the Climate Transition Finance Handbook and the Transition Plan Taskforce framework define credibility, and what Singapore borrowers and issuers should prepare before a credit committee or an investor meeting. It is written for finance, sustainability and risk teams at SGX listed companies, large corporates and financial institutions in Singapore and ASEAN.',
+    ],
+    sections: [
+      {
+        heading: 'What a climate transition plan must contain to be financeable',
+        id: 'what-a-transition-plan-must-contain',
+        body: [
+          'A financeable transition plan answers four questions a credit analyst or portfolio manager will ask: what are you abating, by when, at what cost, and who is accountable. The abatement schedule is the core. It should be built from the same inventory and emissions factors used in your reporting, so that base year emissions, Scope 1, 2 and material Scope 3 categories reconcile to your sustainability report or GHG inventory. Any gap between the plan and the reported inventory is the first thing a reviewer will find.',
+          'The plan should state the target architecture: interim targets at five year intervals to 2030, a long term net zero date, and the boundary covered. Targets should be expressed in absolute tonnes of carbon dioxide equivalent, not only intensity, because lenders are measuring absolute portfolio emissions. Where intensity targets are used, state the activity denominator and the assumed growth, since a growing business can meet an intensity target while absolute emissions rise.',
+          'The plan must also state the transition levers and their sequencing. Levers typically include energy efficiency, fuel switching, electrification, renewable electricity procurement, process change, and for some sectors, carbon credits used only for residual emissions. Each lever needs an estimated abatement volume, a capital cost range, a delivery date and an owner. Levers that depend on infrastructure not yet available, such as grid decarbonisation or hydrogen supply, should be flagged as contingent with a stated trigger.',
+        ],
+      },
+      {
+        heading: 'Credibility: the Climate Transition Finance Handbook and the TPT framework',
+        id: 'credibility-frameworks',
+        body: [
+          'Two frameworks dominate how lenders and investors judge credibility. The ICMA Climate Transition Finance Handbook sets out four elements for transition financing: the issuer\'s climate transition strategy and governance, business model environmental materiality, the plan being science based and aligned to a recognised pathway, and implementation transparency through capital expenditure and key performance indicators. The Transition Plan Taskforce Disclosure Framework, published in October 2023, structures disclosure into strategic ambition, implementation, engagement and metrics and targets, and it is the reference point most commonly cited by investors asking for a plan.',
+          'In practice, credibility comes down to evidence rather than narrative. Reviewers look for capital expenditure that is already allocated in the budget or approved by the board, governance with a named accountable executive and board committee, and reporting against milestones at least annually. A plan whose levers are all unfunded, whose targets have no interim checkpoints, and which has never been reviewed by the board will be treated as aspirational and will not support a transition finance label.',
+          'Alignment to a recognised pathway matters. The most common routes are validation by the Science Based Targets initiative, or a sector pathway from a credible source such as the IEA Net Zero Roadmap or the ASEAN Taxonomy. Whichever route is chosen, the plan should name it and show how the target was derived, including the base year, the boundary and the global warming potential basis.',
+        ],
+      },
+      {
+        heading: 'How Singapore lenders use the plan in credit and product decisions',
+        id: 'how-lenders-use-the-plan',
+        body: [
+          'Singapore banks assess transition risk at borrower level under the MAS Environmental Risk Management Guidelines, which require financial institutions to integrate environmental risk into credit assessment and to disclose their approach. In practice this means a corporate borrower in a high emitting sector should expect questions on the transition plan during annual review, and the quality of the plan can affect pricing, tenor and the availability of sustainability linked products.',
+          'The plan is also the eligibility test for transition finance instruments. A sustainability linked loan under the LMA Sustainability Linked Loan Principles requires pre agreed sustainability performance targets that are ambitious and monitored by an external reviewer, and many lenders now insist those targets are drawn from a costed transition plan so that the target is defensible. Green loans under the Green Loan Principles require the proceeds to fund eligible green projects, and transition finance sits between the two for companies that are not yet green but have a credible pathway.',
+          'For issuers, the plan feeds directly into IFRS S2 disclosure. IFRS S2 requires disclosure of transition plans, including the assumptions and dependencies, and the targets used to monitor progress. A plan prepared for lenders can be reused for disclosure if it is documented to the same standard, which is the practical argument for building one document that serves credit, capital markets and reporting.',
+        ],
+      },
+      {
+        heading: 'What to prepare before the first lender or investor conversation',
+        id: 'what-to-prepare',
+        body: [
+          'Start with the emissions baseline and the boundary. You cannot build a financeable plan without a defensible inventory, and for most Singapore companies the constraint is Scope 3: purchased goods and services, and for some sectors, use of sold products. Where Scope 3 data is estimated, say so and state the method, because reviewers will discount plans built on unexplained estimates.',
+          'Then build the abatement schedule and cost it. Marginal abatement cost curves are useful internally for sequencing, but what lenders want is the total capital requirement by year, the split between operating and capital expenditure, and the funding sources. Show which levers are already funded and approved, which are contingent on grants or infrastructure, and which depend on customer or supplier action.',
+          'Finally, put governance in place. Assign executive accountability, set a board reporting cadence, and define the metrics that will be reported each year against the plan. Where a sustainability linked loan is contemplated, agree the sustainability performance targets with the lender from this plan, and confirm the external review requirement under the LMA principles before signing.',
+        ],
+        list: [
+          'Emissions baseline reconciled to your GHG inventory and reporting boundary',
+          'Interim absolute targets to 2030 and a net zero date, with the pathway named',
+          'Costed abatement levers with owners, capital estimates and delivery dates',
+          'Board approved capital allocation for funded levers',
+          'Named executive accountability and annual reporting cadence',
+          'Sustainability performance targets that meet the LMA SLLP and can be externally reviewed',
+        ],
+      },
+      {
+        heading: 'Common failure points and how to avoid them',
+        id: 'common-failure-points',
+        body: [
+          'The most common failure is a plan that does not reconcile to reported emissions. If the sustainability report shows a different base year or a different boundary from the plan, reviewers will treat the plan as unreliable. Build both from one dataset and one set of emission factors, and document any restatement.',
+          'The second failure is unfunded ambition. A target with no capital allocation and no board approval is a statement of intent, not a plan. Even where the full pathway is not yet funded, show the near term levers that are funded and approved, and state the conditions under which later levers will be committed.',
+          'The third failure is silence on dependencies. Transition plans in ASEAN depend on grid decarbonisation, renewable electricity availability, and in some sectors, supplier action. Naming those dependencies, with the assumptions behind them, is not a weakness: it is what IFRS S2 requires and what lenders expect to see when they assess the resilience of the plan.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'green-finance',
+      'decarbonisation',
+      'climate-risk',
+      'assurance-readiness',
+    ],
+    relatedArticles: [
+      'sustainability-linked-loan-singapore-sme-guide',
+      'financed-emissions-pcaf-measurement-singapore',
+      'green-bond-framework-singapore-issuers',
+      'what-is-ifrs-s2-climate-related-disclosures',
+    ],
+    tags: [
+      'Transition finance',
+      'Climate transition plan',
+      'Sustainable finance',
+      'Singapore',
+      'IFRS S2',
+    ],
+    faqs: [
+      {
+        question: 'What is a climate transition plan?',
+        answer: 'A climate transition plan is a time bound, costed and governed commitment to move a business to a low carbon operating model. It sets out the emissions baseline, interim and long term targets, the abatement levers and their costs, and who is accountable for delivery. Under IFRS S2, companies disclose their transition plan where one exists, or state that none exists.',
+      },
+      {
+        question: 'What is transition finance?',
+        answer: 'Transition finance is financing provided to a company that is not yet green but has a credible, disclosed pathway to reduce emissions in line with a recognised climate target. Lenders assess it against the ICMA Climate Transition Finance Handbook and the Transition Plan Taskforce framework. It sits between green finance, which funds eligible green projects, and sustainability linked loans, which price against agreed sustainability performance targets.',
+      },
+      {
+        question: 'What does the Climate Transition Finance Handbook require?',
+        answer: 'The ICMA Climate Transition Finance Handbook sets out four elements: the issuer\'s climate transition strategy and governance, business model environmental materiality, the plan being science based and aligned to a recognised pathway, and implementation transparency through capital expenditure and key performance indicators. It is a disclosure reference, not a certification. Lenders use it to test whether a transition financing can be labelled as transition.',
+      },
+      {
+        question: 'Do Singapore banks require a transition plan for sustainability linked loans?',
+        answer: 'Sustainability linked loans under the LMA Sustainability Linked Loan Principles require pre agreed sustainability performance targets and external review of progress. Singapore banks increasingly expect those targets to be drawn from a costed transition plan so that they are defensible. Whether a plan is mandatory depends on the lender and the borrower\'s sector, so confirm the requirement at term sheet stage.',
+      },
+      {
+        question: 'What is the difference between a climate transition plan and a decarbonisation roadmap?',
+        answer: 'A decarbonisation roadmap is the internal technical plan: abatement levers, costs and sequencing. A climate transition plan is the governed, disclosed version of that roadmap, with targets, board accountability, capital allocation and annual reporting against milestones. Lenders and investors use the transition plan as evidence; the roadmap is the working document behind it.',
+      },
+    ],
+    seo: {
+      title: 'Climate Transition Plan: What Singapore Lenders Require',
+      description: 'What a climate transition plan must contain to be financeable in Singapore: abatement schedule, costs, governance and alignment to the TPT and ICMA transition',
+      primaryKeyword: 'what is a climate transition plan',
+      secondaryKeywords: [
+        'what is transition finance',
+        'climate transition finance handbook',
+        'climate transition plan framework',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'decarbonisation-roadmap-sequencing-abatement-cost-feasibility',
     title: 'Decarbonisation roadmap: sequencing abatement by cost and feasibility',
     excerpt: 'A practical method for sequencing abatement measures in a decarbonisation roadmap, using marginal abatement cost and feasibility screening to decide what to do first, and how this fits SGX climate reporting and IFRS S2 transition planning.',
