@@ -58,6 +58,133 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'gri-standards-sustainability-reporting-singapore-guide',
+    title: 'GRI standards for sustainability reporting: a Singapore guide',
+    excerpt: 'GRI remains the most widely used sustainability reporting framework in Singapore. This guide explains what the GRI Standards require, how they interact with IFRS S1 and S2, and how to prepare a defensible report.',
+    type: 'Guide',
+    categorySlug: 'standards',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2027-01-15',
+    intro: [
+      'The GRI Standards are the most widely used sustainability reporting framework in the world, and they remain the default starting point for Singapore companies preparing their first or second sustainability report. The Global Reporting Initiative publishes them as a modular set of standards covering universal disclosures, sector standards and topic standards, and a report that applies them correctly can be identified by its GRI content index.',
+      'For SGX-listed issuers, GRI is not mandated by the exchange. SGX Listing Rule 711B requires a sustainability report on a comply or explain basis, and the Sustainability Reporting Guide points issuers to internationally recognised frameworks, of which GRI is the most commonly cited in Singapore. From FY2025, SGX has aligned its climate reporting requirements with IFRS S2 for issuers in the prescribed tiers, which means many companies now run GRI for broad impact disclosure and IFRS S1 and S2 for investor-focused financial disclosure.',
+      'This guide sets out what the GRI Standards actually require, how the 2021 Universal Standards changed reporting practice, how GRI sits alongside IFRS S1 and S2 in a Singapore context, and the practical steps a first-time reporter should take to produce a report that stands up to scrutiny.',
+    ],
+    sections: [
+      {
+        heading: 'What the GRI Standards require',
+        id: 'what-gri-standards-require',
+        body: [
+          'The GRI Standards are structured in three parts. The GRI Universal Standards (GRI 1, 2 and 3) apply to every organisation that reports in accordance with GRI. GRI 1 sets out the requirements and principles for reporting, GRI 2 covers general disclosures about the organisation and its reporting practice, and GRI 3 explains how to determine and disclose material topics.',
+          'Topic standards then cover specific impacts: GRI 200 series for economic topics, GRI 300 series for environmental topics including energy, water, emissions, waste and biodiversity, and GRI 400 series for social topics. Sector standards, such as GRI 11 for oil and gas or GRI 13 for agriculture, aquaculture and fishing, add sector-specific disclosures and must be applied where the organisation operates in that sector.',
+          'A report can be prepared in accordance with GRI, which requires full application of the Universal Standards and the relevant topic standards for material topics, or with reference to GRI, which permits a more selective approach. The distinction matters: only reports prepared in accordance with GRI may use that statement, and assurance providers will test whether the claim is supported.',
+        ],
+      },
+      {
+        heading: 'Materiality under GRI 3',
+        id: 'materiality-under-gri-3',
+        body: [
+          'GRI 3 requires an organisation to determine material topics: those that represent its most significant impacts on the economy, environment and people, including impacts on human rights. This is an impact materiality lens. It is not the same as financial materiality, which is the lens used by IFRS S1 and the ISSB standards.',
+          'In practice, a Singapore company applying GRI 3 should document a four-step process: understanding the organisation\'s context and its value chain, identifying actual and potential impacts, assessing the significance of those impacts, and prioritising the topics for reporting. The assessment should draw on stakeholder engagement, internal risk and compliance records, and where relevant, sector guidance.',
+          'The output is a list of material topics, each mapped to the relevant GRI topic standard. Companies that also report under IFRS S1 and S2 will typically run a separate financial materiality assessment, and the two assessments can be reconciled in a single double materiality exercise. The GRI content index is where the mapping is disclosed.',
+        ],
+      },
+      {
+        heading: 'GRI and IFRS S1 and S2 in Singapore',
+        id: 'gri-and-ifrs-singapore',
+        body: [
+          'GRI and the ISSB standards answer different questions. GRI asks what impacts the organisation has on the world. IFRS S1 and S2 ask what sustainability-related risks and opportunities affect the organisation\'s prospects and cash flows. Both can be reported together, and many Singapore issuers now do so, using GRI for broad stakeholder disclosure and IFRS S1 and S2 for the climate and financial disclosure required by SGX.',
+          'The overlap is real. Governance, strategy, risk management and metrics appear in both. The difference is in framing: GRI 2 asks about governance structure and stakeholder engagement, while IFRS S1 asks about governance processes used to monitor sustainability-related risks and opportunities. A company can use one governance description and cross-reference it from both frameworks.',
+          'Where the frameworks diverge is in metrics. GRI 305 covers emissions, energy and other environmental indicators with its own definitions, while IFRS S2 requires GHG Protocol-aligned Scope 1, 2 and 3 emissions, industry-based metrics and climate scenario analysis. Companies should expect to report emissions once, using GHG Protocol definitions, and map the same figures into both GRI 305 and IFRS S2 disclosures.',
+        ],
+      },
+      {
+        heading: 'Sector standards and the financial sector',
+        id: 'sector-standards-financial-sector',
+        body: [
+          'GRI sector standards are mandatory where they exist and the organisation operates in that sector. GRI 11 covers oil and gas, GRI 12 coal, GRI 13 agriculture, aquaculture and fishing, and GRI 14 mining. Companies in these sectors must apply the relevant sector standard in addition to the Universal Standards.',
+          'For financial institutions, GRI has published GRI 14? No: the financial services sector standard is still in development, and in the interim banks, insurers and asset managers apply the Universal Standards plus the topic standards relevant to their material impacts, including GRI 413 for local communities and GRI 417 for marketing and labelling where relevant. Disclosure of financed emissions is typically handled through GRI 305 and the institution\'s own methodology, often aligned with PCAF.',
+          'Singapore\'s financial sector has its own disclosure expectations from MAS, including the environmental risk management guidelines for banks, insurers and asset managers. GRI reporting by financial institutions should be read alongside those guidelines, not as a substitute for them.',
+        ],
+      },
+      {
+        heading: 'Preparing a GRI report: practical steps',
+        id: 'preparing-gri-report-practical-steps',
+        body: [
+          'A first-time GRI reporter should start with the Universal Standards, not the topic standards. GRI 2 disclosures on the organisation, its governance, strategy, ethics and stakeholder engagement form the backbone of the report and are required for every reporter. Topic standards follow once material topics are confirmed through the GRI 3 process.',
+          'Data collection is where most first reports fail. Emissions, energy, water and waste figures need a documented methodology, a clear boundary and a source trail. Companies should define the reporting boundary (typically operational control or financial control) before the first data request goes out, and apply it consistently across GRI and IFRS disclosures.',
+          'The GRI content index is a required part of a GRI report. It lists each disclosure, where it is located in the report, and where a disclosure is omitted, the reason. Assurance providers and investors use the content index as the entry point to test the report, so it should be accurate and complete before publication.',
+        ],
+        list: [
+          'Confirm the reporting boundary and period before data collection begins',
+          'Apply GRI 1, GRI 2 and GRI 3 in full, then add topic standards for material topics',
+          'Check whether a GRI sector standard applies to your business',
+          'Document the materiality assessment and retain the evidence',
+          'Publish a complete GRI content index with omissions explained',
+        ],
+      },
+      {
+        heading: 'Assurance and common pitfalls',
+        id: 'assurance-common-pitfalls',
+        body: [
+          'GRI does not require external assurance, but SGX and many investors expect it for climate data, and the Sustainability Reporting Guide encourages issuers to consider assurance. Where assurance is obtained, it is usually limited assurance over selected metrics, most often Scope 1 and 2 emissions and energy consumption.',
+          'The most common pitfalls in Singapore GRI reports are inconsistent boundaries between years, restatements that are not explained, materiality assessments that list every topic as material, and content indexes that point to disclosures the report does not contain. Each of these is testable and each undermines the credibility of the report.',
+          'Companies preparing for mandatory IFRS S2 reporting should treat the GRI report as the broader disclosure layer and keep the IFRS S1 and S2 disclosures clearly identifiable within it. Cross-referencing between the two avoids duplication and makes assurance more efficient.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'sustainability-reporting',
+      'materiality-assessment',
+      'assurance-readiness',
+    ],
+    relatedArticles: [
+      'gri-vs-ifrs-s1-s2-singapore',
+      'what-is-ifrs-s2-climate-related-disclosures',
+      'double-materiality-assessment-singapore-practice',
+    ],
+    tags: [
+      'GRI Standards',
+      'Sustainability Reporting',
+      'Singapore',
+      'Materiality',
+      'Assurance Readiness',
+    ],
+    faqs: [
+      {
+        question: 'What are the GRI Standards for sustainability reporting?',
+        answer: 'The GRI Standards are a modular set of sustainability reporting standards published by the Global Reporting Initiative. They comprise the Universal Standards (GRI 1, 2 and 3), sector standards for specific industries, and topic standards covering economic, environmental and social impacts. A report prepared in accordance with GRI must apply the Universal Standards and the topic standards for its material topics.',
+      },
+      {
+        question: 'Is GRI mandatory for Singapore companies?',
+        answer: 'No. SGX Listing Rule 711B requires listed issuers to publish a sustainability report on a comply or explain basis, but it does not mandate GRI. SGX\'s Sustainability Reporting Guide cites GRI as one of the internationally recognised frameworks issuers may use. From FY2025, SGX has aligned climate reporting with IFRS S2 for issuers in the prescribed tiers, so many companies now report under both GRI and IFRS.',
+      },
+      {
+        question: 'What is the difference between GRI and IFRS S1 and S2?',
+        answer: 'GRI focuses on impact materiality: the organisation\'s impacts on the economy, environment and people. IFRS S1 and S2 focus on financial materiality: the sustainability-related risks and opportunities that affect the organisation\'s prospects and cash flows. The two can be reported together, and many Singapore issuers use GRI for broad stakeholder disclosure and IFRS S1 and S2 for investor-focused climate disclosure.',
+      },
+      {
+        question: 'What is a GRI content index?',
+        answer: 'A GRI content index is a table that lists each GRI disclosure applied in the report, where it is located, and where a disclosure is omitted, the reason for omission. It is a required part of a report prepared in accordance with GRI. Assurance providers and investors use the content index as the entry point to test the report.',
+      },
+      {
+        question: 'Does GRI reporting need external assurance?',
+        answer: 'GRI does not require external assurance. SGX encourages issuers to consider assurance, and many Singapore companies obtain limited assurance over selected metrics such as Scope 1 and 2 emissions and energy consumption. Assurance is not a substitute for a complete GRI content index or a documented materiality assessment.',
+      },
+    ],
+    seo: {
+      title: 'GRI standards for sustainability reporting: Singapore guide',
+      description: 'GRI standards for sustainability reporting explained for Singapore companies: Universal Standards, materiality under GRI 3, and how GRI sits alongside IFRS S1',
+      primaryKeyword: 'gri standards for sustainability reporting',
+      secondaryKeywords: [
+        'gri framework for sustainability reporting',
+        'gri sustainability reporting standards',
+        'singapore sustainability reporting framework',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'climate-transition-plan-finance-singapore',
     title: 'Climate Transition Plan: What Singapore Lenders and Investors Now Ask For',
     excerpt: 'A climate transition plan is no longer a voluntary statement. Singapore lenders and investors increasingly require a costed, governed plan before extending transition finance. This guide sets out what a credible plan must contain and how to evidence it.',
