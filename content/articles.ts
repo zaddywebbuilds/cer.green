@@ -58,6 +58,139 @@ export const articleCategories: ArticleCategory[] = [
 
 export const articles: Article[] = [
   {
+    slug: 'greenwashing-singapore-substantiating-environmental-claims',
+    title: 'Greenwashing in Singapore: substantiating environmental claims',
+    excerpt: 'A practical guide to how Singapore companies should evidence environmental claims, covering the ACCC guidance on green marketing, SGX listing rule expectations and the documentation that survives scrutiny.',
+    type: 'Guide',
+    categorySlug: 'esg',
+    authorSlug: 'raymond-cheung',
+    publishedAt: '2027-01-14',
+    intro: [
+      'Greenwashing is a misleading or unsubstantiated environmental claim. In Singapore, a company that markets a product, fund or corporate target as green must be able to evidence that claim with data, a defined methodology and a documented basis, and it must be able to do so before the claim is published, not after it is challenged.',
+      'There is no single Singapore statute called a greenwashing law. Exposure instead arises from three places: the consumer protection regime administered by the Competition and Consumer Commission of Singapore (CCCS), the disclosure and conduct expectations attached to SGX listing rules and the Securities and Futures Act for issuers and funds, and the reputational and assurance consequences of publishing claims that cannot be reconciled to the sustainability report.',
+      'This guide sets out what counts as an environmental claim, the standard of substantiation that regulators and assurance providers apply, and the documentation a Singapore company should hold for each claim it makes.',
+    ],
+    sections: [
+      {
+        heading: 'What counts as an environmental claim',
+        id: 'what-counts-as-an-environmental-claim',
+        body: [
+          'An environmental claim is any statement, symbol, label, image or brand name that suggests a product, service, process, business or investment has a positive or neutral environmental impact, or is less harmful than a competing alternative. It does not need the word green, sustainable or eco in it. A leaf logo, a claim that packaging is plant based, or a statement that a fund avoids fossil fuels all qualify.',
+          'Claims are commonly grouped into three types: claims about a single attribute such as recycled content or emissions intensity; claims about the whole organisation such as carbon neutral, net zero or climate positive; and claims of comparative superiority such as greener than or lower carbon than. Each type carries a different evidential burden, and the organisational claim is the hardest to substantiate because it depends on the completeness of the underlying inventory.',
+          'Claims also appear outside marketing material. Statements in an SGX sustainability report, an annual report, an investor presentation, a tender response or a supplier questionnaire are all capable of being misleading if they are not supported. The audience does not have to be a consumer for the claim to create exposure.',
+        ],
+      },
+      {
+        heading: 'The Singapore regulatory position',
+        id: 'singapore-regulatory-position',
+        body: [
+          'The CCCS administers the Consumer Protection (Fair Trading) Act 2003, which prohibits unfair practices including false or misleading representations. The CCCS has stated publicly that environmental claims fall within the Act, and it has issued guidance pointing companies to the International Consumer Protection and Enforcement Network (ICPEN) principles on environmental marketing. Those principles require that claims be truthful and not misleading, specific, substantiated, and clear about the basis of comparison.',
+          'For SGX-listed issuers, Rule 711A and Practice Note 7.6 require a sustainability report on a comply or explain basis, and the report must be fair and balanced. Under Rule 703 the board must ensure that information in any announcement or circular is not false or misleading. A sustainability report that presents emissions reductions without disclosing the boundary, base year or methodology sits uneasily with both obligations.',
+          'For financial products, the Monetary Authority of Singapore has issued Guidelines on Environmental Risk Management for banks, insurers and asset managers, and the industry has adopted the Singapore Stewardship Principles. MAS has also signalled that it expects asset managers to substantiate sustainability labels applied to funds, consistent with the IOSCO recommendations on sustainability related investment products. Where a fund is marketed as ESG, the investment process described in the prospectus must match what the portfolio manager actually does.',
+          'Singapore does not yet have a standalone anti greenwashing statute equivalent to the EU Green Claims Directive, which remains in the legislative process. The practical effect is that enforcement arrives through consumer protection, securities conduct and assurance, not through a single dedicated regulator.',
+        ],
+      },
+      {
+        heading: 'What substantiation looks like in practice',
+        id: 'what-substantiation-looks-like',
+        body: [
+          'Substantiation means a documented chain from the claim to the data. For an emissions claim, that chain runs from the marketing wording to the specific figure, to the GHG inventory it came from, to the emission factors used, to the boundary and reporting period, to the person who reviewed it. If any link is missing, the claim is not substantiated.',
+          'The test regulators and assurance providers apply is not whether the claim is technically true, but whether it is capable of misleading a reasonable reader. A claim that a product has a lower carbon footprint than a conventional alternative is misleading if the comparison is against a baseline the company selected without disclosing it. A claim that a company has reduced emissions by 30 per cent is misleading if the reduction is measured against a base year that was restated after the claim was published.',
+          'Claims about offsets deserve particular care. A statement that a company is carbon neutral because it purchased carbon credits implies that the credits neutralise the measured emissions. That implication holds only if the credits meet recognised quality criteria, are retired on the company\'s behalf, and the claim discloses the residual emissions that remain after abatement. CER\'s guide to carbon credit quality sets out the tests to apply before a neutrality claim is made.',
+        ],
+      },
+      {
+        heading: 'Documentation to hold for each claim',
+        id: 'documentation-to-hold',
+        body: [
+          'The most effective defence against a greenwashing allegation is a claim register. This is a simple internal record that maps every published environmental claim to its evidence. It should be maintained by the sustainability team and reviewed by legal before publication.',
+          'For each claim, the register should capture the following.',
+        ],
+        list: [
+          'The exact wording published, the channel it appeared in and the date of publication',
+          'The underlying metric, the value, the unit and the reporting period',
+          'The methodology and standard applied, for example GHG Protocol or ISO 14064-1, and the emission factors used',
+          'The organisational and value chain boundary, and any exclusion that affects the claim',
+          'The base year and any restatement history for reduction claims',
+          'The comparator and its source for comparative claims',
+          'For offset based claims, the registry, serial numbers, retirement evidence and quality criteria met',
+          'The internal reviewer, the date of review and the approval record',
+        ],
+      },
+      {
+        heading: 'Where claims most often fail',
+        id: 'where-claims-most-often-fail',
+        body: [
+          'The most frequent failure is a claim that is broader than the evidence. A company measures Scope 1 and 2 emissions, then markets itself as net zero, when Scope 3 has not been quantified and represents the majority of the footprint. The fix is to narrow the claim to what has been measured and to state the boundary in the same sentence.',
+          'The second failure is the aspirational claim presented as an achievement. A target to reach net zero by 2050 is a forward looking statement, not a current performance claim. It should be labelled as a target, with the base year, the boundary and the reliance on offsets stated. SGX and MAS both expect forward looking sustainability statements to be identified as such.',
+          'The third failure is the unqualified comparative. Words like greener, cleaner and lower impact are comparative by nature. Without a named comparator, a defined metric and a disclosed basis, they are difficult to defend. Where a comparison is made, it should be against a named alternative on a stated functional unit, consistent with the approach in ISO 14067 for product carbon footprints.',
+          'The fourth failure is drift between the marketing claim and the assured report. Where a sustainability report is subject to external assurance, any external claim that contradicts the assured figure is a control failure, not a communications issue. CER\'s guide to what assurance providers actually test explains how claim consistency is examined.',
+        ],
+      },
+      {
+        heading: 'A practical process for Singapore companies',
+        id: 'practical-process',
+        body: [
+          'A workable process has four steps. First, inventory the claims. Collect every environmental statement made in the last twelve months across website, packaging, sales decks, tender documents, investor materials and social media. Second, classify each claim by type and by the evidence required. Third, test each claim against the register. Fourth, remediate: either substantiate, narrow the wording, or withdraw.',
+          'Assign ownership. Marketing owns the wording, sustainability owns the data, legal owns the approval. No environmental claim should be published without a sign off from all three. For listed issuers, the board\'s oversight of sustainability disclosure under the SGX listing rules extends to the accuracy of claims made in the name of the company.',
+          'Review annually and whenever a claim changes. Restatements of emissions data, changes in boundary, and updates to emission factors can all invalidate a previously accurate claim. A claim that was defensible in 2025 may not be defensible in 2027 if the underlying figure has been restated.',
+        ],
+      },
+    ],
+    relatedSolutions: [
+      'esg-strategy',
+      'assurance-readiness',
+      'esg-data-kpis',
+      'governance-controls',
+    ],
+    relatedArticles: [
+      'esg',
+      'what-assurance-providers-actually-test',
+      'esg-data-governance-framework-singapore',
+      'carbon-credits-quality-singapore-buyers-guide',
+    ],
+    tags: [
+      'Greenwashing',
+      'ESG claims',
+      'Singapore regulation',
+      'Substantiation',
+      'Sustainability reporting',
+    ],
+    faqs: [
+      {
+        question: 'Is greenwashing illegal in Singapore?',
+        answer: 'There is no standalone greenwashing statute in Singapore. However, misleading environmental claims can breach the Consumer Protection (Fair Trading) Act 2003, which the CCCS enforces, and can breach SGX listing rule obligations on false or misleading information for listed issuers. Financial institutions also face MAS expectations on substantiating sustainability labels applied to products.',
+      },
+      {
+        question: 'What evidence do I need to support a carbon neutral claim?',
+        answer: 'You need a complete GHG inventory for the boundary claimed, prepared to a recognised standard such as GHG Protocol or ISO 14064-1, evidence of abatement actions taken, and evidence that high quality carbon credits have been retired on your behalf for the residual emissions. The claim should disclose the boundary, the base year and the proportion of the claim met through offsets.',
+      },
+      {
+        question: 'Can I say my product is sustainable without a full life cycle assessment?',
+        answer: 'Only if the claim is narrowed to the specific attribute you have measured. A full ISO 14067 life cycle assessment supports a whole product claim. If you have only measured one attribute, such as recycled content or packaging weight, the claim should be limited to that attribute and should not use the word sustainable unqualified.',
+      },
+      {
+        question: 'Does a sustainability report need to be assured before I can make environmental claims?',
+        answer: 'No. Assurance is not a precondition for making a claim. But where a claim is made externally and the underlying data appears in a sustainability report, the two must be consistent. If the report is assured, any external claim that contradicts the assured figure is treated as a control failure.',
+      },
+      {
+        question: 'How long should I keep the evidence for an environmental claim?',
+        answer: 'At least as long as the claim remains in the public domain, and for a reasonable period after it is withdrawn. A practical rule is to retain the claim register and supporting evidence for seven years, which aligns with typical record retention periods for sustainability and financial reporting in Singapore.',
+      },
+    ],
+    seo: {
+      title: 'Greenwashing in Singapore: substantiating ESG claims',
+      description: 'How Singapore companies should evidence environmental claims, covering CCCS expectations, SGX listing rules and the documentation that survives scrutiny.',
+      primaryKeyword: 'greenwashing exposure substantiating environmental claims',
+      secondaryKeywords: [
+        'greenwashing Singapore',
+        'environmental claims CCCS',
+        'ESG claims substantiation',
+      ],
+    },
+    status: 'published',
+  },
+  {
     slug: 'gri-standards-sustainability-reporting-singapore-guide',
     title: 'GRI standards for sustainability reporting: a Singapore guide',
     excerpt: 'GRI remains the most widely used sustainability reporting framework in Singapore. This guide explains what the GRI Standards require, how they interact with IFRS S1 and S2, and how to prepare a defensible report.',
